@@ -1,0 +1,23 @@
+﻿R5 | Group 16 | Imasha G.G.P. | Local setup
+2026-12-15T20:28:07.8817256+05:30
+r5-booking-payment-integrity
+639aacbc609722d07ad5675d0559ad08e0fef547 Add CONTRIBUTING.md: pull request guide for authors, reviewers and leader
+Node v20.18.0
+Database on loopback. Synthetic bookings and provider fixtures only.
+ current_database | postgresql 
+------------------+------------
+ r5_dec15b_before | 16.14
+(1 row)
+
+         migration_name         
+--------------------------------
+ 20260217165125_init
+ 20260603085251_admin_dashboard
+ 20261211000000_sync_schema
+(3 rows)
+
+ seeded_rooms 
+--------------
+            4
+(1 row)
+

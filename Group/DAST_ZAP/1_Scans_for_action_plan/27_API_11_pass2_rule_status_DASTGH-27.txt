@@ -1,0 +1,81 @@
+ZAP API active scan PASS 2 (run 51419368299) - status of every active scan rule (zap_ascan_rules_progress.json)
+
+Scan: state FINISHED, progress 100%, 7604 requests, 240 alerts, cap 120 min, rules turned off: 40026
+Totals: 75 rules - 72 Complete, 3 Skipped
+
+Rule                                                ID      Status                                               Time(s)  Requests
+Path Traversal                                      6       Complete                                                   3  387
+Remote File Inclusion                               7       Complete                                                   2  220
+Source Code Disclosure - /WEB-INF Folder            10045   Complete                                                   1  135
+Remote Code Execution - Shell Shock                 10048   Complete                                                   3  44
+Heartbleed OpenSSL Vulnerability                    20015   Complete                                                   0  3
+Source Code Disclosure - CVE-2012-1823              20017   Complete                                                   2  23
+Remote Code Execution - CVE-2012-1823               20018   Complete                                                   3  52
+External Redirect                                   20019   Complete                                                   2  198
+Server Side Include                                 40009   Complete                                                   2  88
+Cross Site Scripting (Reflected)                    40012   Complete                                                   2  104
+Cross Site Scripting (Persistent) - Prime           40016   Complete                                                   1  22
+Cross Site Scripting (Persistent) - Spider          40017   Complete                                                   2  26
+Cross Site Scripting (Persistent)                   40014   Complete                                                   1  0
+SQL Injection                                       40018   Complete                                                   4  486
+SQL Injection - MySQL (Time Based)                  40019   Complete                                                   2  220
+SQL Injection - Hypersonic SQL (Time Based)         40020   Complete                                                   2  220
+SQL Injection - Oracle (Time Based)                 40021   Complete                                                   2  110
+SQL Injection - PostgreSQL (Time Based)             40022   Complete                                                   2  110
+SQL Injection - MsSQL (Time Based)                  40027   Complete                                                   2  220
+Log4Shell                                           40043   Skipped, no Active Scan OAST service is selected.          0  0
+Spring4Shell                                        40045   Complete                                                   2  54
+Remote Code Execution (React2Shell)                 40048   Complete                                                   0  1
+Server Side Code Injection                          90019   Complete                                                   2  176
+Remote OS Command Injection                         90020   Complete                                                   3  418
+XPath Injection                                     90021   Complete                                                   2  66
+XML External Entity Attack                          90023   Complete                                                   0  0
+Generic Padding Oracle                              90024   Complete                                                   1  0
+Cloud Metadata Potentially Exposed                  90034   Complete                                                   0  13
+Server Side Template Injection                      90035   Complete                                                   3  308
+Server Side Template Injection (Blind)              90036   Complete                                                   2  264
+Remote OS Command Injection (Time Based)            90037   Complete                                                   2  352
+Directory Browsing                                  0       Complete                                                   2  26
+HTTP Only Site                                      10106   Complete                                                   0  0
+Buffer Overflow                                     30001   Complete                                                   2  22
+Format String Error                                 30002   Complete                                                   2  66
+CRLF Injection                                      40003   Complete                                                   2  154
+Parameter Tampering                                 40008   Complete                                                   2  142
+ELMAH Information Leak                              40028   Complete                                                   0  1
+Trace.axd Information Leak                          40029   Complete                                                   1  5
+.htaccess Information Leak                          40032   Complete                                                   1  5
+.env Information Leak                               40034   Complete                                                   1  5
+Spring Actuator Information Leak                    40042   Complete                                                   0  2
+Hidden File Finder                                  40035   Complete                                                   0  52
+Exponential Entity Expansion (Billion Laughs Attac  40044   Complete                                                   0  0
+XSLT Injection                                      90017   Complete                                                   2  156
+HTTPS Content Available via HTTP                    10047   Complete                                                   0  0
+GET for POST                                        10058   Complete                                                   0  0
+User Agent Fuzzer                                   10104   Complete                                                   3  312
+Script Active Scan Rules                            50000   Complete                                                   3  0
+Source Code Disclosure - Git                        41      Complete                                                   1  0
+Source Code Disclosure - File Inclusion             43      Complete                                                   2  38
+Httpoxy - Proxy Header Misuse                       10107   Complete                                                   3  208
+Cross-Domain Misconfiguration                       20016   Complete                                                   0  2
+Session Fixation                                    40013   Complete                                                   0  0
+Out of Band XSS                                     40031   Complete                                                   2  88
+NoSQL Injection - MongoDB                           40033   Complete                                                   2  266
+Server Side Request Forgery                         40046   Complete                                                   1  22
+Text4shell (CVE-2022-42889)                         40047   Skipped, no Active Scan OAST service is selected.          0  0
+Expression Language Injection                       90025   Complete                                                   2  22
+SOAP Action Spoofing                                90026   Complete                                                   0  0
+SOAP XML Injection                                  90029   Complete                                                   2  0
+NoSQL Injection - MongoDB (Time Based)              90039   Complete                                                   2  220
+Source Code Disclosure - SVN                        42      Complete                                                   2  21
+Relative Path Confusion                             10051   Complete                                                   0  0
+Backup File Disclosure                              10095   Complete                                                   4  478
+Anti-CSRF Tokens Check                              20012   Complete                                                   0  0
+Integer Overflow Error                              30003   Complete                                                   2  88
+Proxy Disclosure                                    40025   Complete                                                   3  208
+Bypassing 403                                       40038   Complete                                                   2  26
+CORS Header                                         40040   Complete                                                   3  182
+Insecure HTTP Method                                90028   Complete                                                   2  26
+HTTP Parameter Pollution                            20014   Complete                                                   0  0
+Possible Username Enumeration                       40023   Skipped                                                    0  0
+Cookie Slack Detector                               90027   Complete                                                   2  164
+Swagger UI Secret & Vulnerability Detector          100043  Complete                                                   3  19

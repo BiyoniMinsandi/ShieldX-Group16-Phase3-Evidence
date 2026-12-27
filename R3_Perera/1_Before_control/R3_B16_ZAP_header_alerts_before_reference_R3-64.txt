@@ -1,0 +1,27 @@
+R3 before reference - ZAP header alerts from the full scan in GitHub Actions (run 5, 23 Dec 2026, main e41ce13)
+These are the alerts your FIX3 should remove (COEP stays - see the guide). The leader re-scans after your PR is merged.
+
+ZAP 90004  Cross-Origin-Embedder-Policy Header Missing or Invalid
+  Risk: Low   CWE-693
+  Pages: /booking, /home, /rooms, /rooms/deluxe-room
+
+ZAP 90004  Cross-Origin-Opener-Policy Header Missing or Invalid
+  Risk: Low   CWE-693
+  Pages: /booking, /home, /rooms, /rooms/deluxe-room
+
+ZAP 90004  Cross-Origin-Resource-Policy Header Missing or Invalid
+  Risk: Low   CWE-693
+  Pages: /booking, /home, /rooms, /rooms/deluxe-room
+
+ZAP 10063  Permissions Policy Header Not Set
+  Risk: Low   CWE-693
+  Pages: /booking, /booking/upload-receipt, /home, /rooms, /rooms/deluxe-room
+
+ZAP 10037  Server Leaks Information via "X-Powered-By" HTTP Response Header Field(s)
+  Risk: Low   CWE-497
+  Pages: /booking, /booking/upload-receipt, /home, /rooms, /rooms/deluxe-room
+
+Other R3 rows from this scan (not in your 26 Dec PR, target Before release):
+  AP-55 CSP worker-src not defined, AP-57 no CSP on /api responses, AP-58 contact form method=post.
+  AP-56 CSP style-src unsafe-inline is Accepted (no action).
+Already fixed by your PR #9 (not reported any more): CSP on pages, anti-clickjacking, nosniff.

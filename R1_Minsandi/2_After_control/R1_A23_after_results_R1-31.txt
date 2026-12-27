@@ -1,0 +1,166 @@
+================================================================================================
+AFTER – R1 control   (commit r1-auth-lockout, not yet committed)
+R1-TC1  Lockout after 5 wrong logins
+Time     : 2026-12-16 12:14:46
+Setup    : local attempt counters cleared, so this test starts from zero
+Requests : admin login, 5 wrong passwords, then the correct one
+Status   : wrong #1-#5 = 401; correct = 429 (refused)
+Requests : guest1 login, 5 wrong passwords, then the correct one
+Status   : wrong #1-#5 = 401; correct = 429 (refused)
+RESULT   : PROTECTED. Both accounts are locked after 5 failures.
+================================================================================================
+
+================================================================================================
+AFTER – R1 control   (commit r1-auth-lockout, not yet committed)
+R1-TC2  IP limit, 20 requests per 15 minutes
+Time     : 2026-12-16 12:15:00
+Setup    : local attempt counters cleared, so this test starts from zero
+Requests : 21 admin logins in a row, each for a different unknown email
+Status   : #1-#20 = 401, #21 = 429
+Requests : 21 more, each with a different fake x-forwarded-for (203.0.113.1 to .21)
+Status   : #1-#21 = 429
+Audit log: 0 of the 21 fake addresses were saved as the real IP
+RESULT   : PROTECTED. Request 21 is blocked and fake addresses make no difference.
+================================================================================================
+
+================================================================================================
+AFTER – R1 control   (commit r1-auth-lockout, not yet committed)
+R1-TC3  Code expiry and cancelling
+Time     : 2026-12-16 12:15:17
+Setup    : local attempt counters cleared, so this test starts from zero
+Requests : admin login (correct password), 4 wrong MFA codes, then the real code (****)
+Status   : login = 200; wrong #1-#4 = 400; real code = 400 (refused)
+Expiry   : MFA code is valid for 5 minutes
+Requests : guest2 phone code, 4 wrong codes, then the real code (****)
+Status   : send = 200; wrong #1-#4 = 401; real code = 401 (refused)
+Expiry   : phone code is valid for 5 minutes
+RESULT   : PROTECTED. Codes are cancelled after 3 wrong tries and last 5 minutes.
+================================================================================================
+
+================================================================================================
+AFTER – R1 control   (commit r1-auth-lockout, not yet committed)
+R1-TC4  Code sending limit, 3 per hour
+Time     : 2026-12-16 12:15:25
+Setup    : local attempt counters cleared, so this test starts from zero
+Requests : 4 phone codes for guest3 in a row
+Status   : #1-#3 = 200, #4 = 429; codes created: 3
+Requests : admin login, then 4 MFA resends within a minute
+Status   : login = 200; resend #1-#4 = 429; codes created by resend: 0
+Requests : extra check, 4 new admin logins in a row (each one sends a code)
+Status   : #1-#2 = 200, #3-#4 = 429; codes created: 2
+RESULT   : PROTECTED. No more than 3 codes were sent.
+================================================================================================
+
+================================================================================================
+AFTER – R1 control   (commit r1-auth-lockout, not yet committed)
+R1-TC5  Same responses and registration limit
+Time     : 2026-12-16 12:15:32
+Setup    : local attempt counters cleared, so this test starts from zero
+Requests : wrong-password login, registered vs unregistered email (admin, then guest x3 each)
+Status   : admin registered = 401 "Invalid email or password"
+           admin unregistered = 401 "Invalid email or password"
+           guest registered = 401 in 626 ms, unregistered = 401 in 624 ms (middle of 3)
+Requests : 21 registrations in a row, using guest1's email
+Status   : #1-#12 = 400, #13-#21 = 429
+           first reply: "We could not create an account with these details. Please check them or try signing in."
+RESULT   : PROTECTED. Login replies are the same; registration no longer says "already registered" and is limited.
+================================================================================================
+
+================================================================================================
+AFTER – R1 control   (commit r1-auth-lockout, not yet committed)
+R1-TC6  Audit log
+Time     : 2026-12-16 12:15:41
+Setup    : local attempt counters cleared, so this test starts from zero
+Requests : none. Reading AuditLog rows since 12:05:41 (last 10 minutes)
+Recorded : 110 rows
+           ACCOUNT_LOCKED           admin            x2
+           ACCOUNT_LOCKED           guests           x2
+           LOGIN_FAILED             admin            x6
+           LOGIN_FAILED             guests           x8
+           LOGIN_FAILED             unknown emails   x24
+           MFA_CODE_SENT            admin            x4
+           MFA_FAILED               admin            x5
+           OTP_FAILED               guests           x5
+           OTP_SENT                 guests           x4
+           RATE_LIMITED             admin            x3
+           RATE_LIMITED             guests           x11
+           RATE_LIMITED             unknown emails   x22
+           REGISTRATION_ATTEMPT     guests           x12
+           REGISTRATION_ATTEMPT     other            x2
+Missing  : nothing
+Secrets  : no password or code found in these rows
+RESULT   : PROTECTED. All event types are recorded, without secrets.
+================================================================================================
+
+================================================================================================
+AFTER – R1 control   (commit r1-auth-lockout, not yet committed)
+R1-TIMING  Guest login time, registered vs unregistered email
+Time     : 2026-12-16 12:15:43
+Setup    : local attempt counters cleared, so this test starts from zero
+Requests : 9 wrong-password logins for registered guests and 9 for unknown emails, in turns
+Status   : all replies = 401
+Time     : registered   = 736 ms (middle of 9, range 618-963 ms)
+           unregistered = 703 ms (middle of 9, range 670-906 ms)
+Before   : registered = 599 ms, unregistered = 165 ms (R1-TC5, BEFORE run)
+RESULT   : PROTECTED. The difference is now 33 ms (before: 434 ms).
+================================================================================================
+
+================================================================================================
+AFTER – R1 control   (commit r1-auth-lockout, not yet committed)
+R1-TC7  Genuine users can still log in, also after a lock ends
+Time     : 2026-12-16 12:16:00
+Setup    : local attempt counters cleared, so this test starts from zero
+Requests : normal logins. Guest1 makes one typing mistake first
+Status   : guest wrong = 401, correct = 200 (logged in); admin password = 200, real code = 200 (logged in)
+Requests : 5 wrong passwords for each account, then the correct one
+Status   : guest wrong #1-#5 = 401, correct = 429; admin wrong #1-#5 = 401, correct = 429
+Lock     : set by the app to end in 15 min (guest) and 15 min (admin)
+NOTE     : LOCK SHORTENED FOR THIS TEST. The end time of these two locks was changed in the
+           local database to 10 seconds from now. The app code and its 15 minutes are unchanged.
+Status   : before the end = 429; after the end: guest = 200 (logged in), admin = 200 then 200 (logged in)
+RESULT   : PASS. Normal logins work, and work again by themselves when the lock ends.
+================================================================================================
+
+================================================================================================
+AFTER – R1 control   (commit r1-auth-lockout, not yet committed)
+R1-TC8  Two app instances share the same counters
+Time     : 2026-12-16 12:16:30
+Setup    : local attempt counters cleared, so this test starts from zero
+Setup    : instance A = port 3000 (next dev), instance B = port 3001 (next start), same database
+Requests : admin login, 5 wrong passwords in turns A B A B A, then the correct one on both
+Status   : wrong A=401 B=401 A=401 B=401 A=401; correct B=429 A=429
+Database : 1 shared counter row, locked for 15 min. A alone saw 3 failures, B alone saw 2
+Requests : guest login, 5 wrong passwords in turns A B A B A, then the correct one on both
+Status   : wrong A=401 B=401 A=401 B=401 A=401; correct B=429 A=429
+Database : 1 shared counter row, locked for 15 min. A alone saw 3 failures, B alone saw 2
+RESULT   : PROTECTED. The 5 failures are counted together, and both instances refuse the login.
+================================================================================================
+
+Run finished 2026-12-16 12:17:07, took 141 s.
+Local attempt counters cleared at the end, so normal logins work.
+
+================================================================================================
+AFTER – R1 control   (commit r1-auth-lockout, not yet committed)
+R1  SR1.8: the owner is emailed when the account is locked
+Time     : 2026-12-16 12:18:13
+Setup    : local attempt counters cleared, so this test starts from zero
+Requests : on port 3001, 5 wrong logins each for guest3, the admin and an unknown email
+Status   : guest3 #1-#5 = 401; admin #1-#5 = 401; unknown #1-#5 = 401
+App log  : new lines from the port 3001 log, only the [R1] and [EMAIL] lines (database query lines left out)
+  > [R1] Sending account locked notice (guest account, 15 minutes)
+  > [EMAIL] Resend error: {
+  >   message: 'API key is invalid',
+  >   name: 'validation_error',
+  >   statusCode: 401
+  > [R1] Sending account locked notice (admin account, 15 minutes)
+  > [EMAIL] Resend error: {
+  >   message: 'API key is invalid',
+  >   name: 'validation_error',
+  >   statusCode: 401
+Counted  : 3 accounts locked, 2 emails tried (none for the unknown email)
+NOTE     : no email arrives in this test, because the local Resend key is a placeholder.
+RESULT   : PASS. The app tries to email the owner of every locked account.
+================================================================================================
+
+Run finished 2026-12-16 12:18:36, took 23 s.
+Local attempt counters cleared at the end, so normal logins work.

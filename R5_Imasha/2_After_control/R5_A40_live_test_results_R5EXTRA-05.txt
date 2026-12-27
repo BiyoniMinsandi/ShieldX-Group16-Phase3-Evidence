@@ -1,0 +1,23 @@
+R5 live tests by the reviewer: PR #3 (34b5c3b) merged with main (6cda846), 16 Dec 2026
+Production build on localhost:3001, local copy of the database, fake guest and PayHere values.
+
+WORKS
+Booking status: no cookie / own / another booking's cookie     403 / 200 / 403
+Booking status: another booking's cookie renamed to this one   403
+PayHere checkout: no cookie / another booking / own            403 / 403 / 200
+Price sent by the browser (1)                                  ignored, server price 94600 used
+Payment notification, wrong secret / empty secret              400 / 400
+Signed notification with a wrong amount                        booking stays PENDING, 0 payments saved
+Booking with payment method "free"                             400
+Booking with a bad email                                       400
+Admin export, search, notifications, audit log (logged in)     200 / 200 / 200 / 200
+The same without login                                         401 / 401 / 401 / 401
+
+STILL TO FIX
+1. Expired 50% coupon                                          accepted, total 47300 instead of 94600
+2. Check-out before check-in                                   accepted, total 0
+   Dates in the past                                           accepted
+   Guests -5                                                   accepted
+3. Second booking, same rooms and dates                        accepted
+4. 12 slow unfinished requests to the notify route             real notification gets 503, works again after about 5 seconds
+5. Receipt upload with only the booking number                 accepted (shared with R2)

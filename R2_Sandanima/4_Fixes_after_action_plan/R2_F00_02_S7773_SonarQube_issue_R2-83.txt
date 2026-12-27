@@ -1,0 +1,16 @@
+SonarQube issue for FIX1 (action plan row AP-07) - your "before" reference
+Taken from the leader's SonarQube scan of main after PR #7 (commit d965788, 18 Dec 2026).
+SonarQube runs on the leader's laptop, so you do not need to open it.
+
+Project:   shieldx-hotel
+Rule:      typescript:S7773
+Message:   Prefer `Number.NaN` over `NaN`.
+File:      app/api/bookings/upload-receipt/route.ts
+Line:      35
+Type:      Code smell (reliability), severity Minor (action plan: Medium, because it is the new issue that fails the quality gate)
+Status:    OPEN
+Created:   17 Dec 2026 (PR #7 branch analysis)
+
+The leader takes the SonarQube screenshots:
+  R2_FIX1_before_sonar_issue.png  (issue open, before your fix)
+  R2_FIX1_after_sonar_closed.png  (issue closed, after your PR is merged and main is scanned)

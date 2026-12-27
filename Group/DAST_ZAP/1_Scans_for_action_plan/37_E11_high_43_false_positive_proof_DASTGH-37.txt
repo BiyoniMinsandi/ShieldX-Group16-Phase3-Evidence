@@ -1,0 +1,22 @@
+ZAP High alert 43 - why it is a false positive (run 5 report + leader's test, 23 Dec 2026)
+
+A) What ZAP reported (run 5, report_json.json)
+   Alert:      Source Code Disclosure - File Inclusion (ZAP rule 43), risk High, confidence Medium, CWE-541
+   URL:        GET /_next/image?q=75&url=%2Fimages%2Fteam%2F4.jpeg&w=640   parameter: url
+   Attack:     url=/image          Evidence: (empty)
+   ZAP's note: "The output for the source code filename [/image] differs sufficiently from that of
+               the random parameter [sdlefftxvtkchyoldxlzhcxfybioboxmgbzdqo], at [26%], compared to
+               a threshold of [75%]"
+   -> ZAP only saw two DIFFERENT answers. It did not see any source code (evidence is empty).
+
+B) Leader's test on the same app code (main e41ce13, local server, same requests)
+   GET /_next/image?...url=/images/team/4.jpeg  -> 200 image/jpeg, 53,250 bytes (the real photo)
+   GET /_next/image?...url=/image               -> 400 "The requested resource isn't a valid image."
+   GET /_next/image?...url=<ZAP random value>   -> 400 "\"url\" parameter is invalid"
+   GET /_next/image?...url=/../../package.json  -> 400 "The requested resource isn't a valid image."
+   GET /_next/image?...url=/../.env             -> 400 "The requested resource isn't a valid image."
+
+C) Result: FALSE POSITIVE (row AP-54, Accepted)
+   The two answers ZAP compared are two different short error messages from the Next.js image
+   optimizer. It only returns real image files; path traversal to package.json or .env returns the
+   same error and no file content.

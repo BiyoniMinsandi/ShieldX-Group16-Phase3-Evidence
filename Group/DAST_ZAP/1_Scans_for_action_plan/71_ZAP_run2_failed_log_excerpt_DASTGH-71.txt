@@ -1,0 +1,14 @@
+ZAP workflow run 2 (51332312128, commit e6373b0) - setup steps and build passed; app failed to serve pages, ZAP not started
+Step 9 'Start the app and wait for /home' (gh run view --log-failed, excerpt):
+
+}
+TypeError: Invalid URL
+    at new URL (node:internal/url:818:25)
+    at t.default (/home/runner/work/white-vintage-bungalow-shieldx-group16/white-vintage-bungalow-shieldx-group16/.next/server/chunks/1159.js:1:19705)
+  code: 'ERR_INVALID_URL',
+  input: '',
+^[[36;1mecho "App did not start"; tail -n 50 app.log; exit 1^[[0m
+##[error]Process completed with exit code 1.
+
+Cause: the workflow's .env had NEXTAUTH_URL_INTERNAL= (empty). next.config.mjs uses '??', so the empty value
+is kept and NextAuth calls new URL('') -> Invalid URL. Fix: set NEXTAUTH_URL_INTERNAL=http://localhost:3000.

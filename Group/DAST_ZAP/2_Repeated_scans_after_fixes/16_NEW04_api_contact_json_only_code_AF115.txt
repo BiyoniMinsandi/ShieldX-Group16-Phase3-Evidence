@@ -1,0 +1,42 @@
+NEW-04 mitigation check, main 8bb86d7 (code read only, nothing run)
+
+app/api/contact/route.ts
+     4	import { readJsonBody } from '@/lib/request-validation';
+     8	export async function POST(req: NextRequest) {
+     9	    try {
+    10	        // Parse the body and enforce request size restrictions
+    11	        const parsed = await readJsonBody(req);
+    12	        if (!parsed.ok) {
+    19	            const error =
+    20	                parsed.status === 413
+    21	                    ? 'Request body is too large.'
+    22	                    : parsed.status === 415
+    23	                        ? 'Content type must be application/json.'
+    24	                        : 'Invalid request body.';
+    25	
+    26	            return NextResponse.json(
+    27	                { error, requestId },
+    28	                { status: parsed.status }
+    29	            );
+
+lib/request-validation.ts
+    19	export async function readJsonBody(
+    20	    request: Request,
+    21	    maxBytes = MAX_JSON_BODY_BYTES
+    22	): Promise<RequestParseResult> {
+    23	    const contentType = request.headers
+    24	        .get('content-type')
+    25	        ?.split(';')[0]
+    26	        .trim()
+    27	        .toLowerCase();
+    28	
+    29	    if (contentType !== 'application/json') {
+    30	        return {
+    31	            ok: false,
+    32	            status: 415,
+    33	            reason: 'unsupported_content_type',
+    34	        };
+    35	    }
+
+Rate limit: none on /api/contact. lib/rate-limit.ts is used only by the auth routes
+(login, register, send-otp, verify-mfa, resend-mfa-code, nextauth). /api is outside the middleware matcher.

@@ -1,0 +1,35 @@
+ZAP API active scan, PASS 1 - job log, ZAP step (run 51404519631, 23 Dec 2026). Secrets masked by GitHub (***).
+App commit scanned: e41ce13 (same as full scan run 5); workflow commit caa5178 (PR #17)
+
+18:21:49 Starting ZAP: /zap/zap.sh -daemon -host 127.0.0.1 -port 8090 -Xmx3g -addonupdate -addoninstall pscanrulesBeta -addoninstall ascanrulesBeta -config api.disablekey=true -config database.recoverylog=false -config scanner.threadPerHost=2 -config scanner.maxScanDurationInMins=60
+18:22:12 ZAP 2.17.1 started
+18:22:12 Sent GET /api/auth/session -> 200
+18:22:13 Sent GET /api/exchange-rates -> 200
+18:22:13 Sent GET /api/pricing-settings -> 200
+18:22:13 Sent GET /api/rooms -> 200
+18:22:13 Sent POST /api/rooms/availability -> 200  body: {"roomSlugs": ["deluxe-room", "family-room"]}
+18:22:13 Sent POST /api/chatbot -> 503  body: {"messages": [{"role": "user", "content": "What time is check-in?"}]}  ({"error":"Chatbot is not configured yet. Add GEMINI_API_KEY to .env to enable it."})
+18:22:13 Sent GET /?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+18:22:13 Sent GET /about?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+18:22:13 Sent GET /booking?_rsc=7d3ea (header RSC: 1) -> 200 text/x-component
+18:22:13 Sent GET /booking?room=deluxe-room&guests=2&_rsc=17khw (header RSC: 1) -> 200 text/x-component
+18:22:13 Sent GET /contact?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+18:22:13 Sent GET /gallery?_rsc=145jg (header RSC: 1) -> 200 text/x-component
+18:22:13 Sent GET /home?_rsc=mfjw8 (header RSC: 1) -> 200 text/x-component
+18:22:13 Sent GET /privacy?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+18:22:13 Sent GET /refund-policy?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+18:22:13 Sent GET /rooms/deluxe-room?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+18:22:13 Sent GET /rooms/family-room?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+18:22:13 Sent GET /rooms/junior-suite?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+18:22:13 Sent GET /rooms/premium-suite?_rsc=mxmij (header RSC: 1) -> 200 text/x-component
+18:22:14 Sent GET /rooms?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+18:22:14 Sent GET /services?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+18:22:14 Sent GET /terms?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+18:22:19 URLs in ZAP's site tree before the active scan: 26
+18:22:19 Active scan 0 started (default policy, recurse over the site tree)
+18:22:19 Active scan progress 0%, 0 min
+18:31:21 Active scan progress 23%, 9 min
+19:21:33 Active scan progress 24%, 59 min
+19:22:33 Active scan finished: state FINISHED, progress 25%, 76926 requests, 3613 s
+19:22:33 Final alerts: 5 types, all Low/Informational (10010, 90004 CORP, 10049 x2, 10112). Medium: 0. High: 0.
+Lowest available RAM during the scan: 124 MB; disk free at the end: 5.8 GB (DOM XSS browser).

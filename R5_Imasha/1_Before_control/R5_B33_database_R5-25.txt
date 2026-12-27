@@ -1,0 +1,22 @@
+current_database |        current_timestamp         
+------------------+----------------------------------
+ r5_ui_before     | 2026-12-15 21:55:36.787956+05:30
+(1 row)
+
+    bookingNumber     |  status   | paymentStatus | totalAmount | payment_amount | payment_state 
+----------------------+-----------+---------------+-------------+----------------+---------------
+ WVB-2026-05AE2525    | CONFIRMED | PAID          |     1000.00 |        2000.00 | PAID
+ WVB-2026-05AE2525-R2 | CONFIRMED | PAID          |     1000.00 |                | 
+ WVB-2026-MOL1A3      | PENDING   | PENDING       |    16500.00 |                | 
+ WVB-2026-YVYYKT      | PENDING   | PENDING       |    16500.00 |                | 
+(4 rows)
+
+ action | count 
+--------+-------
+(0 rows)
+
+       indexname       
+-----------------------
+ Payment_bookingId_key
+ Payment_pkey
+(2 rows)

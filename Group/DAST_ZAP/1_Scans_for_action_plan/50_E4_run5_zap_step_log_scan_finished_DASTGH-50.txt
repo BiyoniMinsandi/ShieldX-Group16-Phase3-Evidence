@@ -1,0 +1,37 @@
+ZAP run 5 - ZAP full scan step, key log lines (job log; secrets are shown as *** by GitHub)
+Browser spider (-j) was OFF because of the runner's memory limit; traditional spider + 7 seeded pages.
+
+15:05:47   cmd_options: -m 15 -T 20 --hook=/zap/wrk/.zap/zap_hooks.py -z "-Xmx3g -config scanner.maxScanDurationInMins=180 -config scanner.threadPerHost=2"
+15:05:47 docker pull ghcr.io/zaproxy/zaproxy:stable -q
+15:06:12 docker run -v <workspace>:/zap/wrk/:rw --network=host -e ZAP_AUTH_HEADER -e ZAP_AUTH_HEADER_VALUE -e ZAP_AUTH_HEADER_SITE -t ghcr.io/zaproxy/zaproxy:stable zap-full-s
+15:06:41 Seeding http://localhost:3000/home
+15:06:41 Seeding http://localhost:3000/rooms
+15:06:42 Seeding http://localhost:3000/rooms/deluxe-room
+15:06:42 Seeding http://localhost:3000/booking
+15:06:42 Seeding http://localhost:3000/booking/upload-receipt
+15:06:42 Seeding http://localhost:3000/contact
+15:06:42 Seeding http://localhost:3000/admin/login
+15:07:01 === ZAP alert summary (after spiders, before active scan): 12 alert types ===
+15:07:01   URLs found: 125 | key pages: /home yes, /rooms yes, /rooms/deluxe-room yes, /booking yes, /booking/upload-receipt yes, /contact yes, /admin/login yes
+15:07:01 Partial report saved (after spiders, before active scan)
+15:17:02 === ZAP alert summary (during active scan): 14 alert types ===
+15:17:02   URLs found: 125 | key pages: /home yes, /rooms yes, /rooms/deluxe-room yes, /booking yes, /booking/upload-receipt yes, /contact yes, /admin/login yes
+15:17:02 Partial report saved (during active scan)
+15:27:04 === ZAP alert summary (during active scan): 14 alert types ===
+15:27:04   URLs found: 125 | key pages: /home yes, /rooms yes, /rooms/deluxe-room yes, /booking yes, /booking/upload-receipt yes, /contact yes, /admin/login yes
+15:27:04 Partial report saved (during active scan)
+15:37:05 === ZAP alert summary (during active scan): 14 alert types ===
+15:37:05   URLs found: 125 | key pages: /home yes, /rooms yes, /rooms/deluxe-room yes, /booking yes, /booking/upload-receipt yes, /contact yes, /admin/login yes
+15:37:06 Partial report saved (during active scan)
+15:47:06 === ZAP alert summary (during active scan): 15 alert types ===
+15:47:06   URLs found: 125 | key pages: /home yes, /rooms yes, /rooms/deluxe-room yes, /booking yes, /booking/upload-receipt yes, /contact yes, /admin/login yes
+15:47:06 Partial report saved (during active scan)
+15:50:38 Active scan finished: state FINISHED, progress 100%
+15:50:39 === ZAP alert summary (after active scan): 17 alert types ===
+15:50:39   URLs found: 125 | key pages: /home yes, /rooms yes, /rooms/deluxe-room yes, /booking yes, /booking/upload-receipt yes, /contact yes, /admin/login yes
+15:50:39 Partial report saved (after active scan)
+15:50:39 Total of 127 URLs
+15:50:42 FAIL-NEW: 0	FAIL-INPROG: 0	WARN-NEW: 9	WARN-INPROG: 0	INFO: 0	IGNORE: 0	PASS: 134
+
+Memory during the scan (every 2 min, from the hook): lowest available RAM 755 MB of 7,931 MB; swap used up to 5.6 GB;
+disk free 25.3 GB at start, 15.6 GB at the end. Upload step: zap-full-report uploaded (82,706 bytes).

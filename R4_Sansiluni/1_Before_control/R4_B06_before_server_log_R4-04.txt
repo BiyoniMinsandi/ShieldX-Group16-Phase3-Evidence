@@ -1,0 +1,285 @@
+  ▲ Next.js 14.2.33
+  - Local:        http://localhost:3000
+  - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 3.1s
+ ✓ Compiled /middleware in 219ms (73 modules)
+ ○ Compiling / ...
+Browserslist: browsers data (caniuse-lite) is 12 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ✓ Compiled / in 4.2s (600 modules)
+ ✓ Compiled in 534ms (286 modules)
+ GET / 307 in 4768ms
+ ○ Compiling /home ...
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../typescript/lib/typescript' in c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build for build dependencies doesn't lead to expected result 'C:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\typescript\lib\typescript.js', but to 'c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\typescript\lib\typescript.js' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../typescript/lib/typescript (expected C:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\typescript\lib\typescript.js)
+<w>  at file dependencies c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\load-jsconfig.js
+<w>  at file c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\load-jsconfig.js
+<w>  at file dependencies c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\webpack-config.js
+<w>  at file c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\webpack-config.js
+<w>  at file dependencies c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at file c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at resolve commonjs c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+ ✓ Compiled /home in 6.6s (1709 modules)
+ GET /home 200 in 6999ms
+ ✓ Compiled /api/auth/[...nextauth] in 335ms (907 modules)
+ ✓ Compiled /favicon.ico in 1ms (1138 modules)
+ ✓ Compiled in 1ms (1167 modules)
+ ✓ Compiled in 1ms (1167 modules)
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 4751ms
+ ✓ Compiled in 1ms (1167 modules)
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 5508ms
+ ✓ Compiled in 0ms (1167 modules)
+ GET /favicon.ico 200 in 3047ms
+ ✓ Compiled in 1ms (1167 modules)
+ GET /api/auth/session 200 in 6301ms
+ ✓ Compiled in 0ms (1167 modules)
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 1786ms
+ ✓ Compiled in 1ms (1167 modules)
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 1373ms
+ ✓ Compiled in 1ms (1167 modules)
+ ✓ Compiled in 1ms (1167 modules)
+ GET /api/auth/session 200 in 1096ms
+ ✓ Compiled in 1ms (1167 modules)
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 1292ms
+ ✓ Compiled in 1ms (1167 modules)
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 1322ms
+ ✓ Compiled /api/auth/register in 1ms (1167 modules)
+ ✓ Compiled in 1ms (1169 modules)
+ GET /api/auth/session 200 in 1533ms
+ ✓ Compiled in 1ms (1169 modules)
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 1497ms
+ ✓ Compiled in 1ms (1169 modules)
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 1446ms
+ ✓ Compiled in 1ms (1169 modules)
+prisma:query SELECT "public"."User"."id", "public"."User"."email", "public"."User"."phone", "public"."User"."name", "public"."User"."password", "public"."User"."role"::text, "public"."User"."avatarUrl", "public"."User"."country", "public"."User"."address", "public"."User"."preferredLanguage", "public"."User"."phoneVerified", "public"."User"."emailVerified", "public"."User"."loyaltyPoints", "public"."User"."loyaltyTier"::text, "public"."User"."createdAt", "public"."User"."updatedAt" FROM "public"."User" WHERE ("public"."User"."email" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query INSERT INTO "public"."User" ("id","email","phone","name","password","role","preferredLanguage","phoneVerified","loyaltyPoints","loyaltyTier","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,CAST($6::text AS "public"."Role"),$7,$8,$9,CAST($10::text AS "public"."LoyaltyTier"),$11,$12) RETURNING "public"."User"."id", "public"."User"."name", "public"."User"."email"
+ POST /api/auth/register 200 in 2337ms
+ GET /api/auth/session 200 in 1815ms
+ GET /api/auth/providers 200 in 273ms
+ GET /api/auth/csrf 200 in 48ms
+prisma:query SELECT "public"."User"."id", "public"."User"."email", "public"."User"."phone", "public"."User"."name", "public"."User"."password", "public"."User"."role"::text, "public"."User"."avatarUrl", "public"."User"."country", "public"."User"."address", "public"."User"."preferredLanguage", "public"."User"."phoneVerified", "public"."User"."emailVerified", "public"."User"."loyaltyPoints", "public"."User"."loyaltyTier"::text, "public"."User"."createdAt", "public"."User"."updatedAt" FROM "public"."User" WHERE ("public"."User"."email" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ POST /api/auth/callback/credentials 200 in 548ms
+ GET /api/auth/session 200 in 53ms
+ GET /home 200 in 220ms
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 63ms
+ GET /api/auth/session 200 in 113ms
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 125ms
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 110ms
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 85ms
+ GET /api/auth/session 200 in 105ms
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 96ms
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 89ms
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 96ms
+ GET /api/auth/session 200 in 120ms
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 115ms
+ GET /api/auth/session 200 in 70ms
+ GET /favicon.ico 200 in 34ms
+ POST /api/auth/register 400 in 36ms
+prisma:query SELECT "public"."User"."id", "public"."User"."email", "public"."User"."phone", "public"."User"."name", "public"."User"."password", "public"."User"."role"::text, "public"."User"."avatarUrl", "public"."User"."country", "public"."User"."address", "public"."User"."preferredLanguage", "public"."User"."phoneVerified", "public"."User"."emailVerified", "public"."User"."loyaltyPoints", "public"."User"."loyaltyTier"::text, "public"."User"."createdAt", "public"."User"."updatedAt" FROM "public"."User" WHERE ("public"."User"."email" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query INSERT INTO "public"."User" ("id","email","phone","name","password","role","preferredLanguage","phoneVerified","loyaltyPoints","loyaltyTier","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,CAST($6::text AS "public"."Role"),$7,$8,$9,CAST($10::text AS "public"."LoyaltyTier"),$11,$12) RETURNING "public"."User"."id", "public"."User"."name", "public"."User"."email"
+ POST /api/auth/register 200 in 738ms
+prisma:query SELECT "public"."User"."id", "public"."User"."email", "public"."User"."phone", "public"."User"."name", "public"."User"."password", "public"."User"."role"::text, "public"."User"."avatarUrl", "public"."User"."country", "public"."User"."address", "public"."User"."preferredLanguage", "public"."User"."phoneVerified", "public"."User"."emailVerified", "public"."User"."loyaltyPoints", "public"."User"."loyaltyTier"::text, "public"."User"."createdAt", "public"."User"."updatedAt" FROM "public"."User" WHERE ("public"."User"."email" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT 1
+prisma:query INSERT INTO "public"."User" ("id","email","phone","name","password","role","preferredLanguage","phoneVerified","loyaltyPoints","loyaltyTier","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,CAST($6::text AS "public"."Role"),$7,$8,$9,CAST($10::text AS "public"."LoyaltyTier"),$11,$12) RETURNING "public"."User"."id", "public"."User"."name", "public"."User"."email"
+ POST /api/auth/register 200 in 783ms
+prisma:query SELECT "public"."User"."id", "public"."User"."email", "public"."User"."phone", "public"."User"."name", "public"."User"."password", "public"."User"."role"::text, "public"."User"."avatarUrl", "public"."User"."country", "public"."User"."address", "public"."User"."preferredLanguage", "public"."User"."phoneVerified", "public"."User"."emailVerified", "public"."User"."loyaltyPoints", "public"."User"."loyaltyTier"::text, "public"."User"."createdAt", "public"."User"."updatedAt" FROM "public"."User" WHERE ("public"."User"."email" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query INSERT INTO "public"."User" ("id","email","phone","name","password","role","preferredLanguage","phoneVerified","loyaltyPoints","loyaltyTier","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,CAST($6::text AS "public"."Role"),$7,$8,$9,CAST($10::text AS "public"."LoyaltyTier"),$11,$12) RETURNING "public"."User"."id", "public"."User"."name", "public"."User"."email"
+ POST /api/auth/register 200 in 739ms
+prisma:query SELECT "public"."User"."id", "public"."User"."email", "public"."User"."phone", "public"."User"."name", "public"."User"."password", "public"."User"."role"::text, "public"."User"."avatarUrl", "public"."User"."country", "public"."User"."address", "public"."User"."preferredLanguage", "public"."User"."phoneVerified", "public"."User"."emailVerified", "public"."User"."loyaltyPoints", "public"."User"."loyaltyTier"::text, "public"."User"."createdAt", "public"."User"."updatedAt" FROM "public"."User" WHERE ("public"."User"."email" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query INSERT INTO "public"."User" ("id","email","phone","name","password","role","preferredLanguage","phoneVerified","loyaltyPoints","loyaltyTier","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,CAST($6::text AS "public"."Role"),$7,$8,$9,CAST($10::text AS "public"."LoyaltyTier"),$11,$12) RETURNING "public"."User"."id", "public"."User"."name", "public"."User"."email"
+ POST /api/auth/register 200 in 855ms
+ GET / 307 in 170ms
+ GET /home 200 in 121ms
+ GET /favicon.ico 200 in 46ms
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 65ms
+ GET /api/auth/session 200 in 113ms
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 135ms
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 126ms
+ GET /api/auth/session 200 in 93ms
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 105ms
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 105ms
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 100ms
+ GET /api/auth/session 200 in 126ms
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 111ms
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 109ms
+ GET /api/auth/session 200 in 88ms
+prisma:query SELECT "public"."User"."id", "public"."User"."email", "public"."User"."phone", "public"."User"."name", "public"."User"."password", "public"."User"."role"::text, "public"."User"."avatarUrl", "public"."User"."country", "public"."User"."address", "public"."User"."preferredLanguage", "public"."User"."phoneVerified", "public"."User"."emailVerified", "public"."User"."loyaltyPoints", "public"."User"."loyaltyTier"::text, "public"."User"."createdAt", "public"."User"."updatedAt" FROM "public"."User" WHERE ("public"."User"."email" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query INSERT INTO "public"."User" ("id","email","phone","name","password","role","preferredLanguage","phoneVerified","loyaltyPoints","loyaltyTier","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,CAST($6::text AS "public"."Role"),$7,$8,$9,CAST($10::text AS "public"."LoyaltyTier"),$11,$12) RETURNING "public"."User"."id", "public"."User"."name", "public"."User"."email"
+ POST /api/auth/register 200 in 780ms
+ GET /api/auth/providers 200 in 55ms
+ GET /api/auth/csrf 200 in 46ms
+prisma:query SELECT "public"."User"."id", "public"."User"."email", "public"."User"."phone", "public"."User"."name", "public"."User"."password", "public"."User"."role"::text, "public"."User"."avatarUrl", "public"."User"."country", "public"."User"."address", "public"."User"."preferredLanguage", "public"."User"."phoneVerified", "public"."User"."emailVerified", "public"."User"."loyaltyPoints", "public"."User"."loyaltyTier"::text, "public"."User"."createdAt", "public"."User"."updatedAt" FROM "public"."User" WHERE ("public"."User"."email" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ POST /api/auth/callback/credentials 200 in 801ms
+ GET /api/auth/session 200 in 54ms
+ GET /home 200 in 143ms
+ GET /favicon.ico 200 in 98ms
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 112ms
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 171ms
+ GET /api/auth/session 200 in 169ms
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 125ms
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 94ms
+ GET /api/auth/session 200 in 108ms
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 129ms
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 128ms
+ GET /api/auth/session 200 in 111ms
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/exchange-rates 200 in 112ms
+ GET /api/pricing-settings 200 in 98ms
+ GET /api/auth/session 200 in 84ms
+ ○ Compiling /admin/login ...
+ ✓ Compiled /admin/login in 1570ms (2049 modules)
+ GET /admin/login 200 in 1827ms
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../typescript/lib/typescript' in c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build for build dependencies doesn't lead to expected result 'C:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\typescript\lib\typescript.js', but to 'c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\typescript\lib\typescript.js' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../typescript/lib/typescript (expected C:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\typescript\lib\typescript.js)
+<w>  at file dependencies c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\load-jsconfig.js
+<w>  at file c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\load-jsconfig.js
+<w>  at file dependencies c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\webpack-config.js
+<w>  at file c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\webpack-config.js
+<w>  at file dependencies c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at file c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at file dependencies c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file dependencies c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file dependencies c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file dependencies c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file dependencies c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\swc\index.js
+<w>  at file c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\swc\index.js
+<w>  at file dependencies c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\webpack\loaders\next-barrel-loader.js
+<w>  at file c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\webpack\loaders\next-barrel-loader.js
+<w>  at resolve commonjs c:\Users\Suwe\OneDrive\ドキュメント\CIS Project\white-vintage-bungalow-shieldx-group16\node_modules\next\dist\build\webpack\loaders\next-barrel-loader.js
+ GET /favicon.ico 200 in 54ms
+prisma:query SELECT 1
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 91ms
+ GET /api/auth/session 200 in 132ms
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 162ms
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+ GET /api/exchange-rates 200 in 135ms
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/pricing-settings 200 in 108ms
+ GET /api/auth/session 200 in 118ms
+ ○ Compiling /api/auth/login ...
+ ✓ Compiled /api/auth/login in 3.5s (1293 modules)
+prisma:query SELECT "public"."Admin"."id", "public"."Admin"."name", "public"."Admin"."email", "public"."Admin"."passwordHash", "public"."Admin"."role"::text, "public"."Admin"."avatarUrl", "public"."Admin"."isActive", "public"."Admin"."createdAt", "public"."Admin"."updatedAt" FROM "public"."Admin" WHERE ("public"."Admin"."email" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query BEGIN
+prisma:query UPDATE "public"."AdminLoginCode" SET "used" = $1 WHERE ("public"."AdminLoginCode"."adminId" = $2 AND "public"."AdminLoginCode"."used" = $3)
+prisma:query COMMIT
+prisma:query INSERT INTO "public"."AdminLoginCode" ("id","adminId","code","expiresAt","used","attempts","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."AdminLoginCode"."id", "public"."AdminLoginCode"."adminId", "public"."AdminLoginCode"."code", "public"."AdminLoginCode"."expiresAt", "public"."AdminLoginCode"."used", "public"."AdminLoginCode"."attempts", "public"."AdminLoginCode"."createdAt"
+[MFA] Login code for admin@shieldx.test: 317427
+[EMAIL] Resend error: {
+  message: 'API key is invalid',
+  name: 'validation_error',
+  statusCode: 401
+}
+prisma:query INSERT INTO "public"."AuditLog" ("id","actor","action","entityType","metadata","createdAt") VALUES ($1,$2,$3,$4,$5,$6) RETURNING "public"."AuditLog"."id", "public"."AuditLog"."actor", "public"."AuditLog"."action", "public"."AuditLog"."entityType", "public"."AuditLog"."entityId", "public"."AuditLog"."metadata", "public"."AuditLog"."createdAt"
+ POST /api/auth/login 200 in 5741ms
+ ○ Compiling /api/auth/verify-mfa ...
+ ✓ Compiled /api/auth/verify-mfa in 646ms (1295 modules)
+prisma:query SELECT "public"."AdminLoginCode"."id", "public"."AdminLoginCode"."adminId", "public"."AdminLoginCode"."code", "public"."AdminLoginCode"."expiresAt", "public"."AdminLoginCode"."used", "public"."AdminLoginCode"."attempts", "public"."AdminLoginCode"."createdAt" FROM "public"."AdminLoginCode" WHERE ("public"."AdminLoginCode"."adminId" = $1 AND "public"."AdminLoginCode"."used" = $2 AND "public"."AdminLoginCode"."expiresAt" > $3) ORDER BY "public"."AdminLoginCode"."createdAt" DESC LIMIT $4 OFFSET $5
+prisma:query SELECT "public"."Admin"."id", "public"."Admin"."name", "public"."Admin"."email", "public"."Admin"."passwordHash", "public"."Admin"."role"::text, "public"."Admin"."avatarUrl", "public"."Admin"."isActive", "public"."Admin"."createdAt", "public"."Admin"."updatedAt" FROM "public"."Admin" WHERE ("public"."Admin"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query UPDATE "public"."AdminLoginCode" SET "used" = $1 WHERE ("public"."AdminLoginCode"."id" = $2 AND 1=1) RETURNING "public"."AdminLoginCode"."id", "public"."AdminLoginCode"."adminId", "public"."AdminLoginCode"."code", "public"."AdminLoginCode"."expiresAt", "public"."AdminLoginCode"."used", "public"."AdminLoginCode"."attempts", "public"."AdminLoginCode"."createdAt"
+prisma:query INSERT INTO "public"."AuditLog" ("id","actor","action","entityType","metadata","createdAt") VALUES ($1,$2,$3,$4,$5,$6) RETURNING "public"."AuditLog"."id", "public"."AuditLog"."actor", "public"."AuditLog"."action", "public"."AuditLog"."entityType", "public"."AuditLog"."entityId", "public"."AuditLog"."metadata", "public"."AuditLog"."createdAt"
+ POST /api/auth/verify-mfa 200 in 791ms
+ ○ Compiling /admin/dashboard ...
+ ✓ Compiled /admin/dashboard in 2.3s (2273 modules)
+ GET /favicon.ico 200 in 103ms
+ ○ Compiling /api/admin/profile ...
+ ✓ Compiled /api/admin/profile in 618ms (1416 modules)
+ ✓ Compiled (1418 modules)
+prisma:query SELECT "public"."Admin"."id", "public"."Admin"."isActive" FROM "public"."Admin" WHERE ("public"."Admin"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."Admin"."id", "public"."Admin"."isActive" FROM "public"."Admin" WHERE ("public"."Admin"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."ContactMessage"."id", "public"."ContactMessage"."firstName", "public"."ContactMessage"."email", "public"."ContactMessage"."phone", "public"."ContactMessage"."subject", "public"."ContactMessage"."message", "public"."ContactMessage"."status"::text, "public"."ContactMessage"."starred", "public"."ContactMessage"."adminReply", "public"."ContactMessage"."repliedAt", "public"."ContactMessage"."createdAt", "public"."ContactMessage"."updatedAt" FROM "public"."ContactMessage" WHERE "public"."ContactMessage"."status" = CAST($1::text AS "public"."ContactMessageStatus") ORDER BY "public"."ContactMessage"."createdAt" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."Admin"."id", "public"."Admin"."avatarUrl" FROM "public"."Admin" WHERE ("public"."Admin"."email" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/admin/profile?email=admin%40shieldx.test 200 in 1557ms
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."ContactMessage"."id" FROM "public"."ContactMessage" WHERE "public"."ContactMessage"."status" = CAST($1::text AS "public"."ContactMessageStatus") OFFSET $2) AS "sub"
+prisma:query SELECT "public"."BankTransferReceipt"."id", "public"."BankTransferReceipt"."bookingId", "public"."BankTransferReceipt"."transactionRef", "public"."BankTransferReceipt"."transferDate", "public"."BankTransferReceipt"."amountPaid", "public"."BankTransferReceipt"."receiptUrl", "public"."BankTransferReceipt"."notes", "public"."BankTransferReceipt"."status"::text, "public"."BankTransferReceipt"."reviewedAt", "public"."BankTransferReceipt"."reviewedBy", "public"."BankTransferReceipt"."createdAt" FROM "public"."BankTransferReceipt" WHERE "public"."BankTransferReceipt"."status" = CAST($1::text AS "public"."ReceiptStatus") ORDER BY "public"."BankTransferReceipt"."createdAt" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."Booking"."id", "public"."Booking"."bookingNumber", "public"."Booking"."userId", "public"."Booking"."guestCheckoutId", "public"."Booking"."roomId", "public"."Booking"."checkIn", "public"."Booking"."checkOut", "public"."Booking"."guests", "public"."Booking"."totalAmount", "public"."Booking"."status"::text, "public"."Booking"."paymentStatus"::text, "public"."Booking"."paymentMethod", "public"."Booking"."specialRequests", "public"."Booking"."pointsEarned", "public"."Booking"."source"::text, "public"."Booking"."createdAt", "public"."Booking"."updatedAt" FROM "public"."Booking" WHERE "public"."Booking"."id" IN ($1) OFFSET $2
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."BankTransferReceipt"."id" FROM "public"."BankTransferReceipt" WHERE "public"."BankTransferReceipt"."status" = CAST($1::text AS "public"."ReceiptStatus") OFFSET $2) AS "sub"
+ GET /api/admin/notifications 200 in 1622ms
+ GET /favicon.ico 200 in 76ms
+prisma:query SELECT "public"."Admin"."id", "public"."Admin"."isActive" FROM "public"."Admin" WHERE ("public"."Admin"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."ContactMessage"."id" FROM "public"."ContactMessage" WHERE "public"."ContactMessage"."status" = CAST($1::text AS "public"."ContactMessageStatus") OFFSET $2) AS "sub"
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."BankTransferReceipt"."id" FROM "public"."BankTransferReceipt" WHERE "public"."BankTransferReceipt"."status" = CAST($1::text AS "public"."ReceiptStatus") OFFSET $2) AS "sub"
+prisma:query SELECT "public"."ContactMessage"."id", "public"."ContactMessage"."firstName", "public"."ContactMessage"."email", "public"."ContactMessage"."phone", "public"."ContactMessage"."subject", "public"."ContactMessage"."message", "public"."ContactMessage"."status"::text, "public"."ContactMessage"."starred", "public"."ContactMessage"."adminReply", "public"."ContactMessage"."repliedAt", "public"."ContactMessage"."createdAt", "public"."ContactMessage"."updatedAt" FROM "public"."ContactMessage" WHERE "public"."ContactMessage"."status" = CAST($1::text AS "public"."ContactMessageStatus") ORDER BY "public"."ContactMessage"."createdAt" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."BankTransferReceipt"."id", "public"."BankTransferReceipt"."bookingId", "public"."BankTransferReceipt"."transactionRef", "public"."BankTransferReceipt"."transferDate", "public"."BankTransferReceipt"."amountPaid", "public"."BankTransferReceipt"."receiptUrl", "public"."BankTransferReceipt"."notes", "public"."BankTransferReceipt"."status"::text, "public"."BankTransferReceipt"."reviewedAt", "public"."BankTransferReceipt"."reviewedBy", "public"."BankTransferReceipt"."createdAt" FROM "public"."BankTransferReceipt" WHERE "public"."BankTransferReceipt"."status" = CAST($1::text AS "public"."ReceiptStatus") ORDER BY "public"."BankTransferReceipt"."createdAt" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."Booking"."id", "public"."Booking"."bookingNumber", "public"."Booking"."userId", "public"."Booking"."guestCheckoutId", "public"."Booking"."roomId", "public"."Booking"."checkIn", "public"."Booking"."checkOut", "public"."Booking"."guests", "public"."Booking"."totalAmount", "public"."Booking"."status"::text, "public"."Booking"."paymentStatus"::text, "public"."Booking"."paymentMethod", "public"."Booking"."specialRequests", "public"."Booking"."pointsEarned", "public"."Booking"."source"::text, "public"."Booking"."createdAt", "public"."Booking"."updatedAt" FROM "public"."Booking" WHERE "public"."Booking"."id" IN ($1) OFFSET $2
+ GET /api/admin/notifications 200 in 116ms
+prisma:query SELECT "public"."Admin"."id", "public"."Admin"."isActive" FROM "public"."Admin" WHERE ("public"."Admin"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Booking"."id" FROM "public"."Booking" WHERE 1=1 OFFSET $1) AS "sub"
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Booking"."id" FROM "public"."Booking" WHERE "public"."Booking"."status" = CAST($1::text AS "public"."BookingStatus") OFFSET $2) AS "sub"
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Booking"."id" FROM "public"."Booking" WHERE "public"."Booking"."status" = CAST($1::text AS "public"."BookingStatus") OFFSET $2) AS "sub"
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Booking"."id" FROM "public"."Booking" WHERE "public"."Booking"."status" = CAST($1::text AS "public"."BookingStatus") OFFSET $2) AS "sub"
+prisma:query SELECT SUM("totalAmount") AS "_sum$totalAmount" FROM (SELECT "public"."Booking"."totalAmount" FROM "public"."Booking" WHERE "public"."Booking"."paymentStatus" = CAST($1::text AS "public"."PaymentStatus") OFFSET $2) AS "sub"
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Room"."id" FROM "public"."Room" WHERE 1=1 OFFSET $1) AS "sub"
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Booking"."id" FROM "public"."Booking" WHERE ("public"."Booking"."status" = CAST($1::text AS "public"."BookingStatus") AND "public"."Booking"."checkIn" <= $2 AND "public"."Booking"."checkOut" >= $3) OFFSET $4) AS "sub"
+prisma:query SELECT "public"."Booking"."id", "public"."Booking"."bookingNumber", "public"."Booking"."userId", "public"."Booking"."guestCheckoutId", "public"."Booking"."roomId", "public"."Booking"."checkIn", "public"."Booking"."checkOut", "public"."Booking"."guests", "public"."Booking"."totalAmount", "public"."Booking"."status"::text, "public"."Booking"."paymentStatus"::text, "public"."Booking"."paymentMethod", "public"."Booking"."specialRequests", "public"."Booking"."pointsEarned", "public"."Booking"."source"::text, "public"."Booking"."createdAt", "public"."Booking"."updatedAt" FROM "public"."Booking" WHERE 1=1 ORDER BY "public"."Booking"."createdAt" DESC LIMIT $1 OFFSET $2
+prisma:query SELECT "public"."GuestCheckout"."id", "public"."GuestCheckout"."email", "public"."GuestCheckout"."firstName", "public"."GuestCheckout"."lastName", "public"."GuestCheckout"."phone", "public"."GuestCheckout"."country", "public"."GuestCheckout"."nicNumber", "public"."GuestCheckout"."passportNumber", "public"."GuestCheckout"."claimedByUserId", "public"."GuestCheckout"."createdAt" FROM "public"."GuestCheckout" WHERE "public"."GuestCheckout"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."Admin"."id", "public"."Admin"."isActive" FROM "public"."Admin" WHERE ("public"."Admin"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."Room"."id", "public"."Room"."slug", "public"."Room"."name", "public"."Room"."description", "public"."Room"."price", "public"."Room"."maxGuests", "public"."Room"."size", "public"."Room"."beds" FROM "public"."Room" WHERE "public"."Room"."id" IN ($1,$2,$3,$4) OFFSET $5
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."BankTransferReceipt"."id" FROM "public"."BankTransferReceipt" WHERE "public"."BankTransferReceipt"."status" = CAST($1::text AS "public"."ReceiptStatus") OFFSET $2) AS "sub"
+prisma:query SELECT "public"."ContactMessage"."id", "public"."ContactMessage"."firstName", "public"."ContactMessage"."email", "public"."ContactMessage"."phone", "public"."ContactMessage"."subject", "public"."ContactMessage"."message", "public"."ContactMessage"."status"::text, "public"."ContactMessage"."starred", "public"."ContactMessage"."adminReply", "public"."ContactMessage"."repliedAt", "public"."ContactMessage"."createdAt", "public"."ContactMessage"."updatedAt" FROM "public"."ContactMessage" WHERE "public"."ContactMessage"."status" = CAST($1::text AS "public"."ContactMessageStatus") ORDER BY "public"."ContactMessage"."createdAt" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."BankTransferReceipt"."id", "public"."BankTransferReceipt"."bookingId", "public"."BankTransferReceipt"."transactionRef", "public"."BankTransferReceipt"."transferDate", "public"."BankTransferReceipt"."amountPaid", "public"."BankTransferReceipt"."receiptUrl", "public"."BankTransferReceipt"."notes", "public"."BankTransferReceipt"."status"::text, "public"."BankTransferReceipt"."reviewedAt", "public"."BankTransferReceipt"."reviewedBy", "public"."BankTransferReceipt"."createdAt" FROM "public"."BankTransferReceipt" WHERE "public"."BankTransferReceipt"."status" = CAST($1::text AS "public"."ReceiptStatus") ORDER BY "public"."BankTransferReceipt"."createdAt" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."ContactMessage"."id" FROM "public"."ContactMessage" WHERE "public"."ContactMessage"."status" = CAST($1::text AS "public"."ContactMessageStatus") OFFSET $2) AS "sub"
+prisma:query SELECT "public"."Booking"."id", "public"."Booking"."bookingNumber", "public"."Booking"."userId", "public"."Booking"."guestCheckoutId", "public"."Booking"."roomId", "public"."Booking"."checkIn", "public"."Booking"."checkOut", "public"."Booking"."guests", "public"."Booking"."totalAmount", "public"."Booking"."status"::text, "public"."Booking"."paymentStatus"::text, "public"."Booking"."paymentMethod", "public"."Booking"."specialRequests", "public"."Booking"."pointsEarned", "public"."Booking"."source"::text, "public"."Booking"."createdAt", "public"."Booking"."updatedAt" FROM "public"."Booking" WHERE "public"."Booking"."id" IN ($1) OFFSET $2
+ GET /api/admin/notifications 200 in 116ms
+prisma:query SELECT "public"."Task"."id", "public"."Task"."title", "public"."Task"."description", "public"."Task"."priority"::text, "public"."Task"."status"::text, "public"."Task"."category"::text, "public"."Task"."assignedTo", "public"."Task"."roomId", "public"."Task"."dueAt", "public"."Task"."completedAt", "public"."Task"."createdAt", "public"."Task"."updatedAt" FROM "public"."Task" WHERE "public"."Task"."status" <> CAST($1::text AS "public"."TaskStatus") ORDER BY "public"."Task"."priority" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT COUNT(*) AS "_count$_all", "public"."Booking"."source"::text FROM "public"."Booking" WHERE 1=1 GROUP BY "public"."Booking"."source" OFFSET $1
+Warning: Only plain objects can be passed to Client Components from Server Components. Decimal objects are not supported.
+  {totalBookings: 8, confirmedBookings: 5, pendingBookings: ..., cancelledBookings: ..., revenue: Decimal}
+                                                                                                  ^^^^^^^
+ POST /admin/dashboard 200 in 219ms
+prisma:query SELECT "public"."Admin"."id", "public"."Admin"."isActive" FROM "public"."Admin" WHERE ("public"."Admin"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Booking"."id" FROM "public"."Booking" WHERE 1=1 OFFSET $1) AS "sub"
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Booking"."id" FROM "public"."Booking" WHERE "public"."Booking"."status" = CAST($1::text AS "public"."BookingStatus") OFFSET $2) AS "sub"
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Booking"."id" FROM "public"."Booking" WHERE "public"."Booking"."status" = CAST($1::text AS "public"."BookingStatus") OFFSET $2) AS "sub"
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Booking"."id" FROM "public"."Booking" WHERE "public"."Booking"."status" = CAST($1::text AS "public"."BookingStatus") OFFSET $2) AS "sub"
+prisma:query SELECT SUM("totalAmount") AS "_sum$totalAmount" FROM (SELECT "public"."Booking"."totalAmount" FROM "public"."Booking" WHERE "public"."Booking"."paymentStatus" = CAST($1::text AS "public"."PaymentStatus") OFFSET $2) AS "sub"
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Room"."id" FROM "public"."Room" WHERE 1=1 OFFSET $1) AS "sub"
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Booking"."id" FROM "public"."Booking" WHERE ("public"."Booking"."status" = CAST($1::text AS "public"."BookingStatus") AND "public"."Booking"."checkIn" <= $2 AND "public"."Booking"."checkOut" >= $3) OFFSET $4) AS "sub"
+prisma:query SELECT "public"."Booking"."id", "public"."Booking"."bookingNumber", "public"."Booking"."userId", "public"."Booking"."guestCheckoutId", "public"."Booking"."roomId", "public"."Booking"."checkIn", "public"."Booking"."checkOut", "public"."Booking"."guests", "public"."Booking"."totalAmount", "public"."Booking"."status"::text, "public"."Booking"."paymentStatus"::text, "public"."Booking"."paymentMethod", "public"."Booking"."specialRequests", "public"."Booking"."pointsEarned", "public"."Booking"."source"::text, "public"."Booking"."createdAt", "public"."Booking"."updatedAt" FROM "public"."Booking" WHERE 1=1 ORDER BY "public"."Booking"."createdAt" DESC LIMIT $1 OFFSET $2
+prisma:query SELECT "public"."GuestCheckout"."id", "public"."GuestCheckout"."email", "public"."GuestCheckout"."firstName", "public"."GuestCheckout"."lastName", "public"."GuestCheckout"."phone", "public"."GuestCheckout"."country", "public"."GuestCheckout"."nicNumber", "public"."GuestCheckout"."passportNumber", "public"."GuestCheckout"."claimedByUserId", "public"."GuestCheckout"."createdAt" FROM "public"."GuestCheckout" WHERE "public"."GuestCheckout"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."Room"."id", "public"."Room"."slug", "public"."Room"."name", "public"."Room"."description", "public"."Room"."price", "public"."Room"."maxGuests", "public"."Room"."size", "public"."Room"."beds" FROM "public"."Room" WHERE "public"."Room"."id" IN ($1,$2,$3,$4) OFFSET $5
+prisma:query SELECT "public"."Task"."id", "public"."Task"."title", "public"."Task"."description", "public"."Task"."priority"::text, "public"."Task"."status"::text, "public"."Task"."category"::text, "public"."Task"."assignedTo", "public"."Task"."roomId", "public"."Task"."dueAt", "public"."Task"."completedAt", "public"."Task"."createdAt", "public"."Task"."updatedAt" FROM "public"."Task" WHERE "public"."Task"."status" <> CAST($1::text AS "public"."TaskStatus") ORDER BY "public"."Task"."priority" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT COUNT(*) AS "_count$_all", "public"."Booking"."source"::text FROM "public"."Booking" WHERE 1=1 GROUP BY "public"."Booking"."source" OFFSET $1
+Warning: Only plain objects can be passed to Client Components from Server Components. Decimal objects are not supported.
+  {totalBookings: 8, confirmedBookings: 5, pendingBookings: ..., cancelledBookings: ..., revenue: Decimal}
+                                                                                                  ^^^^^^^
+ POST /admin/dashboard 200 in 92ms

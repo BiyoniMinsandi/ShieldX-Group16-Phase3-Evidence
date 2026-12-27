@@ -1,0 +1,144 @@
+[
+  {
+    "tc": "TC1 Missing JWT_SECRET",
+    "phase": "BEFORE (original code, main)",
+    "expected": "App must refuse to start",
+    "actual": "App started without the secret",
+    "pass": false,
+    "files": [
+      "R4_before_01_missing_secret_app_starts.png"
+    ]
+  },
+  {
+    "tc": "TC2 Forged token (fallback key)",
+    "phase": "BEFORE (original code, main)",
+    "expected": "Token must be rejected (401)",
+    "actual": "HTTP 200",
+    "pass": false,
+    "files": [
+      "R4_before_01_forged_token_accepted.png"
+    ]
+  },
+  {
+    "tc": "TC3 Weak password via UI",
+    "phase": "BEFORE (original code, main)",
+    "expected": "Weak password rejected",
+    "actual": "Account created with \"abcdefgh\"",
+    "pass": false,
+    "files": [
+      "R4_before_03_register_form_weak_password.png",
+      "R4_before_03_register_weak_password_result.png"
+    ]
+  },
+  {
+    "tc": "TC3 Weak passwords via API",
+    "phase": "BEFORE (original code, main)",
+    "expected": "All 4 weak passwords rejected (400)",
+    "actual": "3 of 4 weak passwords accepted",
+    "pass": false,
+    "files": [
+      "R4_before_04_password_policy_api.png"
+    ]
+  },
+  {
+    "tc": "TC4 Strong password accepted",
+    "phase": "BEFORE (original code, main)",
+    "expected": "Strong password accepted (200)",
+    "actual": "HTTP 200",
+    "pass": true,
+    "files": [
+      "R4_before_04_password_policy_api.png"
+    ]
+  },
+  {
+    "tc": "TC6 Guest session expiry",
+    "phase": "BEFORE (original code, main)",
+    "expected": "Session expires after ~8 hours",
+    "actual": "Expires in 720.0 hours",
+    "pass": false,
+    "files": [
+      "R4_before_05_guest_session_cookie.png"
+    ]
+  },
+  {
+    "tc": "TC5 Admin session expiry",
+    "phase": "BEFORE (original code, main)",
+    "expected": "Session expires after ~8 hours",
+    "actual": "Expires in 24.0 hours",
+    "pass": false,
+    "files": [
+      "R4_before_06_admin_session_cookie.png"
+    ]
+  },
+  {
+    "tc": "TC1 Missing JWT_SECRET",
+    "phase": "AFTER (R4 control, branch r4-secret-password-mgmt)",
+    "expected": "App must refuse to start",
+    "actual": "App refused to start",
+    "pass": true,
+    "files": [
+      "R4_after_01_missing_secret_app_refuses.png"
+    ]
+  },
+  {
+    "tc": "TC2 Forged token (fallback key)",
+    "phase": "AFTER (R4 control, branch r4-secret-password-mgmt)",
+    "expected": "Token must be rejected (401)",
+    "actual": "HTTP 401",
+    "pass": true,
+    "files": [
+      "R4_after_02_forged_token_rejected.png"
+    ]
+  },
+  {
+    "tc": "TC3 Weak password via UI",
+    "phase": "AFTER (R4 control, branch r4-secret-password-mgmt)",
+    "expected": "Weak password rejected",
+    "actual": "Rejected with password rules message",
+    "pass": true,
+    "files": [
+      "R4_after_03_register_form_weak_password.png",
+      "R4_after_03_register_weak_password_result.png"
+    ]
+  },
+  {
+    "tc": "TC3 Weak passwords via API",
+    "phase": "AFTER (R4 control, branch r4-secret-password-mgmt)",
+    "expected": "All 4 weak passwords rejected (400)",
+    "actual": "0 of 4 weak passwords accepted",
+    "pass": true,
+    "files": [
+      "R4_after_04_password_policy_api.png"
+    ]
+  },
+  {
+    "tc": "TC4 Strong password accepted",
+    "phase": "AFTER (R4 control, branch r4-secret-password-mgmt)",
+    "expected": "Strong password accepted (200)",
+    "actual": "HTTP 200",
+    "pass": true,
+    "files": [
+      "R4_after_04_password_policy_api.png"
+    ]
+  },
+  {
+    "tc": "TC6 Guest session expiry",
+    "phase": "AFTER (R4 control, branch r4-secret-password-mgmt)",
+    "expected": "Session expires after ~8 hours",
+    "actual": "Expires in 8.0 hours",
+    "pass": true,
+    "files": [
+      "R4_after_05_guest_session_cookie.png"
+    ]
+  },
+  {
+    "tc": "TC5 Admin session expiry",
+    "phase": "AFTER (R4 control, branch r4-secret-password-mgmt)",
+    "expected": "Session expires after ~8 hours",
+    "actual": "Expires in 8.0 hours",
+    "pass": true,
+    "files": [
+      "R4_after_06_admin_session_cookie.png"
+    ]
+  }
+]

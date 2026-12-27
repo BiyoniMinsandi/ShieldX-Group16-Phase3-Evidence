@@ -1,0 +1,27 @@
+ZAP AJAX spider job - artifact zap-ajax-passive-report (downloaded to ajax_artifact\)
+
+       131 bytes  app_commit.txt
+       637 bytes  disk_usage.log
+    137098 bytes  report_html.html
+     58993 bytes  report_json.json
+     49978 bytes  report_md.md
+     20333 bytes  zap_ajax_urls.txt
+    137098 bytes  zap_partial/partial_report.html
+     58993 bytes  zap_partial/partial_report.json
+       132 bytes  zap_partial/partial_status.json
+       183 bytes  zap_passive_status.json
+      8662 bytes  zap_urls.txt
+
+app_commit.txt:
+  App commit scanned: e41ce132beca19fbf26fb48194b1ad0d9f39cd82
+  Workflow commit (hook file): a0cab3c3defe44dd8581744afd8e8dc4597aa325
+
+zap_passive_status.json (proof: no active scan in this job):
+  {
+    "saved_at_utc": "2026-12-23 17:59:16",
+    "active_scans": [],
+    "passive_records_left": "0",
+    "ajax_spider_status": "stopped",
+    "ajax_unique_requests": 223,
+    "urls_found": 163
+  }

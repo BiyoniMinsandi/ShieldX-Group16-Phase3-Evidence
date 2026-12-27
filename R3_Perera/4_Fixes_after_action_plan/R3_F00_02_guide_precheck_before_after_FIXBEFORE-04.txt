@@ -1,0 +1,40 @@
+Leader pre-check of the R3 fix guide (23 Dec) - test copy of main 49a045b, test database copy r3_fixcheck (not hotel)
+
+=== BEFORE (current main) ===
+register user 1 with empty phone (r3phone1.1798029993633@shieldx.test) -> HTTP 200
+register user 2 with empty phone (r3phone2.1798029993633@shieldx.test) -> HTTP 500
+
+/home  (HTTP 200)
+  x-powered-by                   Next.js
+  permissions-policy             (not set)
+  cross-origin-opener-policy     (not set)
+  cross-origin-resource-policy   (not set)
+  cross-origin-embedder-policy   (not set)
+  x-frame-options                DENY
+  x-content-type-options         nosniff
+  referrer-policy                strict-origin-when-cross-origin
+  content-security-policy        set (frame-ancestors none: true)
+
+=== AFTER applying the exact changes in R3_Fix_Guide.docx ===
+register user 1 with empty phone (r3phone1.1798030074057@shieldx.test) -> HTTP 200
+register user 2 with empty phone (r3phone2.1798030074057@shieldx.test) -> HTTP 200
+  database: both new users stored with phone = NULL
+
+/home  (HTTP 200)
+  x-powered-by                   (not set)
+  permissions-policy             camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  cross-origin-opener-policy     same-origin
+  cross-origin-resource-policy   same-origin
+  cross-origin-embedder-policy   (not set)
+  x-frame-options                DENY
+  x-content-type-options         nosniff
+  referrer-policy                strict-origin-when-cross-origin
+  content-security-policy        set (frame-ancestors none: true)
+  pages /home /booking /contact /rooms /booking/upload-receipt /admin/login: all 200
+
+  tsc: 0 errors
+  # tests 33
+  # pass 33
+  # fail 0
+
+The changes were applied only to the leader's test copy and then removed. Rooma makes them on branch r3-fixes.

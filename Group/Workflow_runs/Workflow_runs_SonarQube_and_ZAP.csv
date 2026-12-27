@@ -1,0 +1,42 @@
+workflow,run_id,started_utc,duration,event,commit,title,result
+sonarqube.yml,48667184573,2026-12-10T22:54:51Z,7m 33s,push,fe6422aabc7b8bced81e0c15f95a0e08c797a934,"Add SonarQube SAST pipeline, PR review template and team workflow",success
+sonarqube.yml,49531915634,2026-12-15T11:42:21Z,17m 48s,push,b904e314eabcf2adb11e4613bcc351c36d1387c7,Merge pull request #1: R4 secret and password management,success
+sonarqube.yml,49541232595,2026-12-15T12:35:11Z,3m 50s,push,639aacbc609722d07ad5675d0559ad08e0fef547,"Add CONTRIBUTING.md: pull request guide for authors, reviewers and le…",success
+sonarqube.yml,49543479706,2026-12-15T12:47:38Z,3m 37s,workflow_dispatch,639aacbc609722d07ad5675d0559ad08e0fef547,SonarQube SAST,success
+sonarqube.yml,49607932429,2026-12-15T17:52:59Z,4m 56s,push,d83c26af78dfbc8db2b2f79b35c9383c82b64361,Merge pull request #2 from BiyoniMinsandi/r4-email-regex-fix,success
+sonarqube.yml,49748316336,2026-12-16T07:56:17Z,5m 38s,push,c2ae061d525ccddf97b6e77a2944fe5e1722586c,Merge pull request #4 from BiyoniMinsandi/r1-auth-lockout,success
+sonarqube.yml,49758488147,2026-12-16T08:57:08Z,3m 55s,push,6cda8467a1fcaf9b5cba23b4ee2794e75559ed50,Merge pull request #5 from BiyoniMinsandi/r1-fixes,success
+sonarqube.yml,49768697017,2026-12-16T09:53:02Z,4m 37s,push,230ef8c976de521bac8fb38cf5408ed279b109d6,Merge pull request #3 from BiyoniMinsandi/r5-booking-payment-integrity,success
+sonarqube.yml,50294661882,2026-12-18T12:24:21Z,4m 29s,push,d96578895e07bfc45a3e4fd574c599892f3b88db,Merge pull request #7 from BiyoniMinsandi/r2-secure-file-upload,success
+sonarqube.yml,51324794784,2026-12-23T11:48:51Z,3m 23s,push,59e922730bd55b45412eb51087237bb4ca7907ba,Merge pull request #9 from BiyoniMinsandi/r3-input-validation-securit…,success
+sonarqube.yml,51331129659,2026-12-23T12:22:26Z,2m 59s,push,1124e0549a3fd61f1f0a1d2d0901c2d037485e31,Merge pull request #10 from BiyoniMinsandi/ci-zap-full-dast,success
+sonarqube.yml,51332283739,2026-12-23T12:28:30Z,2m 53s,push,e6373b047380d546b796c3a00e80dd4946f75445,Merge pull request #11 from BiyoniMinsandi/ci-zap-fix-db-url,success
+sonarqube.yml,51334968453,2026-12-23T12:42:29Z,2m 54s,push,49a045b54ab06955eacdbac1d2e119de8c48642e,Merge pull request #12 from BiyoniMinsandi/ci-zap-fix-nextauth-url,success
+sonarqube.yml,51353996874,2026-12-23T14:18:00Z,3m 26s,push,baa091e41badc0df860a971aa079f4a6425131c1,Merge pull request #13 from BiyoniMinsandi/ci-zap-disk-fix,success
+sonarqube.yml,51363105845,2026-12-23T15:01:17Z,3m 43s,push,e41ce132beca19fbf26fb48194b1ad0d9f39cd82,Merge pull request #15 from BiyoniMinsandi/ci-zap-low-memory,success
+sonarqube.yml,51395252242,2026-12-23T17:31:36Z,4m 59s,push,a0cab3c3defe44dd8581744afd8e8dc4597aa325,Merge pull request #16 from BiyoniMinsandi/ci-zap-ajax-spider,success
+sonarqube.yml,51404464648,2026-12-23T18:16:23Z,4m 59s,push,caa5178a4d0535f0e3950d35a4d5e5157050fc08,Merge pull request #17 from BiyoniMinsandi/ci-zap-api-active,success
+sonarqube.yml,51419324153,2026-12-23T19:29:52Z,4m 19s,push,38b413ab063036593d35c853c42b328e239a82b2,Merge pull request #18 from BiyoniMinsandi/ci-zap-api-pass2,success
+sonarqube.yml,51617586177,2026-12-24T15:44:28Z,3m 18s,push,58058933dafddceb96d2702ba1f0ebea4d4194d3,Merge pull request #6 from BiyoniMinsandi/r4-remove-code-logs,success
+sonarqube.yml,51627536810,2026-12-24T16:44:40Z,4m 00s,push,8a784e45443e835b463579481876a2a0227d7ea0,Merge pull request #14 from BiyoniMinsandi/r2-fixes,success
+sonarqube.yml,51642093930,2026-12-24T18:16:38Z,5m 25s,push,46ff820dc2bb5131dc27b5e4673834854e54bd91,Merge pull request #19 from BiyoniMinsandi/r3-fixes,success
+sonarqube.yml,51646840965,2026-12-24T18:47:32Z,3m 10s,push,b0562ad30366de8a2db08a7f971c71f8cad20de0,Merge pull request #20 from BiyoniMinsandi/fix/sast-11-zap-log-path,success
+sonarqube.yml,51916410140,2026-12-26T07:36:23Z,5m 16s,push,d67ca9bacbb7c59797114f0f9d73c94cd16ec80f,Merge pull request #21 from BiyoniMinsandi/fix/sca-npm-audit-fix,success
+sonarqube.yml,51922854901,2026-12-26T08:37:53Z,3m 27s,push,a10e6d2ecc5a775fb92be269963009961a17fdff,Merge pull request #8 from BiyoniMinsandi/r5-fixes,success
+sonarqube.yml,51937482653,2026-12-26T10:54:13Z,3m 23s,push,687b49acd6cffa5acf16179c7f4b6ec6388f22c3,Merge pull request #23 from BiyoniMinsandi/fix/sca-remove-firebase,failure
+sonarqube.yml,51976720183,2026-12-26T16:39:26Z,0m 33s,push,0f0f7796f6174aa1033558af7815b840eda21cbf,Merge pull request #22 from BiyoniMinsandi/r3-fixes-2,cancelled
+sonarqube.yml,51976782685,2026-12-26T16:39:58Z,0m 22s,push,8bb86d7acc09f2c7a4255f4a1b541802a279362d,Merge pull request #24 from BiyoniMinsandi/fix/sca-next-prisma-patch,cancelled
+sonarqube.yml,52088020216,2026-12-27T09:27:04Z,3m 10s,workflow_dispatch,8bb86d7acc09f2c7a4255f4a1b541802a279362d,SonarQube SAST,success
+zap-dast.yml,51331169129,2026-12-23T12:22:39Z,1m 16s,workflow_dispatch,1124e0549a3fd61f1f0a1d2d0901c2d037485e31,ZAP full DAST scan,failure
+zap-dast.yml,51332312128,2026-12-23T12:28:39Z,7m 21s,workflow_dispatch,e6373b047380d546b796c3a00e80dd4946f75445,ZAP full DAST scan,failure
+zap-dast.yml,51334996166,2026-12-23T12:42:37Z,46m 23s,workflow_dispatch,49a045b54ab06955eacdbac1d2e119de8c48642e,ZAP full DAST scan,failure
+zap-dast.yml,51354037782,2026-12-23T14:18:11Z,35m 48s,workflow_dispatch,baa091e41badc0df860a971aa079f4a6425131c1,ZAP full DAST scan,failure
+zap-dast.yml,51363146326,2026-12-23T15:01:28Z,49m 25s,workflow_dispatch,e41ce132beca19fbf26fb48194b1ad0d9f39cd82,ZAP full DAST scan,success
+zap-dast.yml,51990741041,2026-12-26T18:35:12Z,22m 54s,workflow_dispatch,8bb86d7acc09f2c7a4255f4a1b541802a279362d,ZAP full DAST scan,success
+zap-ajax-spider.yml,51395339058,2026-12-23T17:32:00Z,27m 21s,workflow_dispatch,a0cab3c3defe44dd8581744afd8e8dc4597aa325,ZAP AJAX spider + passive scan,success
+zap-ajax-spider.yml,51990755603,2026-12-26T18:35:18Z,30m 08s,workflow_dispatch,8bb86d7acc09f2c7a4255f4a1b541802a279362d,ZAP AJAX spider + passive scan,success
+zap-api-scan.yml,51404519631,2026-12-23T18:16:40Z,66m 00s,workflow_dispatch,caa5178a4d0535f0e3950d35a4d5e5157050fc08,ZAP active scan of API and page-data URLs,success
+zap-api-scan.yml,51419368299,2026-12-23T19:30:06Z,7m 39s,workflow_dispatch,38b413ab063036593d35c853c42b328e239a82b2,ZAP active scan of API and page-data URLs,success
+zap-api-scan.yml,51647622118,2026-12-24T18:52:47Z,8m 03s,workflow_dispatch,b0562ad30366de8a2db08a7f971c71f8cad20de0,ZAP active scan of API and page-data URLs,success
+zap-api-scan.yml,51990769751,2026-12-26T18:35:25Z,74m 50s,workflow_dispatch,8bb86d7acc09f2c7a4255f4a1b541802a279362d,ZAP active scan of API and page-data URLs,failure
+zap-api-scan.yml,52000065983,2026-12-26T19:53:13Z,7m 38s,workflow_dispatch,8bb86d7acc09f2c7a4255f4a1b541802a279362d,ZAP active scan of API and page-data URLs,success

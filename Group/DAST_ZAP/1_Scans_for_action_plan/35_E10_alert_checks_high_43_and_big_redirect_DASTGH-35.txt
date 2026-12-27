@@ -1,0 +1,18 @@
+Leader's manual checks of 2 ZAP alerts from run 5 (local dev server, main e41ce13, 23 Dec 2026)
+
+1) ZAP 43 "Source Code Disclosure - File Inclusion" (High, medium confidence) on /_next/image, param url
+   ZAP's note: output for url=/image differs from output for a random value (26% similar). Evidence: empty.
+
+   GET /_next/image?q=75&url=%2Fimages%2Fteam%2F4.jpeg&w=640  -> 200, Content-Type image/jpeg, 53,250 bytes (the real image)
+   GET /_next/image?q=75&url=%2Fimage&w=640                    -> 400, body: The requested resource isn't a valid image.
+   GET /_next/image?q=75&url=<random>&w=640                    -> 400, body: "url" parameter is invalid
+
+   Result: FALSE POSITIVE. The two answers are two different short error messages from the Next.js
+   image optimizer; no source code or file content is returned. The optimizer only serves images.
+
+2) ZAP 10044 "Big Redirect Detected" (Low) on /
+   GET /  -> 307 Temporary Redirect, Location: /home, text/html body (about 11 KB in dev, 8,383 bytes in the scan)
+   The body is Next.js's standard redirect page (NEXT_REDIRECT;replace;/home;307) made by redirect("/home")
+   in app/page.tsx. Searched the body for passwords, tokens, secrets, e-mail addresses and guest names: none.
+
+   Result: Accepted reason confirmed - the body holds no user data.

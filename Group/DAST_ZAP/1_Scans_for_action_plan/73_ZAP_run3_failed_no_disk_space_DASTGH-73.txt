@@ -1,0 +1,22 @@
+ZAP run 3 (run 51334996166, commit 49a045b) - failed 23 Dec 2026 13:29 UTC
+
+Steps:
+  1. Set up job: success  12:42:47-12:42:49
+  2. Initialize containers: success  12:42:49-12:43:13
+  3. Check out code: success  12:43:13-12:43:15
+  4. Set up Node.js: success  12:43:15-12:43:16
+  5. Install dependencies: success  12:43:16-12:43:49
+  6. Write test-only .env: success  12:43:49-12:43:49
+  7. Create tables and test data: success  12:43:49-12:43:55
+  8. Build the app (production): success  12:43:55-12:44:47
+  9. Start the app and wait for /home: success  12:44:47-12:44:52
+  10. ZAP full scan: started 12:44:52, still running when the runner crashed (job ended 13:29:00)
+  11. Upload ZAP reports: never ran
+
+GitHub annotation (first lines):
+Unhandled exception. System.IO.IOException: No space left on device : '/home/runner/actions-runner/extracted/_diag/Worker_20261223-124246-utc.log'
+   at System.IO.RandomAccess.WriteAtOffset(SafeFileHandle handle, ReadOnlySpan`1 buffer, Int64 fileOffset)
+   at System.IO.StreamWriter.Flush(Boolean flushStream, Boolean flushEncoder)
+
+Meaning: the GitHub-hosted runner's disk filled up during the ZAP scan (about 44 minutes in).
+The runner crashed, so 'Upload ZAP reports' never ran: no artifact and no step log were saved.

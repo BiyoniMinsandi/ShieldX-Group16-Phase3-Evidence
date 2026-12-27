@@ -1,0 +1,5 @@
+file,line,rule,qualities,message
+"lib/security-audit.ts","116","typescript:S3516","MAINTAINABILITY/BLOCKER","Refactor this function to not always return the same value."
+"app/api/bookings/upload-receipt/route.ts","35","typescript:S7773","RELIABILITY/MEDIUM MAINTAINABILITY/LOW","Prefer `Number.NaN` over `NaN`."
+"lib/payhere.ts","16","typescript:S4790","SECURITY/HIGH","Make sure this weak hash algorithm is not used in a sensitive context here."
+"lib/payhere.ts","17","typescript:S4790","SECURITY/HIGH","Make sure this weak hash algorithm is not used in a sensitive context here."

@@ -1,0 +1,17 @@
+ZAP run 5 - the 3 active scan rules that ZAP skipped (from zap_ascan_rules_progress.json)
+
+Rule                          ID     Quality  Status written by ZAP                               Time(ms) Requests Alerts
+Log4Shell                     40043  release  "Skipped, no Active Scan OAST service is selected."  44       0        0
+Text4shell (CVE-2022-42889)   40047  beta     "Skipped, no Active Scan OAST service is selected."  1        0        0
+Possible Username Enumeration 40023  beta     "Skipped"                                            1        0        0
+
+Why they were skipped
+- Log4Shell and Text4shell: these rules send a payload that makes a vulnerable server call back to an
+  out-of-band (OAST) server, for example interactsh. The scan did not select an OAST service, so ZAP skips
+  them. They target Java libraries (Log4j, Apache Commons Text); this app is Node.js/Next.js and does not
+  use them (checked in package-lock.json: no log4j or commons-text).
+- Possible Username Enumeration: the rule compares login responses for a real and a fake user. It needs a
+  ZAP context with a login set up. The scan was unauthenticated, so there is no context and ZAP skips it.
+  Repeated login attempts are limited by R1's control (login limits and lockout) and its tests.
+
+The other 73 rules: status "Complete". Active scan state FINISHED, 100%.

@@ -1,0 +1,33 @@
+PR #7 (R2) live test - leader's check before merge
+Commit 0cfe700 (branch r2-secure-file-upload), based on main 230ef8c
+Run: 18 Dec 2026, test copy of the database (r2_pr7test), app on port 3001, local test accounts only
+Checks: npm ci OK, prisma migrate deploy OK (test copy), tsc --noEmit 0 errors, node --test tests/r2-confirmation.test.mjs 7/7 pass
+Cloudinary is not configured locally, so a real image upload cannot run; 503 on the upload grant means the access check passed
+
+--- Unregistered guest (guest checkout) ---
+create bank booking without login                                  200, receipt token returned: yes
+create card booking without login                                  200, receipt token returned: no
+receipt with booking number only (no token)                        403
+receipt with a made-up token                                       403
+receipt with a real token for ANOTHER booking                      403
+upload grant: no token / other booking token                       [ 403, 403 ]
+upload grant: own token (503 = passed check, storage off locally)  503
+receipt with own token (details only, no image)                    200
+replace receipt with the same confirmation token                   403
+receipt for a card booking with its token                          403
+--- Registered guest ---
+guest1 and guest2 logged in                                        [ true, true ]
+guest1 creates bank booking                                        200, owner saved: yes, receipt token returned: no
+receipt: not logged in / logged in as guest2                       [ 403, 403 ]
+receipt: guest2 with a guest-checkout token of another booking     403
+upload grant: guest2 / guest1 (503 = passed check)                 [ 403, 503 ]
+receipt: logged in as guest1 (owner)                               200
+guest1 session on a guest-checkout booking, no token               403
+--- Other ---
+unknown booking number                                             403
+RECEIPT_ACCESS_DENIED audit rows added                             13
+receipts saved (A, R)                                              2
+pending receipt: owner replaces details 200
+APPROVED receipt: owner tries to replace 409
+APPROVED receipt: owner asks for upload grant 409
+approved receipt unchanged: true

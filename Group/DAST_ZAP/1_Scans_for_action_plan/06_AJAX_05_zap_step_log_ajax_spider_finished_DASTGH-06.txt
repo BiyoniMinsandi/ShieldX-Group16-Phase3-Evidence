@@ -1,0 +1,37 @@
+ZAP AJAX spider + passive scan - job log, ZAP step (run 51395339058, 23 Dec 2026). Secrets are masked by GitHub (***).
+App commit scanned: e41ce13 (same as full scan run 5); workflow commit a0cab3c (PR #16)
+
+17:34:58   cmd_options: -j --ajax-spider -m 10 -T 30 --hook=/zap/wrk/ci/.zap/zap_hooks_ajax.py -z "-Xmx3g -config ajaxSpider.browserId=firefox-headless -config ajaxSpider.numberOfBrowsers=1"
+17:35:56 Seeding http://localhost:3000/home
+17:35:56 Seeding http://localhost:3000/rooms
+17:35:56 Seeding http://localhost:3000/rooms/deluxe-room
+17:35:56 Seeding http://localhost:3000/booking
+17:35:56 Seeding http://localhost:3000/booking/upload-receipt
+17:35:56 Seeding http://localhost:3000/contact
+17:35:56 Seeding http://localhost:3000/admin/login
+17:36:08 AJAX spider browser: firefox-headless, browsers: 1
+17:36:08 AJAX spider from /home (max 2 min)
+17:38:14 AJAX spider from /home: 853 requests, 129 unique so far
+17:38:14 AJAX spider from /rooms (max 2 min)
+17:40:19 AJAX spider from /rooms: 723 requests, 154 unique so far
+17:40:19 AJAX spider from /rooms/deluxe-room (max 2 min)
+17:42:24 AJAX spider from /rooms/deluxe-room: 791 requests, 165 unique so far
+17:42:24 AJAX spider from /booking (max 2 min)
+17:44:29 AJAX spider from /booking: 737 requests, 177 unique so far
+17:44:29 AJAX spider from /booking/upload-receipt (max 2 min)
+17:46:34 AJAX spider from /booking/upload-receipt: 743 requests, 188 unique so far
+17:46:34 AJAX spider from /contact (max 2 min)
+17:48:39 AJAX spider from /contact: 781 requests, 199 unique so far
+17:48:39 AJAX spider from /admin/login (max 2 min)
+17:49:14 AJAX spider from /admin/login: 44 requests, 205 unique so far
+17:49:14 === ZAP alert summary (after AJAX spider from key pages): 16 alert types ===
+17:49:15 Partial report saved (after AJAX spider from key pages)
+17:49:15 Main AJAX spider run from http://localhost:3000 (max 10 min)
+17:59:16 AJAX spider from / (main run): 4632 requests, 223 unique so far
+17:35:56 RAM total 7931 MB, available 5865 MB | swap free 11263 of 11263 MB | disk free 25.3 GB | load 2.6
+17:45:56 RAM total 7931 MB, available 3517 MB | swap free 11263 of 11263 MB | disk free 24.9 GB | load 4.0
+17:59:16 At shutdown: RAM total 7931 MB, available 3738 MB | swap free 11263 of 11263 MB | disk free 24.8 GB | load 5.6
+17:59:16 FAIL-NEW: 0
+17:59:16 All URLs saved: 163
+17:59:16 Active scans run in this job: 0 | passive records left: 0
+(final alert summary: 16 alert types, see AJAX_08)

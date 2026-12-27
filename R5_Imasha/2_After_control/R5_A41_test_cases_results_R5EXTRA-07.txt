@@ -1,0 +1,26 @@
+R5 test cases: PR #3 (34b5c3b) merged with main (6cda846), 16 Dec 2026
+Command: npx tsx --env-file=.env --test tests/r5-payhere.test.ts
+Run on a local copy of the database, with simulated PayHere and Resend replies.
+
+ok 1 - R5-TC1 booking authorization
+# Missing, altered, expired, wrong-reservation and wrong-scope access returned HTTP 403. Matching checkout returned HTTP 200 with LKR 2,000.00 and Cache-Control private, no-store.
+ok 2 - R5-TC2 active staff export
+# Booking history and CSV export returned 401 for guests, 200 for an active manager and 401 after deactivation. Both permission checks denied a synthetic unprivileged role.
+ok 3 - R5-TC3 missing notification checksum
+# Missing checksum, unexpected merchant, and invalid checksum each returned HTTP 400. Payment rows created: 0. The audit log recorded a rejected event.
+ok 4 - R5-TC4 mismatching terms and unknown order
+# Unknown order, mismatched amount, currency, method, room or provider ID created no settlement. Reconciliation records were present.
+ok 5 - R5-TC8 provider timeout preserves pending payment
+# A bounded oversized request returned HTTP 400. A simulated provider timeout returned HTTP 503, kept settledAt empty and created a provider_unverified reconciliation record.
+ok 6 - R5-TC9 persisted pending and failed states before settlement
+# The authorized endpoint read pending from the database, then failed after the provider failure fixture. A separate post-settlement assertion verifies confirmed. The browser comparison is attached.
+ok 7 - R5-TC5 concurrent settlement and payment identity uniqueness
+# Two concurrent notifications and a repeated notification left one payment and two PAID room bookings. Reusing that payment ID for a second order did not create a payment.
+ok 8 - R5-TC6 stale events preserve settlement; late success is reconciled
+# Delayed failed and pending events preserved confirmation. Cancelled and chargeback events were queued for review. One authorized refund updated both rooms. A subsequent retry preserved REFUNDED.
+ok 9 - R5-TC7 audit evidence excludes secrets and provider identifiers
+ok 10 - R5-TC10 one idempotent confirmation through the Resend fixture
+# The supplied untrusted delivery destination received no calls. The configured Resend fixture accepted one confirmation key, the intended synthetic recipient, and escaped guest display text.
+# tests 11
+# pass 11
+# fail 0

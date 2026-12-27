@@ -1,0 +1,174 @@
+
+> white-vintage-bungalow@0.1.0 build
+> prisma generate && next build
+
+Prisma schema loaded from prisma\schema.prisma
+
+✔ Generated Prisma Client (v6.19.2) to .\node_modules\@prisma\client in 409ms
+
+Start by importing your Prisma Client (See: https://pris.ly/d/importing-client)
+
+Tip: Interested in query caching in just a few lines of code? Try Accelerate today! https://pris.ly/tip-3-accelerate
+
+  ▲ Next.js 14.2.33
+
+   Creating an optimized production build ...
+npm.cmd : Browserslist: browsers data (caniuse-lite) is 12 months old. Please run:
+At line:46 char:1
++ & npm.cmd run build > "$run/production.log" 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Browserslist: b...ld. Please run::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ✓ Compiled successfully
+   Skipping linting
+   Checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/80) ...
+   Generating static pages (20/80) 
+prisma:query SELECT "public"."ExchangeRate"."currency", "public"."ExchangeRate"."rateToLKR", "public"."ExchangeRate"."updatedAt" FROM "public"."ExchangeRate" WHERE 1=1 OFFSET $1
+prisma:query SELECT "public"."Room"."id", "public"."Room"."slug", "public"."Room"."name", "public"."Room"."description", "public"."Room"."price", "public"."Room"."maxGuests", "public"."Room"."size", "public"."Room"."beds" FROM "public"."Room" WHERE ("public"."Room"."slug" IS NOT NULL AND NOT EXISTS(SELECT "t0"."roomId" FROM "public"."Task" AS "t0" WHERE ("t0"."category" = CAST($1::text AS "public"."TaskCategory") AND "t0"."status" <> CAST($2::text AS "public"."TaskStatus") AND ("public"."Room"."id") = ("t0"."roomId") AND "t0"."roomId" IS NOT NULL))) ORDER BY "public"."Room"."price" ASC OFFSET $3
+prisma:query SELECT "public"."RoomImage"."id", "public"."RoomImage"."roomId", "public"."RoomImage"."url", "public"."RoomImage"."publicId", "public"."RoomImage"."order", "public"."RoomImage"."createdAt" FROM "public"."RoomImage" WHERE "public"."RoomImage"."roomId" IN ($1,$2,$3,$4) ORDER BY "public"."RoomImage"."order" ASC OFFSET $5
+prisma:query SELECT "public"."RoomDailyRate"."id", "public"."RoomDailyRate"."roomId", "public"."RoomDailyRate"."date", "public"."RoomDailyRate"."currency", "public"."RoomDailyRate"."market"::text, "public"."RoomDailyRate"."price" FROM "public"."RoomDailyRate" WHERE ("public"."RoomDailyRate"."date" = $1 AND "public"."RoomDailyRate"."roomId" IN ($2,$3,$4,$5)) OFFSET $6
+   Generating static pages (40/80) 
+prisma:query SELECT "public"."PricingSettings"."id", "public"."PricingSettings"."foreignPricingEnabled", "public"."PricingSettings"."updatedAt" FROM "public"."PricingSettings" WHERE ("public"."PricingSettings"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+   Generating static pages (60/80) 
+[upload/signature] B [Error]: Dynamic server usage: Route /api/upload/signature couldn't be rendered statically 
+because it used `nextUrl.searchParams`. See more info here: https://nextjs.org/docs/messages/dynamic-server-error
+    at V (C:\Users\viraj\AppData\Local\Temp\shieldx-r5-dec15b\after\node_modules\next\dist\compiled\next-server\app-rou
+te.runtime.prod.js:6:21778)
+    at Object.get (C:\Users\viraj\AppData\Local\Temp\shieldx-r5-dec15b\after\node_modules\next\dist\compiled\next-serve
+r\app-route.runtime.prod.js:6:29137)
+    at p 
+(C:\Users\viraj\AppData\Local\Temp\shieldx-r5-dec15b\after\.next\server\app\api\upload\signature\route.js:1:1217)
+    at C:\Users\viraj\AppData\Local\Temp\shieldx-r5-dec15b\after\node_modules\next\dist\compiled\next-server\app-route.
+runtime.prod.js:6:38417
+    at 
+C:\Users\viraj\AppData\Local\Temp\shieldx-r5-dec15b\after\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (C:\Users\viraj\AppData\Local\Temp\shieldx-r5-dec15b\after\node_modules\next\dist\compil
+ed\@opentelemetry\api\index.js:1:7062)
+    at ContextAPI.with (C:\Users\viraj\AppData\Local\Temp\shieldx-r5-dec15b\after\node_modules\next\dist\compiled\@open
+telemetry\api\index.js:1:518)
+    at NoopTracer.startActiveSpan (C:\Users\viraj\AppData\Local\Temp\shieldx-r5-dec15b\after\node_modules\next\dist\com
+piled\@opentelemetry\api\index.js:1:18093)
+    at ProxyTracer.startActiveSpan (C:\Users\viraj\AppData\Local\Temp\shieldx-r5-dec15b\after\node_modules\next\dist\co
+mpiled\@opentelemetry\api\index.js:1:18854)
+    at 
+C:\Users\viraj\AppData\Local\Temp\shieldx-r5-dec15b\after\node_modules\next\dist\server\lib\trace\tracer.js:122:103 {
+  description: "Route /api/upload/signature couldn't be rendered statically because it used `nextUrl.searchParams`. 
+See more info here: https://nextjs.org/docs/messages/dynamic-server-error",
+  digest: 'DYNAMIC_SERVER_USAGE'
+}
+ ✓ Generating static pages (80/80)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size     First Load JS
+┌ ƒ /                                       158 B          87.6 kB
+├ ƒ /_not-found                             880 B          88.4 kB
+├ ƒ /about                                  10.9 kB         146 kB
+├ ƒ /admin/audit-log                        3.14 kB        90.6 kB
+├ ƒ /admin/calendar                         3.41 kB        90.9 kB
+├ ƒ /admin/concierge                        4.83 kB        92.3 kB
+├ ƒ /admin/coupons                          4.13 kB        91.6 kB
+├ ƒ /admin/dashboard                        4.66 kB         131 kB
+├ ƒ /admin/financials                       3.28 kB        90.8 kB
+├ ƒ /admin/guests                           5.99 kB        93.5 kB
+├ ƒ /admin/housekeeping                     5.04 kB        92.5 kB
+├ ƒ /admin/login                            4.78 kB         131 kB
+├ ƒ /admin/messages                         4.45 kB        91.9 kB
+├ ƒ /admin/newsletter                       4.59 kB        92.1 kB
+├ ƒ /admin/pricing                          8.16 kB         135 kB
+├ ƒ /admin/reservations                     9.03 kB        96.5 kB
+├ ƒ /admin/reviews                          4.76 kB        95.1 kB
+├ ƒ /admin/rooms                            9.95 kB         106 kB
+├ ƒ /admin/settings                         3.64 kB        91.1 kB
+├ ƒ /admin/team                             4.21 kB        91.7 kB
+├ ƒ /api/admin/audit-log                    0 B                0 B
+├ ƒ /api/admin/concierge                    0 B                0 B
+├ ƒ /api/admin/concierge/[id]               0 B                0 B
+├ ƒ /api/admin/coupons                      0 B                0 B
+├ ƒ /api/admin/coupons/[id]                 0 B                0 B
+├ ƒ /api/admin/exchange-rates               0 B                0 B
+├ ƒ /api/admin/facilities                   0 B                0 B
+├ ƒ /api/admin/financials/export            0 B                0 B
+├ ƒ /api/admin/guests                       0 B                0 B
+├ ƒ /api/admin/guests/[id]                  0 B                0 B
+├ ƒ /api/admin/messages                     0 B                0 B
+├ ƒ /api/admin/messages/[id]                0 B                0 B
+├ ƒ /api/admin/newsletter/send              0 B                0 B
+├ ƒ /api/admin/newsletter/subscribers       0 B                0 B
+├ ƒ /api/admin/notifications                0 B                0 B
+├ ƒ /api/admin/pricing                      0 B                0 B
+├ ƒ /api/admin/pricing-settings             0 B                0 B
+├ ƒ /api/admin/profile                      0 B                0 B
+├ ƒ /api/admin/receipts/[id]                0 B                0 B
+├ ƒ /api/admin/reservations                 0 B                0 B
+├ ƒ /api/admin/reservations/[id]            0 B                0 B
+├ ƒ /api/admin/reviews/[id]                 0 B                0 B
+├ ƒ /api/admin/rooms                        0 B                0 B
+├ ƒ /api/admin/rooms/[id]                   0 B                0 B
+├ ƒ /api/admin/rooms/[id]/images            0 B                0 B
+├ ƒ /api/admin/rooms/[id]/images/[imageId]  0 B                0 B
+├ ƒ /api/admin/rooms/[id]/maintenance       0 B                0 B
+├ ƒ /api/admin/search                       0 B                0 B
+├ ƒ /api/admin/tasks                        0 B                0 B
+├ ƒ /api/admin/tasks/[id]                   0 B                0 B
+├ ƒ /api/admin/team                         0 B                0 B
+├ ƒ /api/admin/team/[id]                    0 B                0 B
+├ ƒ /api/auth/[...nextauth]                 0 B                0 B
+├ ƒ /api/auth/login                         0 B                0 B
+├ ƒ /api/auth/logout                        0 B                0 B
+├ ƒ /api/auth/register                      0 B                0 B
+├ ƒ /api/auth/resend-mfa-code               0 B                0 B
+├ ƒ /api/auth/send-otp                      0 B                0 B
+├ ƒ /api/auth/verify                        0 B                0 B
+├ ƒ /api/auth/verify-mfa                    0 B                0 B
+├ ƒ /api/bookings                           0 B                0 B
+├ ƒ /api/bookings/cancel                    0 B                0 B
+├ ƒ /api/bookings/status                    0 B                0 B
+├ ƒ /api/bookings/upload-receipt            0 B                0 B
+├ ƒ /api/chatbot                            0 B                0 B
+├ ƒ /api/contact                            0 B                0 B
+├ ƒ /api/coupons/validate                   0 B                0 B
+├ ○ /api/exchange-rates                     0 B                0 B
+├ ƒ /api/newsletter/subscribe               0 B                0 B
+├ ƒ /api/payments/payhere/checkout          0 B                0 B
+├ ƒ /api/payments/payhere/notify            0 B                0 B
+├ ○ /api/pricing-settings                   0 B                0 B
+├ ƒ /api/reviews                            0 B                0 B
+├ ○ /api/rooms                              0 B                0 B
+├ ƒ /api/rooms/availability                 0 B                0 B
+├ ƒ /api/rooms/pricing                      0 B                0 B
+├ ƒ /api/upload/signature                   0 B                0 B
+├ ƒ /booking                                15.4 kB         142 kB
+├ ƒ /booking/cancel                         2.48 kB          90 kB
+├ ƒ /booking/success                        3.31 kB        90.8 kB
+├ ƒ /booking/upload-receipt                 5.86 kB        93.3 kB
+├ ƒ /contact                                4.97 kB        92.5 kB
+├ ƒ /faq                                    4.92 kB        92.4 kB
+├ ƒ /gallery                                5.79 kB         141 kB
+├ ƒ /home                                   10.8 kB         153 kB
+├ ƒ /privacy                                158 B          87.6 kB
+├ ƒ /profile                                8.14 kB         105 kB
+├ ƒ /refund-policy                          158 B          87.6 kB
+├ ƒ /rooms                                  8.21 kB         147 kB
+├ ƒ /rooms/[slug]                           8.16 kB        95.6 kB
+├ ƒ /services                               5.87 kB        93.3 kB
+└ ƒ /terms                                  158 B          87.6 kB
++ First Load JS shared by all               87.5 kB
+  ├ chunks/2117-367113e1360a1481.js         31.9 kB
+  ├ chunks/fd9d1056-175135dbaad28189.js     53.6 kB
+  └ other shared chunks (total)             1.96 kB
+
+
+ƒ Middleware                                26.7 kB
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

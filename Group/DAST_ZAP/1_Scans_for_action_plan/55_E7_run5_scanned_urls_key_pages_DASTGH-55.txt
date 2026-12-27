@@ -1,0 +1,28 @@
+ZAP run 5 - URLs in ZAP's site tree (zap_urls.txt: 127 URLs)
+
+Key pages reached (hook check, printed in the job log every 10 minutes):
+  /home yes, /rooms yes, /rooms/deluxe-room yes, /booking yes, /booking/upload-receipt yes, /contact yes, /admin/login yes
+
+Pages and folders (57):
+  /                                 /images/food1.jpeg                /images/location6.jpeg            
+  /                                 /images/food2.jpeg                /images/rooms                     
+  /_next                            /images/food3.jpeg                /images/rooms/deluxe.jpeg         
+  /about                            /images/food4.jpeg                /images/rooms/executive.jpeg      
+  /admin                            /images/instagram                 /images/rooms/family.jpeg         
+  /admin/login                      /images/instagram/insta1.png      /images/rooms/junior.jpeg         
+  /api                              /images/instagram/insta2.png      /images/rooms/suite.jpeg          
+  /api/auth                         /images/instagram/insta3.jpeg     /images/team                      
+  /booking                          /images/instagram/insta4.jpeg     /privacy                          
+  /booking/upload-receipt           /images/instagram/insta5.jpeg     /refund-policy                    
+  /contact                          /images/instagram/insta6.jpeg     /robots.txt                       
+  /favicon.ico                      /images/kitchen.jpeg              /rooms                            
+  /gallery                          /images/living-area.jpeg          /rooms/deluxe-room                
+  /home                             /images/living-area2.jpeg         /rooms/family-room                
+  /images                           /images/location1.jpeg            /rooms/junior-suite               
+  /images/about                     /images/location2.jpeg            /rooms/premium-suite              
+  /images/about/about1.jpeg         /images/location3.jpeg            /services                         
+  /images/about/about2.jpeg         /images/location4.jpeg            /sitemap.xml                      
+  /images/dining-area.jpeg          /images/location5.jpeg            /terms                            
+
+Also: 69 static or resized-image URLs under /_next/, and 1 URL with a query string:
+  /contact?email=...&firstName=...&message=...&phone=...&subject=...  (ZAP's test data; the contact form fell back to GET)

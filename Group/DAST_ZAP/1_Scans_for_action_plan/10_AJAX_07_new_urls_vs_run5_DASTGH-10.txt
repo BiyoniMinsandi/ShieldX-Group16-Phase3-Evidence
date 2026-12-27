@@ -1,0 +1,23 @@
+AJAX spider job vs full scan run 5 - URLs the AJAX spider found that run 5 did not have
+run 5: 127 URLs | AJAX spider job: 163 URLs (both lists from zap_urls.txt). New HTML pages: none.
+
+1) API endpoints called by the pages' JavaScript (never actively scanned in run 5):
+   GET /api/auth/session                    200, first found from /home
+   GET /api/exchange-rates                  200, first found from /home
+   GET /api/pricing-settings                200, first found from /home
+   GET /api/rooms                           200, first found from /home
+   POST /api/chatbot                        503, first found from /admin/login
+   POST /api/rooms/availability             200, first found from /home
+
+2) Next.js page-data versions of known pages (?_rsc=..., used when clicking between pages):
+   /?_rsc=swdbj    /about?_rsc=swdbj    /booking?_rsc=7d3ea    
+   /booking?room=deluxe-room&guests=2&_rsc=17khw    /contact?_rsc=swdbj    /gallery?_rsc=145jg    
+   /home?_rsc=mfjw8    /privacy?_rsc=swdbj    /refund-policy?_rsc=swdbj    /rooms/deluxe-room?_rsc=swdbj   
+   /rooms/family-room?_rsc=swdbj    /rooms/junior-suite?_rsc=swdbj    /rooms/premium-suite?_rsc=mxmij    
+   /rooms?_rsc=swdbj    /services?_rsc=swdbj    /terms?_rsc=swdbj
+
+3) Static files (no input, nothing to attack): /fonts/*.woff(2) x8, /images/hero-bg.jpg, /videos/intro.mp4,
+   one more /_next/image variant (about2.jpeg; /_next/image was already actively scanned in run 5),
+   and the reviews widget script https://elfsightcdn.com/platform.js (third party, out of scope).
+
+-> 1) and 2) were actively scanned in a third job (ZAP active scan of API and page-data URLs, PR #17).

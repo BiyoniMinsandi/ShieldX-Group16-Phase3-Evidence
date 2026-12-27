@@ -1,0 +1,12 @@
+PS> docker ps --format "{{.Names}} | {{.Image}} | {{.Status}} | {{.Ports}}"
+sonarqube | sonarqube:community | Up 9 hours | 0.0.0.0:9000->9000/tcp, [::]:9000->9000/tcp
+shieldx-db | postgres:16 | Up 9 hours | 0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+
+PS> docker inspect sonarqube  (volumes)
+  volume -> /opt/sonarqube/data
+  volume -> /opt/sonarqube/extensions
+  volume -> /opt/sonarqube/logs
+  volume -> /opt/sonarqube/temp
+
+PS> curl http://localhost:9000/api/system/status
+{"version":"26.12.0.136340","status":"UP"}

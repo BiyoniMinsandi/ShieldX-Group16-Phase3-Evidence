@@ -1,0 +1,15 @@
+{
+  "saved_at_utc": "2026-12-23 19:37:39",
+  "label": "final",
+  "active_scans": [
+    {
+      "reqCount": "7604",
+      "alertCount": "240",
+      "progress": "100",
+      "newAlertCount": "240",
+      "id": "0",
+      "state": "FINISHED"
+    }
+  ],
+  "urls_found": 26
+}

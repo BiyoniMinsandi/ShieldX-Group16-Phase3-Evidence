@@ -1,0 +1,15 @@
+Local rehearsal of the ZAP workflow setup (23 Dec) - main e6373b0 app code, fresh test database zapci_localtest
+Same .env values as the fixed workflow (random secrets, fake Resend key, PayHere sandbox, NEXTAUTH_URL_INTERNAL=http://localhost:3000)
+
+> npx prisma migrate deploy      -> All migrations have been successfully applied.
+> npm run db:setup               -> All seeding complete! (2 admins seeded; passwords from masked env, not printed)
+> npm run build                  -> exit 0, ✓ Compiled successfully
+> npm start, then curl:
+   /home                     200
+   /rooms                    200
+   /rooms/deluxe-room        200
+   /booking                  200
+   /booking/upload-receipt   200
+   /contact                  200
+   /admin/login              200
+   'Invalid URL' errors in server log: 0

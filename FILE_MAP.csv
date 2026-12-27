@@ -1,0 +1,742 @@
+old path (ShieldX_Group16_All_Evidence),new path (this repository),what it shows
+01_SAST/SAST_01_SAST_00_overview_after_PR7_18Dec.png,Group/SAST_SonarQube/2_After_controls/01_SAST_00_overview_after_PR7_18Dec_SAST-01.png,"earlier overview after PR #7 (18 Dec), kept as ""before"""
+01_SAST/SAST_02_SAST_01_overview_59e9227.png,Group/SAST_SonarQube/2_After_controls/02_SAST_01_overview_59e9227_SAST-02.png,quality gate Failed on main 59e9227: 4 new issues (condition: new issues > 0)
+01_SAST/SAST_03_SAST_02_security_issues_open.png,Group/SAST_SonarQube/2_After_controls/03_SAST_02_security_issues_open_SAST-03.png,"the 2 open security issues: MD5 in lib/payhere.ts:16 and :17 (PayHere signature, Accepted in the plan)"
+01_SAST/SAST_04_SAST_03_security_issues_closed.png,Group/SAST_SonarQube/2_After_controls/04_SAST_03_security_issues_closed_SAST-04.png,"the 7 security issues fixed by our PRs (MD5 x4 moved, Math.random x2, hard-coded hash)"
+01_SAST/SAST_05_SAST_04_activity_history.png,Group/SAST_SonarQube/2_After_controls/05_SAST_04_activity_history_SAST-05.png,analysis history with quality gate results from 10 Dec to 23 Dec
+01_SAST/SAST_06_SAST_05_new_code_open_issues_gate.png,Group/SAST_SonarQube/2_After_controls/06_SAST_05_new_code_open_issues_gate_SAST-06.png,"the 4 new-code issues that fail the gate (2 MD5, S7773, S3516)"
+01_SAST/SAST_07_SAST_06_new_issue_S3516_from_PR9.png,Group/SAST_SonarQube/2_After_controls/07_SAST_06_new_issue_S3516_from_PR9_SAST-07.png,new maintainability issue from PR #9 in lib/security-audit.ts:116
+01_SAST/SAST_08_SAST_07_overview_38b413a_after_PR18.png,Group/SAST_SonarQube/2_After_controls/08_SAST_07_overview_38b413a_after_PR18_SAST-08.png,quality gate Failed on main 38b413a (after PR #18): 5 new issues
+01_SAST/SAST_09_SAST_08_activity_up_to_24Dec.png,Group/SAST_SonarQube/2_After_controls/09_SAST_08_activity_up_to_24Dec_SAST-09.png,SonarQube activity: all 16 analyses up to 24 Dec
+01_SAST/SAST_10_SAST_09_security_issues_open_3.png,Group/SAST_SonarQube/2_After_controls/10_SAST_09_security_issues_open_3_SAST-10.png,the 3 open security issues: S5443 in .zap/zap_api_active.py:134 and the 2 PayHere MD5 lines (AP-68 / Accepted)
+01_SAST/SAST_11_SAST_10_new_issue_S5443_from_PR17.png,Group/SAST_SonarQube/2_After_controls/11_SAST_10_new_issue_S5443_from_PR17_SAST-11.png,"new S5443 (publicly writable /tmp) from PR #17, CI script only (AP-68, Open)"
+01_SAST/SAST_12_SAST_11_sonarqube_in_docker.png,Group/Pipeline_setup/01_SAST_11_sonarqube_in_docker_SAST-12.png,"SonarQube Community Build 26.12 running in Docker (container, volumes, server status)"
+01_SAST/SAST_13_SAST_11_sonarqube_in_docker.txt,Group/Pipeline_setup/02_SAST_11_sonarqube_in_docker_SAST-13.txt,"SonarQube Community Build 26.12 running in Docker (container, volumes, server status)"
+01_SAST/SAST_14_SAST_12_project_information.png,Group/Pipeline_setup/03_SAST_12_project_information_SAST-14.png,"project shieldx-hotel: quality gate ShieldX way, Sonar way core profiles"
+01_SAST/SAST_15_SAST_13_token_name_only.png,Group/Pipeline_setup/04_SAST_13_token_name_only_SAST-15.png,"project analysis token github-actions-shieldx-hotel (name only, value never shown)"
+01_SAST/SAST_16_SAST_14_github_secrets_names_only.png,Group/Pipeline_setup/05_SAST_14_github_secrets_names_only_SAST-16.png,"GitHub repository secrets SONAR_TOKEN and SONAR_HOST_URL (names only, values hidden)"
+01_SAST/SAST_17_SAST_15_sonarqube_yml_workflow.png,Group/Pipeline_setup/06_SAST_15_sonarqube_yml_workflow_SAST-17.png,"sonarqube.yml on GitHub: push to main, read-only permissions, self-hosted runner"
+01_SAST/SAST_18_SAST_16_self_hosted_runner.png,Group/Pipeline_setup/07_SAST_16_self_hosted_runner_SAST-18.png,"self-hosted runner shieldx-laptop (Windows x64), Idle"
+01_SAST/SAST_19_SAST_17_sonarqube_runs_PR12_to_PR18.png,Group/Pipeline_setup/08_SAST_17_sonarqube_runs_PR12_to_PR18_SAST-19.png,green SonarQube SAST workflow runs for the merges of PR #12 to #18
+01_SAST/SAST_20_SAST_18_quality_gate_ShieldX_way.png,Group/Pipeline_setup/09_SAST_18_quality_gate_ShieldX_way_SAST-20.png,"quality gate ShieldX way: new issues > 0, hotspots reviewed < 100%, duplication > 3% fail"
+01_SAST/SAST_21_SonarQube_findings_open_and_closed.csv,Group/SAST_SonarQube/2_After_controls/12_SonarQube_findings_open_and_closed_SAST-21.csv,"all 9 security findings across the history, open and closed (final)"
+01_SAST/SAST_22_SonarQube_new_code_open_issues_59e9227.csv,Group/SAST_SonarQube/2_After_controls/13_SonarQube_new_code_open_issues_59e9227_SAST-22.csv,the 4 open new-code issues
+01_SAST/SAST_23_SonarQube_scan_history.csv,Group/SAST_SonarQube/2_After_controls/14_SonarQube_scan_history_SAST-23.csv,"all 8 analyses with commit, gate result and issue counts (final)"
+01_SAST/SAST_24_api_analyses_38b413a_raw.txt,Group/SAST_SonarQube/2_After_controls/15_api_analyses_38b413a_raw_SAST-24.txt,api analyses 38b413a raw
+01_SAST/SAST_25_api_analyses_49a045b_raw.txt,Group/SAST_SonarQube/2_After_controls/16_api_analyses_49a045b_raw_SAST-25.txt,api analyses 49a045b raw
+01_SAST/SAST_26_api_analyses_59e9227_raw.txt,Group/SAST_SonarQube/2_After_controls/17_api_analyses_59e9227_raw_SAST-26.txt,api analyses 59e9227 raw
+01_SAST/SAST_27_api_analyses_raw.txt,Group/SAST_SonarQube/2_After_controls/18_api_analyses_raw_SAST-27.txt,api analyses raw
+01_SAST/SAST_28_api_history_38b413a_raw.txt,Group/SAST_SonarQube/2_After_controls/19_api_history_38b413a_raw_SAST-28.txt,api history 38b413a raw
+01_SAST/SAST_29_api_history_49a045b_raw.txt,Group/SAST_SonarQube/2_After_controls/20_api_history_49a045b_raw_SAST-29.txt,api history 49a045b raw
+01_SAST/SAST_30_api_history_59e9227_raw.txt,Group/SAST_SonarQube/2_After_controls/21_api_history_59e9227_raw_SAST-30.txt,api history 59e9227 raw
+01_SAST/SAST_31_api_hotspots_59e9227_raw.txt,Group/SAST_SonarQube/2_After_controls/22_api_hotspots_59e9227_raw_SAST-31.txt,api hotspots 59e9227 raw
+01_SAST/SAST_32_api_m_59e9227_raw.txt,Group/SAST_SonarQube/2_After_controls/23_api_m_59e9227_raw_SAST-32.txt,api m 59e9227 raw
+01_SAST/SAST_33_api_measures_history_raw.txt,Group/SAST_SonarQube/2_After_controls/24_api_measures_history_raw_SAST-33.txt,api measures history raw
+01_SAST/SAST_34_api_new_59e9227_raw.txt,Group/SAST_SonarQube/2_After_controls/25_api_new_59e9227_raw_SAST-34.txt,api new 59e9227 raw (member e-mail or phone masked)
+01_SAST/SAST_35_api_new_code_38b413a_raw.txt,Group/SAST_SonarQube/2_After_controls/26_api_new_code_38b413a_raw_SAST-35.txt,api new code 38b413a raw (member e-mail or phone masked)
+01_SAST/SAST_36_api_qg_59e9227_raw.txt,Group/SAST_SonarQube/2_After_controls/27_api_qg_59e9227_raw_SAST-36.txt,api qg 59e9227 raw
+01_SAST/SAST_37_api_resolved_59e9227_raw.txt,Group/SAST_SonarQube/2_After_controls/28_api_resolved_59e9227_raw_SAST-37.txt,api resolved 59e9227 raw (member e-mail or phone masked)
+01_SAST/SAST_39_api_sec_all_59e9227_raw.txt,Group/SAST_SonarQube/2_After_controls/29_api_sec_all_59e9227_raw_SAST-39.txt,api sec all 59e9227 raw (member e-mail or phone masked)
+01_SAST/SAST_40_api_security_issues_raw.txt,Group/SAST_SonarQube/2_After_controls/30_api_security_issues_raw_SAST-40.txt,api security issues raw (member e-mail or phone masked)
+01_SAST/SAST_41_api_security_open_38b413a_raw.txt,Group/SAST_SonarQube/2_After_controls/31_api_security_open_38b413a_raw_SAST-41.txt,api security open 38b413a raw (member e-mail or phone masked)
+01_SAST/SAST_CI_03_sonarqube_workflow_runs.json,Group/Pipeline_setup/10_sonarqube_workflow_runs_SASTCI-03.json,sonarqube workflow runs
+01_SAST/SAST_EARLY_01_analyses_list.json,Group/SAST_SonarQube/1_Before_controls/01_analyses_list_SASTEARLY-01.json,analyses list
+01_SAST/SAST_EARLY_02_metrics_current.json,Group/SAST_SonarQube/1_Before_controls/02_metrics_current_SASTEARLY-02.json,metrics current
+01_SAST/SAST_EARLY_03_metrics_history_all_scans.json,Group/SAST_SonarQube/1_Before_controls/03_metrics_history_all_scans_SASTEARLY-03.json,metrics history all scans
+01_SAST/SAST_EARLY_04_new_code_issues.json,Group/SAST_SonarQube/1_Before_controls/04_new_code_issues_SASTEARLY-04.json,new code issues (member e-mail or phone masked)
+01_SAST/SAST_EARLY_05_quality_gate_definition_ShieldX_way.json,Group/SAST_SonarQube/1_Before_controls/05_quality_gate_definition_ShieldX_way_SASTEARLY-05.json,quality gate definition ShieldX way
+01_SAST/SAST_EARLY_06_quality_gate_status_current.json,Group/SAST_SonarQube/1_Before_controls/06_quality_gate_status_current_SASTEARLY-06.json,quality gate status current
+01_SAST/SAST_EARLY_07_vulnerabilities.json,Group/SAST_SonarQube/1_Before_controls/07_vulnerabilities_SASTEARLY-07.json,vulnerabilities (member e-mail or phone masked)
+01_SAST/SAST_R4_01_01_overview_quality_gate_failed.png,R4_Sansiluni/1_Before_control/R4_B01_01_overview_quality_gate_failed_SASTR4-01.png,01 overview quality gate failed
+01_SAST/SAST_R4_02_02_issues_list_S8786.png,R4_Sansiluni/1_Before_control/R4_B02_02_issues_list_S8786_SASTR4-02.png,02 issues list S8786
+01_SAST/SAST_R4_03_02b_issues_list_S8786_scrolled.png,R4_Sansiluni/1_Before_control/R4_B03_02b_issues_list_S8786_scrolled_SASTR4-03.png,02b issues list S8786 scrolled
+01_SAST/SAST_R4_04_03_issue_detail_register_route.png,R4_Sansiluni/1_Before_control/R4_B04_03_issue_detail_register_route_SASTR4-04.png,03 issue detail register route
+01_SAST/SAST_R4_05_03b_rule_description_S8786.png,R4_Sansiluni/1_Before_control/R4_B05_03b_rule_description_S8786_SASTR4-05.png,03b rule description S8786
+01_SAST/SAST_R4_06_01_overview_quality_gate_passed.png,R4_Sansiluni/2_After_control/R4_A01_01_overview_quality_gate_passed_SASTR4-06.png,01 overview quality gate passed
+01_SAST/SAST_R4_07_02_issues_list_S8786_zero.png,R4_Sansiluni/2_After_control/R4_A02_02_issues_list_S8786_zero_SASTR4-07.png,02 issues list S8786 zero
+01_SAST/SAST_R4_08_03_register_route_fixed_code.png,R4_Sansiluni/2_After_control/R4_A03_03_register_route_fixed_code_SASTR4-08.png,03 register route fixed code
+02_DAST_Local/DASTL_01_ShieldX_ZAP_Full_Report.html,Group/DAST_ZAP/1_Scans_for_action_plan/local_first_attempt_18Dec/01_ShieldX_ZAP_Full_Report_DASTL-01.html,"earlier LOCAL full scan on the laptop (18 Dec): partial, active scan stopped at 32%, spider reached only /, /home, /contact"
+02_DAST_Local/DASTL_02_ShieldX_ZAP_Full_Report.json,Group/DAST_ZAP/1_Scans_for_action_plan/local_first_attempt_18Dec/02_ShieldX_ZAP_Full_Report_DASTL-02.json,"earlier LOCAL full scan on the laptop (18 Dec): partial, active scan stopped at 32%, spider reached only /, /home, /contact"
+02_DAST_Local/DASTL_03_zap_full_active_scan_progress.json,Group/DAST_ZAP/1_Scans_for_action_plan/local_first_attempt_18Dec/03_zap_full_active_scan_progress_DASTL-03.json,zap full active scan progress
+02_DAST_Local/DASTL_04_zap_full_console.txt,Group/DAST_ZAP/1_Scans_for_action_plan/local_first_attempt_18Dec/04_zap_full_console_DASTL-04.txt,zap full console
+02_DAST_Local/DASTL_05_zap_full_urls.json,Group/DAST_ZAP/1_Scans_for_action_plan/local_first_attempt_18Dec/05_zap_full_urls_DASTL-05.json,zap full urls
+02_DAST_Local/DASTL_FAIL_01_zap_full_console_run1_out_of_memory.txt,Group/DAST_ZAP/1_Scans_for_action_plan/local_first_attempt_18Dec/06_zap_full_console_run1_out_of_memory_DASTLFAIL-01.txt,first local run that crashed (out of memory); reason the full scan moved to GitHub Actions
+03_DAST_GitHub_Actions/DASTGH_01_AJAX_01_workflow_file.png,Group/DAST_ZAP/1_Scans_for_action_plan/01_AJAX_01_workflow_file_DASTGH-01.png,"zap-ajax-spider.yml on GitHub: manual trigger, input app_ref = e41ce13 (run 5 commit), read-only token"
+03_DAST_GitHub_Actions/DASTGH_02_AJAX_02_pr16_merged_admin.png,Group/DAST_ZAP/1_Scans_for_action_plan/02_AJAX_02_pr16_merged_admin_DASTGH-02.png,"PR #16 (CI workflow and ZAP hook only, no app code) merged by the leader with an admin override because no reviewer was available"
+03_DAST_GitHub_Actions/DASTGH_03_AJAX_03_run_summary_success_duration.png,Group/DAST_ZAP/1_Scans_for_action_plan/03_AJAX_03_run_summary_success_duration_DASTGH-03.png,"run 51395339058: Success, 27 min 21 s, 2 artifacts"
+03_DAST_GitHub_Actions/DASTGH_04_AJAX_04_job_steps_green.png,Group/DAST_ZAP/1_Scans_for_action_plan/04_AJAX_04_job_steps_green_DASTGH-04.png,"job page: every step green (free disk, swap, run 5 commit checkout, test-only .env, build, ZAP)"
+03_DAST_GitHub_Actions/DASTGH_05_AJAX_05_zap_step_log_ajax_spider_finished.png,Group/DAST_ZAP/1_Scans_for_action_plan/05_AJAX_05_zap_step_log_ajax_spider_finished_DASTGH-05.png,"ZAP step log: 7 key pages seeded, AJAX spider (headless Firefox) from each key page then from /, 223 unique AJAX requests, 163 URLs, ""Active scans run in this job: 0"", passive records left 0; secrets shown only as ***"
+03_DAST_GitHub_Actions/DASTGH_06_AJAX_05_zap_step_log_ajax_spider_finished.txt,Group/DAST_ZAP/1_Scans_for_action_plan/06_AJAX_05_zap_step_log_ajax_spider_finished_DASTGH-06.txt,"ZAP step log: 7 key pages seeded, AJAX spider (headless Firefox) from each key page then from /, 223 unique AJAX requests, 163 URLs, ""Active scans run in this job: 0"", passive records left 0; secrets shown only as ***"
+03_DAST_GitHub_Actions/DASTGH_07_AJAX_06_artifact_and_no_active_scan_proof.png,Group/DAST_ZAP/1_Scans_for_action_plan/07_AJAX_06_artifact_and_no_active_scan_proof_DASTGH-07.png,"artifact zap-ajax-passive-report file list, app commit e41ce13, zap_passive_status.json (active_scans: [])"
+03_DAST_GitHub_Actions/DASTGH_08_AJAX_06_artifact_and_no_active_scan_proof.txt,Group/DAST_ZAP/1_Scans_for_action_plan/08_AJAX_06_artifact_and_no_active_scan_proof_DASTGH-08.txt,"artifact zap-ajax-passive-report file list, app commit e41ce13, zap_passive_status.json (active_scans: [])"
+03_DAST_GitHub_Actions/DASTGH_09_AJAX_07_new_urls_vs_run5.png,Group/DAST_ZAP/1_Scans_for_action_plan/09_AJAX_07_new_urls_vs_run5_DASTGH-09.png,"URLs the AJAX spider found that run 5 did not: 6 API endpoints, 16 ?_rsc page-data URLs, static files; no new HTML pages"
+03_DAST_GitHub_Actions/DASTGH_10_AJAX_07_new_urls_vs_run5.txt,Group/DAST_ZAP/1_Scans_for_action_plan/10_AJAX_07_new_urls_vs_run5_DASTGH-10.txt,"URLs the AJAX spider found that run 5 did not: 6 API endpoints, 16 ?_rsc page-data URLs, static files; no new HTML pages"
+03_DAST_GitHub_Actions/DASTGH_11_AJAX_08_alerts_run5_vs_ajax_job.png,Group/DAST_ZAP/1_Scans_for_action_plan/11_AJAX_08_alerts_run5_vs_ajax_job_DASTGH-11.png,"alert types run 5 vs AJAX job: same alerts; only new ones are Info 10050 (third-party widget site) and Info 10112 (NextAuth cookie), added to AP-53"
+03_DAST_GitHub_Actions/DASTGH_12_AJAX_08_alerts_run5_vs_ajax_job.txt,Group/DAST_ZAP/1_Scans_for_action_plan/12_AJAX_08_alerts_run5_vs_ajax_job_DASTGH-12.txt,"alert types run 5 vs AJAX job: same alerts; only new ones are Info 10050 (third-party widget site) and Info 10112 (NextAuth cookie), added to AP-53"
+03_DAST_GitHub_Actions/DASTGH_13_API_01_workflow_file.png,Group/DAST_ZAP/1_Scans_for_action_plan/13_API_01_workflow_file_DASTGH-13.png,"zap-api-scan.yml on GitHub: inputs app_ref (e41ce13), skip_rules, max_scan_minutes"
+03_DAST_GitHub_Actions/DASTGH_14_API_02_pr17_merged_admin.png,Group/DAST_ZAP/1_Scans_for_action_plan/14_API_02_pr17_merged_admin_DASTGH-14.png,"PR #17 (CI workflow and ZAP script only, no app code) merged by the leader with an admin override because no reviewer was available"
+03_DAST_GitHub_Actions/DASTGH_15_API_03_pass1_run_summary.png,Group/DAST_ZAP/1_Scans_for_action_plan/15_API_03_pass1_run_summary_DASTGH-15.png,"pass 1, run 51404519631: job Success (1 h 6 min), artifacts"
+03_DAST_GitHub_Actions/DASTGH_16_API_04_pass1_job_steps.png,Group/DAST_ZAP/1_Scans_for_action_plan/16_API_04_pass1_job_steps_DASTGH-16.png,"pass 1 job page, steps green"
+03_DAST_GitHub_Actions/DASTGH_17_API_05_pass1_zap_step_log.png,Group/DAST_ZAP/1_Scans_for_action_plan/17_API_05_pass1_zap_step_log_DASTGH-17.png,"pass 1 log: real requests sent through ZAP (POST /api/rooms/availability and /api/chatbot with JSON bodies; chatbot 503 because CI has no AI key), 16 ?_rsc URLs with RSC: 1, active scan stopped at the 60-minute cap at 25%; 0 Medium, 0 High"
+03_DAST_GitHub_Actions/DASTGH_18_API_05_pass1_zap_step_log.txt,Group/DAST_ZAP/1_Scans_for_action_plan/18_API_05_pass1_zap_step_log_DASTGH-18.txt,"pass 1 log: real requests sent through ZAP (POST /api/rooms/availability and /api/chatbot with JSON bodies; chatbot 503 because CI has no AI key), 16 ?_rsc URLs with RSC: 1, active scan stopped at the 60-minute cap at 25%; 0 Medium, 0 High"
+03_DAST_GitHub_Actions/DASTGH_19_API_06_pass1_rule_status.png,Group/DAST_ZAP/1_Scans_for_action_plan/19_API_06_pass1_rule_status_DASTGH-19.png,"pass 1 status of all 76 rules: 19 Complete (incl. DOM XSS 40026: 3,560 s, 74,407 requests, 0 alerts), 57 Skipped because the cap was reached"
+03_DAST_GitHub_Actions/DASTGH_20_API_06_pass1_rule_status.txt,Group/DAST_ZAP/1_Scans_for_action_plan/20_API_06_pass1_rule_status_DASTGH-20.txt,"pass 1 status of all 76 rules: 19 Complete (incl. DOM XSS 40026: 3,560 s, 74,407 requests, 0 alerts), 57 Skipped because the cap was reached"
+03_DAST_GitHub_Actions/DASTGH_21_API_07_pr18_pass2_options_merged_admin.png,Group/DAST_ZAP/1_Scans_for_action_plan/21_API_07_pr18_pass2_options_merged_admin_DASTGH-21.png,PR #18 (CI only: inputs to turn off rule 40026 and set a 120-minute cap) merged by the leader with an admin override because no reviewer was available
+03_DAST_GitHub_Actions/DASTGH_22_API_08_pass2_run_summary_success.png,Group/DAST_ZAP/1_Scans_for_action_plan/22_API_08_pass2_run_summary_success_DASTGH-22.png,"pass 2, run 51419368299: Success, 7 min 39 s, artifacts"
+03_DAST_GitHub_Actions/DASTGH_23_API_09_pass2_job_steps.png,Group/DAST_ZAP/1_Scans_for_action_plan/23_API_09_pass2_job_steps_DASTGH-23.png,"pass 2 job page, every step green"
+03_DAST_GitHub_Actions/DASTGH_24_API_10_pass2_zap_step_log.png,Group/DAST_ZAP/1_Scans_for_action_plan/24_API_10_pass2_zap_step_log_DASTGH-24.png,"pass 2 log: rule 40026 turned off, 75 rules on, 120-minute cap, same requests and JSON bodies, active scan FINISHED 100% in 180 s (7,604 requests); 0 Medium, 0 High"
+03_DAST_GitHub_Actions/DASTGH_25_API_10_pass2_zap_step_log.txt,Group/DAST_ZAP/1_Scans_for_action_plan/25_API_10_pass2_zap_step_log_DASTGH-25.txt,"pass 2 log: rule 40026 turned off, 75 rules on, 120-minute cap, same requests and JSON bodies, active scan FINISHED 100% in 180 s (7,604 requests); 0 Medium, 0 High"
+03_DAST_GitHub_Actions/DASTGH_26_API_11_pass2_rule_status.png,Group/DAST_ZAP/1_Scans_for_action_plan/26_API_11_pass2_rule_status_DASTGH-26.png,"pass 2 status of all 75 rules: 72 Complete, 3 Skipped by ZAP (Log4Shell, Text4shell: no OAST; Username Enumeration: no login)"
+03_DAST_GitHub_Actions/DASTGH_27_API_11_pass2_rule_status.txt,Group/DAST_ZAP/1_Scans_for_action_plan/27_API_11_pass2_rule_status_DASTGH-27.txt,"pass 2 status of all 75 rules: 72 Complete, 3 Skipped by ZAP (Log4Shell, Text4shell: no OAST; Username Enumeration: no login)"
+03_DAST_GitHub_Actions/DASTGH_28_API_12_actions_api_scan_pass1_pass2.png,Group/DAST_ZAP/1_Scans_for_action_plan/28_API_12_actions_api_scan_pass1_pass2_DASTGH-28.png,"Actions tab for zap-api-scan.yml: pass 1 (1 h 6 min) and pass 2 (7 min 39 s), both green"
+03_DAST_GitHub_Actions/DASTGH_29_API_13_pass1_plus_pass2_every_rule.png,Group/DAST_ZAP/1_Scans_for_action_plan/29_API_13_pass1_plus_pass2_every_rule_DASTGH-29.png,"pass 1 + pass 2 together, every one of the 76 rules: 73 completed (19 in pass 1, 54 more in pass 2), 3 skipped by ZAP itself - same as run 5"
+03_DAST_GitHub_Actions/DASTGH_30_API_13_pass1_plus_pass2_every_rule.txt,Group/DAST_ZAP/1_Scans_for_action_plan/30_API_13_pass1_plus_pass2_every_rule_DASTGH-30.txt,"pass 1 + pass 2 together, every one of the 76 rules: 73 completed (19 in pass 1, 54 more in pass 2), 3 skipped by ZAP itself - same as run 5"
+03_DAST_GitHub_Actions/DASTGH_31_DAST_01_workflow_file_top.png,Group/DAST_ZAP/1_Scans_for_action_plan/31_DAST_01_workflow_file_top_DASTGH-31.png,"zap-dast.yml: manual trigger, read-only permissions, GitHub-hosted runner, 300 min limit, test-only postgres"
+03_DAST_GitHub_Actions/DASTGH_32_DAST_02_workflow_file_zap_step.png,Group/DAST_ZAP/1_Scans_for_action_plan/32_DAST_02_workflow_file_zap_step_DASTGH-32.png,"zap-dast.yml: production build, ZAP full scan step (AJAX spider, seed hook, pinned SHA), report upload"
+03_DAST_GitHub_Actions/DASTGH_33_DAST_03_PR10_opened.png,Group/DAST_ZAP/1_Scans_for_action_plan/33_DAST_03_PR10_opened_DASTGH-33.png,PR #10 adding the workflow (no application code changes)
+03_DAST_GitHub_Actions/DASTGH_34_E10_alert_checks_high_43_and_big_redirect.png,Group/DAST_ZAP/1_Scans_for_action_plan/34_E10_alert_checks_high_43_and_big_redirect_DASTGH-34.png,"leader checks: High 43 on /_next/image is a false positive (two different error messages); big redirect body is the Next.js redirect page, no user data"
+03_DAST_GitHub_Actions/DASTGH_35_E10_alert_checks_high_43_and_big_redirect.txt,Group/DAST_ZAP/1_Scans_for_action_plan/35_E10_alert_checks_high_43_and_big_redirect_DASTGH-35.txt,"leader checks: High 43 on /_next/image is a false positive (two different error messages); big redirect body is the Next.js redirect page, no user data"
+03_DAST_GitHub_Actions/DASTGH_36_E11_high_43_false_positive_proof.png,Group/DAST_ZAP/1_Scans_for_action_plan/36_E11_high_43_false_positive_proof_DASTGH-36.png,"ZAP's own record of High alert 43 (attack url=/image, evidence empty, 26% similarity note) next to the leader's repeat test incl. ../package.json and ../.env: only error messages, no file content -> false positive (AP-54)"
+03_DAST_GitHub_Actions/DASTGH_37_E11_high_43_false_positive_proof.txt,Group/DAST_ZAP/1_Scans_for_action_plan/37_E11_high_43_false_positive_proof_DASTGH-37.txt,"ZAP's own record of High alert 43 (attack url=/image, evidence empty, 26% similarity note) next to the leader's repeat test incl. ../package.json and ../.env: only error messages, no file content -> false positive (AP-54)"
+03_DAST_GitHub_Actions/DASTGH_38_E12_run5_three_skipped_rules.png,Group/DAST_ZAP/1_Scans_for_action_plan/38_E12_run5_three_skipped_rules_DASTGH-38.png,"the 3 rules ZAP skipped in run 5 with ZAP's own status text: Log4Shell and Text4shell (no OAST service selected), Possible Username Enumeration (no login context); other 73 Complete"
+03_DAST_GitHub_Actions/DASTGH_39_E12_run5_three_skipped_rules.txt,Group/DAST_ZAP/1_Scans_for_action_plan/39_E12_run5_three_skipped_rules_DASTGH-39.txt,"the 3 rules ZAP skipped in run 5 with ZAP's own status text: Log4Shell and Text4shell (no OAST service selected), Possible Username Enumeration (no login context); other 73 Complete"
+03_DAST_GitHub_Actions/DASTGH_40_E1a_workflow_trigger_permissions_runner.png,Group/DAST_ZAP/1_Scans_for_action_plan/40_E1a_workflow_trigger_permissions_runner_DASTGH-40.png,"zap-dast.yml on GitHub (main): manual trigger, read-only token, ubuntu-latest runner, 300 min limit"
+03_DAST_GitHub_Actions/DASTGH_41_E1b_workflow_test_database_masked.png,Group/DAST_ZAP/1_Scans_for_action_plan/41_E1b_workflow_test_database_masked_DASTGH-41.png,zap-dast.yml: throw-away postgres:16 test database (test-only password masked)
+03_DAST_GitHub_Actions/DASTGH_42_E1c_workflow_db_setup_build_start.png,Group/DAST_ZAP/1_Scans_for_action_plan/42_E1c_workflow_db_setup_build_start_DASTGH-42.png,"zap-dast.yml: migrate + test data, production build, start and wait for /home 200"
+03_DAST_GitHub_Actions/DASTGH_43_E1d_workflow_zap_step_and_upload.png,Group/DAST_ZAP/1_Scans_for_action_plan/43_E1d_workflow_zap_step_and_upload_DASTGH-43.png,"zap-dast.yml: ZAP full scan step (pinned action, -j AJAX spider, seed hook) and report upload"
+03_DAST_GitHub_Actions/DASTGH_44_E2_actions_runs_1_to_4_failed_run_5_green.png,Group/DAST_ZAP/1_Scans_for_action_plan/44_E2_actions_runs_1_to_4_failed_run_5_green_DASTGH-44.png,"Actions tab: ZAP runs 1-4 failed (set-up, set-up, disk, memory), run 5 green"
+03_DAST_GitHub_Actions/DASTGH_45_E3a_run5_summary_success_duration.png,Group/DAST_ZAP/1_Scans_for_action_plan/45_E3a_run5_summary_success_duration_DASTGH-45.png,"run 5 (e41ce13): Success, total duration 49m 25s, 2 artifacts"
+03_DAST_GitHub_Actions/DASTGH_46_E3b_run5_job_steps_green.png,Group/DAST_ZAP/1_Scans_for_action_plan/46_E3b_run5_job_steps_green_DASTGH-46.png,run 5 job page: steps green (first 11 visible)
+03_DAST_GitHub_Actions/DASTGH_47_E3c_run5_all_steps_green.png,Group/DAST_ZAP/1_Scans_for_action_plan/47_E3c_run5_all_steps_green_DASTGH-47.png,all run 5 steps with times; ZAP full scan step 44m 57s
+03_DAST_GitHub_Actions/DASTGH_48_E3c_run5_all_steps_green.txt,Group/DAST_ZAP/1_Scans_for_action_plan/48_E3c_run5_all_steps_green_DASTGH-48.txt,all run 5 steps with times; ZAP full scan step 44m 57s
+03_DAST_GitHub_Actions/DASTGH_49_E4_run5_zap_step_log_scan_finished.png,Group/DAST_ZAP/1_Scans_for_action_plan/49_E4_run5_zap_step_log_scan_finished_DASTGH-49.png,"ZAP step log: start, seeding, spider, partial reports, ""Active scan finished: FINISHED 100%"", FAIL-NEW 0 / WARN-NEW 9 / PASS 134; memory low point 755 MB; browser spider off (memory limit); secrets shown as ***"
+03_DAST_GitHub_Actions/DASTGH_50_E4_run5_zap_step_log_scan_finished.txt,Group/DAST_ZAP/1_Scans_for_action_plan/50_E4_run5_zap_step_log_scan_finished_DASTGH-50.txt,"ZAP step log: start, seeding, spider, partial reports, ""Active scan finished: FINISHED 100%"", FAIL-NEW 0 / WARN-NEW 9 / PASS 134; memory low point 755 MB; browser spider off (memory limit); secrets shown as ***"
+03_DAST_GitHub_Actions/DASTGH_51_E5_run5_artifacts_zap_full_report.png,Group/DAST_ZAP/1_Scans_for_action_plan/51_E5_run5_artifacts_zap_full_report_DASTGH-51.png,run 5 artifacts: zap-full-report (80.8 KB) and zap-full-scan-action (43.1 KB)
+03_DAST_GitHub_Actions/DASTGH_52_E6a_zap_report_summary_by_risk.png,Group/DAST_ZAP/1_Scans_for_action_plan/52_E6a_zap_report_summary_by_risk_DASTGH-52.png,"ZAP HTML report summary: High 1, Medium 4, Low 7, Informational 5"
+03_DAST_GitHub_Actions/DASTGH_53_E6b_zap_report_alerts_list.png,Group/DAST_ZAP/1_Scans_for_action_plan/53_E6b_zap_report_alerts_list_DASTGH-53.png,ZAP HTML report alerts list (17 alert types)
+03_DAST_GitHub_Actions/DASTGH_54_E7_run5_scanned_urls_key_pages.png,Group/DAST_ZAP/1_Scans_for_action_plan/54_E7_run5_scanned_urls_key_pages_DASTGH-54.png,"127 URLs scanned; key pages reached: /home, /rooms, /rooms/deluxe-room, /booking, /booking/upload-receipt, /contact, /admin/login"
+03_DAST_GitHub_Actions/DASTGH_55_E7_run5_scanned_urls_key_pages.txt,Group/DAST_ZAP/1_Scans_for_action_plan/55_E7_run5_scanned_urls_key_pages_DASTGH-55.txt,"127 URLs scanned; key pages reached: /home, /rooms, /rooms/deluxe-room, /booking, /booking/upload-receipt, /contact, /admin/login"
+03_DAST_GitHub_Actions/DASTGH_56_E8_run5_active_scan_all_rules_finished.png,Group/DAST_ZAP/1_Scans_for_action_plan/56_E8_run5_active_scan_all_rules_finished_DASTGH-56.png,"active scan COMPLETED: 76 rules, 73 Complete, 3 Skipped by ZAP (2 need OAST, 1 needs a login context); 44 min, 180-min cap not reached"
+03_DAST_GitHub_Actions/DASTGH_57_E8_run5_active_scan_all_rules_finished.txt,Group/DAST_ZAP/1_Scans_for_action_plan/57_E8_run5_active_scan_all_rules_finished_DASTGH-57.txt,"active scan COMPLETED: 76 rules, 73 Complete, 3 Skipped by ZAP (2 need OAST, 1 needs a login context); 44 min, 180-min cap not reached"
+03_DAST_GitHub_Actions/DASTGH_58_E9_comparison_local_18Dec_vs_run5.png,Group/DAST_ZAP/1_Scans_for_action_plan/58_E9_comparison_local_18Dec_vs_run5_DASTGH-58.png,"alerts before vs after PR #9: CSP not set 4 pages -> only /api/auth, clickjacking 2 -> 0, nosniff 5 -> 0; new CSP detail alerts"
+03_DAST_GitHub_Actions/DASTGH_59_E9_comparison_local_18Dec_vs_run5.txt,Group/DAST_ZAP/1_Scans_for_action_plan/59_E9_comparison_local_18Dec_vs_run5_DASTGH-59.txt,"alerts before vs after PR #9: CSP not set 4 pages -> only /api/auth, clickjacking 2 -> 0, nosniff 5 -> 0; new CSP detail alerts"
+03_DAST_GitHub_Actions/DASTGH_60_ZAP_F03_local_rehearsal_fixed_env.png,Group/DAST_ZAP/1_Scans_for_action_plan/60_ZAP_F03_local_rehearsal_fixed_env_DASTGH-60.png,"local rehearsal with the fixed values on a fresh test database: build OK, all 7 seeded pages 200"
+03_DAST_GitHub_Actions/DASTGH_61_ZAP_F03_local_rehearsal_fixed_env.txt,Group/DAST_ZAP/1_Scans_for_action_plan/61_ZAP_F03_local_rehearsal_fixed_env_DASTGH-61.txt,"local rehearsal with the fixed values on a fresh test database: build OK, all 7 seeded pages 200"
+03_DAST_GitHub_Actions/DASTGH_62_ZAP_P01_pr10_merged_admin.png,Group/DAST_ZAP/1_Scans_for_action_plan/62_ZAP_P01_pr10_merged_admin_DASTGH-62.png,"PR #10 (CI workflow only, no app code) merged by the leader with an admin override because no reviewer was available"
+03_DAST_GitHub_Actions/DASTGH_63_ZAP_P02_pr11_fix_merged_admin.png,Group/DAST_ZAP/1_Scans_for_action_plan/63_ZAP_P02_pr11_fix_merged_admin_DASTGH-63.png,PR #11 (workflow fix: DATABASE_URL for seed scripts) merged with an admin override
+03_DAST_GitHub_Actions/DASTGH_64_ZAP_P03_pr12_fix_merged_admin.png,Group/DAST_ZAP/1_Scans_for_action_plan/64_ZAP_P03_pr12_fix_merged_admin_DASTGH-64.png,PR #12 (workflow fix: NEXTAUTH_URL_INTERNAL) merged with an admin override
+03_DAST_GitHub_Actions/DASTGH_65_ZAP_P04_pr13_disk_fix_merged_admin.png,Group/DAST_ZAP/1_Scans_for_action_plan/65_ZAP_P04_pr13_disk_fix_merged_admin_DASTGH-65.png,"PR #13 (workflow + hook only: free disk space, capped app log, disk log, ZAP time limits, partial reports) merged with an admin override"
+03_DAST_GitHub_Actions/DASTGH_66_ZAP_P05_pr15_low_memory_merged_admin.png,Group/DAST_ZAP/1_Scans_for_action_plan/66_ZAP_P05_pr15_low_memory_merged_admin_DASTGH-66.png,"PR #15 (workflow + hook only: 8 GB swap, ZAP heap 3 GB, browser spider off, app memory cap, live memory/alert log) merged with an admin override"
+03_DAST_GitHub_Actions/DASTGH_67_ZAP_R1_run1_failed_log_excerpt.png,Group/DAST_ZAP/1_Scans_for_action_plan/67_ZAP_run1_failed_log_excerpt_DASTGH-67.png,ZAP R1 run1 failed log excerpt
+03_DAST_GitHub_Actions/DASTGH_68_ZAP_R1_run1_failed_log_excerpt.txt,Group/DAST_ZAP/1_Scans_for_action_plan/68_ZAP_run1_failed_log_excerpt_DASTGH-68.txt,ZAP R1 run1 failed log excerpt
+03_DAST_GitHub_Actions/DASTGH_69_ZAP_R1_run1_failed_setup_step.png,Group/DAST_ZAP/1_Scans_for_action_plan/69_ZAP_run1_failed_setup_step_DASTGH-69.png,ZAP R1 run1 failed setup step
+03_DAST_GitHub_Actions/DASTGH_70_ZAP_R2_run2_failed_log_excerpt.png,Group/DAST_ZAP/1_Scans_for_action_plan/70_ZAP_run2_failed_log_excerpt_DASTGH-70.png,"run 2 (51332312128) built the app but pages failed with ""Invalid URL"": empty NEXTAUTH_URL_INTERNAL in the test .env"
+03_DAST_GitHub_Actions/DASTGH_71_ZAP_R2_run2_failed_log_excerpt.txt,Group/DAST_ZAP/1_Scans_for_action_plan/71_ZAP_run2_failed_log_excerpt_DASTGH-71.txt,"run 2 (51332312128) built the app but pages failed with ""Invalid URL"": empty NEXTAUTH_URL_INTERNAL in the test .env"
+03_DAST_GitHub_Actions/DASTGH_72_ZAP_R3_run3_failed_no_disk_space.png,Group/DAST_ZAP/1_Scans_for_action_plan/72_ZAP_run3_failed_no_disk_space_DASTGH-72.png,"run 3 steps 1-9 green; runner disk filled during the ZAP scan (~44 min in), runner crashed, upload never ran"
+03_DAST_GitHub_Actions/DASTGH_73_ZAP_R3_run3_failed_no_disk_space.txt,Group/DAST_ZAP/1_Scans_for_action_plan/73_ZAP_run3_failed_no_disk_space_DASTGH-73.txt,"run 3 steps 1-9 green; runner disk filled during the ZAP scan (~44 min in), runner crashed, upload never ran"
+03_DAST_GitHub_Actions/DASTGH_74_ZAP_R3_run3_failed_run_page.png,Group/DAST_ZAP/1_Scans_for_action_plan/74_ZAP_run3_failed_run_page_DASTGH-74.png,"run 3 (49a045b): Failure after 46m 23s, no artifact; annotation ""No space left on device"""
+03_DAST_GitHub_Actions/DASTGH_75_ZAP_R4_run4_failed_run_page.png,Group/DAST_ZAP/1_Scans_for_action_plan/75_ZAP_run4_failed_run_page_DASTGH-75.png,"run 4 (baa091e): Failure after 35m 48s, no artifact"
+03_DAST_GitHub_Actions/DASTGH_76_ZAP_R4_run4_failed_runner_shutdown.png,Group/DAST_ZAP/1_Scans_for_action_plan/76_ZAP_run4_failed_runner_shutdown_DASTGH-76.png,"run 4: disk fix worked (37 GB free), spiders done, 2 partial reports saved, then the runner got a shutdown signal 16 min into the active scan; upload could not run"
+03_DAST_GitHub_Actions/DASTGH_77_ZAP_R4_run4_failed_runner_shutdown.txt,Group/DAST_ZAP/1_Scans_for_action_plan/77_ZAP_run4_failed_runner_shutdown_DASTGH-77.txt,"run 4: disk fix worked (37 GB free), spiders done, 2 partial reports saved, then the runner got a shutdown signal 16 min into the active scan; upload could not run"
+03_DAST_GitHub_Actions/ajax_artifact/DASTGH_78_app_commit.txt,Group/DAST_ZAP/1_Scans_for_action_plan/ajax_artifact/01_app_commit_DASTGH-78.txt,app commit
+03_DAST_GitHub_Actions/ajax_artifact/DASTGH_79_disk_usage.log,Group/DAST_ZAP/1_Scans_for_action_plan/ajax_artifact/02_disk_usage_DASTGH-79.log,disk usage
+03_DAST_GitHub_Actions/ajax_artifact/DASTGH_80_report_html.html,Group/DAST_ZAP/1_Scans_for_action_plan/ajax_artifact/03_report_html_DASTGH-80.html,report html
+03_DAST_GitHub_Actions/ajax_artifact/DASTGH_81_report_json.json,Group/DAST_ZAP/1_Scans_for_action_plan/ajax_artifact/04_report_json_DASTGH-81.json,report json
+03_DAST_GitHub_Actions/ajax_artifact/DASTGH_82_report_md.md,Group/DAST_ZAP/1_Scans_for_action_plan/ajax_artifact/05_report_md_DASTGH-82.md,report md
+03_DAST_GitHub_Actions/ajax_artifact/DASTGH_83_zap_ajax_urls.txt,Group/DAST_ZAP/1_Scans_for_action_plan/ajax_artifact/06_zap_ajax_urls_DASTGH-83.txt,zap ajax urls (member e-mail or phone masked)
+03_DAST_GitHub_Actions/ajax_artifact/DASTGH_84_zap_passive_status.json,Group/DAST_ZAP/1_Scans_for_action_plan/ajax_artifact/07_zap_passive_status_DASTGH-84.json,zap passive status
+03_DAST_GitHub_Actions/ajax_artifact/DASTGH_85_zap_urls.txt,Group/DAST_ZAP/1_Scans_for_action_plan/ajax_artifact/08_zap_urls_DASTGH-85.txt,zap urls
+03_DAST_GitHub_Actions/ajax_artifact/DASTGH_87_partial_report.json,Group/DAST_ZAP/1_Scans_for_action_plan/ajax_artifact/09_partial_report_DASTGH-87.json,partial report
+03_DAST_GitHub_Actions/ajax_artifact/DASTGH_88_partial_status.json,Group/DAST_ZAP/1_Scans_for_action_plan/ajax_artifact/10_partial_status_DASTGH-88.json,partial status
+03_DAST_GitHub_Actions/api_artifact/DASTGH_89_app_commit.txt,Group/DAST_ZAP/1_Scans_for_action_plan/api_artifact/01_app_commit_DASTGH-89.txt,app commit
+03_DAST_GitHub_Actions/api_artifact/DASTGH_90_disk_usage.log,Group/DAST_ZAP/1_Scans_for_action_plan/api_artifact/02_disk_usage_DASTGH-90.log,disk usage
+03_DAST_GitHub_Actions/api_artifact/DASTGH_91_report_html.html,Group/DAST_ZAP/1_Scans_for_action_plan/api_artifact/03_report_html_DASTGH-91.html,report html
+03_DAST_GitHub_Actions/api_artifact/DASTGH_92_report_json.json,Group/DAST_ZAP/1_Scans_for_action_plan/api_artifact/04_report_json_DASTGH-92.json,report json
+03_DAST_GitHub_Actions/api_artifact/DASTGH_93_report_md.md,Group/DAST_ZAP/1_Scans_for_action_plan/api_artifact/05_report_md_DASTGH-93.md,report md
+03_DAST_GitHub_Actions/api_artifact/DASTGH_94_zap_api_requests.txt,Group/DAST_ZAP/1_Scans_for_action_plan/api_artifact/06_zap_api_requests_DASTGH-94.txt,zap api requests
+03_DAST_GitHub_Actions/api_artifact/DASTGH_95_zap_ascan_rules_progress.json,Group/DAST_ZAP/1_Scans_for_action_plan/api_artifact/07_zap_ascan_rules_progress_DASTGH-95.json,zap ascan rules progress
+03_DAST_GitHub_Actions/api_artifact/DASTGH_96_zap_urls.txt,Group/DAST_ZAP/1_Scans_for_action_plan/api_artifact/08_zap_urls_DASTGH-96.txt,zap urls
+03_DAST_GitHub_Actions/api_artifact/DASTGH_98_partial_report.json,Group/DAST_ZAP/1_Scans_for_action_plan/api_artifact/09_partial_report_DASTGH-98.json,partial report
+03_DAST_GitHub_Actions/api_artifact/DASTGH_99_partial_status.json,Group/DAST_ZAP/1_Scans_for_action_plan/api_artifact/10_partial_status_DASTGH-99.json,partial status
+03_DAST_GitHub_Actions/api_pass2_artifact/DASTGH_100_app_commit.txt,Group/DAST_ZAP/1_Scans_for_action_plan/api_pass2_artifact/01_app_commit_DASTGH-100.txt,app commit
+03_DAST_GitHub_Actions/api_pass2_artifact/DASTGH_101_disk_usage.log,Group/DAST_ZAP/1_Scans_for_action_plan/api_pass2_artifact/02_disk_usage_DASTGH-101.log,disk usage
+03_DAST_GitHub_Actions/api_pass2_artifact/DASTGH_102_report_html.html,Group/DAST_ZAP/1_Scans_for_action_plan/api_pass2_artifact/03_report_html_DASTGH-102.html,report html
+03_DAST_GitHub_Actions/api_pass2_artifact/DASTGH_103_report_json.json,Group/DAST_ZAP/1_Scans_for_action_plan/api_pass2_artifact/04_report_json_DASTGH-103.json,report json
+03_DAST_GitHub_Actions/api_pass2_artifact/DASTGH_104_report_md.md,Group/DAST_ZAP/1_Scans_for_action_plan/api_pass2_artifact/05_report_md_DASTGH-104.md,report md
+03_DAST_GitHub_Actions/api_pass2_artifact/DASTGH_106_zap_ascan_rules_progress.json,Group/DAST_ZAP/1_Scans_for_action_plan/api_pass2_artifact/06_zap_ascan_rules_progress_DASTGH-106.json,zap ascan rules progress
+03_DAST_GitHub_Actions/api_pass2_artifact/DASTGH_109_partial_report.json,Group/DAST_ZAP/1_Scans_for_action_plan/api_pass2_artifact/07_partial_report_DASTGH-109.json,partial report
+03_DAST_GitHub_Actions/api_pass2_artifact/DASTGH_110_partial_status.json,Group/DAST_ZAP/1_Scans_for_action_plan/api_pass2_artifact/08_partial_status_DASTGH-110.json,partial status
+03_DAST_GitHub_Actions/run5_artifact/DASTGH_111_disk_usage.log,Group/DAST_ZAP/1_Scans_for_action_plan/run5_artifact/01_disk_usage_DASTGH-111.log,disk usage
+03_DAST_GitHub_Actions/run5_artifact/DASTGH_112_report_html.html,Group/DAST_ZAP/1_Scans_for_action_plan/run5_artifact/02_report_html_DASTGH-112.html,report html
+03_DAST_GitHub_Actions/run5_artifact/DASTGH_113_report_json.json,Group/DAST_ZAP/1_Scans_for_action_plan/run5_artifact/03_report_json_DASTGH-113.json,report json
+03_DAST_GitHub_Actions/run5_artifact/DASTGH_114_report_md.md,Group/DAST_ZAP/1_Scans_for_action_plan/run5_artifact/04_report_md_DASTGH-114.md,report md
+03_DAST_GitHub_Actions/run5_artifact/DASTGH_115_zap_ascan_rules_progress.json,Group/DAST_ZAP/1_Scans_for_action_plan/run5_artifact/05_zap_ascan_rules_progress_DASTGH-115.json,zap ascan rules progress
+03_DAST_GitHub_Actions/run5_artifact/DASTGH_116_zap_urls.txt,Group/DAST_ZAP/1_Scans_for_action_plan/run5_artifact/06_zap_urls_DASTGH-116.txt,zap urls
+03_DAST_GitHub_Actions/run5_artifact/DASTGH_117_partial_report.html,Group/DAST_ZAP/1_Scans_for_action_plan/run5_artifact/07_partial_report_DASTGH-117.html,partial report
+03_DAST_GitHub_Actions/run5_artifact/DASTGH_118_partial_report.json,Group/DAST_ZAP/1_Scans_for_action_plan/run5_artifact/08_partial_report_DASTGH-118.json,partial report
+03_DAST_GitHub_Actions/run5_artifact/DASTGH_119_partial_status.json,Group/DAST_ZAP/1_Scans_for_action_plan/run5_artifact/09_partial_status_DASTGH-119.json,partial status
+04_SCA_npm_audit/SCA_01_SCA_01_npm_audit_59e9227.png,Group/SCA_npm_audit/1_Before_fixes/01_SCA_01_npm_audit_59e9227_SCA-01.png,npm audit summary on main 59e9227
+04_SCA_npm_audit/SCA_02_SCA_02_comparison_before_after.png,Group/SCA_npm_audit/1_Before_fixes/02_SCA_02_comparison_before_after_SCA-02.png,"before/after: 31 -> 28 -> 26 vulnerable packages, critical 7 -> 4"
+04_SCA_npm_audit/SCA_03_SCA_comparison_15Dec_18Dec_23Dec.txt,Group/SCA_npm_audit/1_Before_fixes/03_SCA_comparison_15Dec_18Dec_23Dec_SCA-03.txt,SCA comparison 15Dec 18Dec 23Dec
+04_SCA_npm_audit/SCA_04_ShieldX_npm_audit_59e9227.json,Group/SCA_npm_audit/1_Before_fixes/04_ShieldX_npm_audit_59e9227_SCA-04.json,"final npm audit on main after PR #9 (23 Dec): 26 packages (4 critical, 15 high, 6 moderate, 1 low)"
+04_SCA_npm_audit/SCA_05_ShieldX_npm_audit_59e9227.txt,Group/SCA_npm_audit/1_Before_fixes/05_ShieldX_npm_audit_59e9227_SCA-05.txt,"final npm audit on main after PR #9 (23 Dec): 26 packages (4 critical, 15 high, 6 moderate, 1 low)"
+04_SCA_npm_audit/SCA_06_ShieldX_npm_audit_final.json,Group/SCA_npm_audit/1_Before_fixes/06_ShieldX_npm_audit_final_SCA-06.json,npm audit on main after PR #7 (18 Dec)
+04_SCA_npm_audit/SCA_07_ShieldX_npm_audit_final.txt,Group/SCA_npm_audit/1_Before_fixes/07_ShieldX_npm_audit_final_SCA-07.txt,npm audit on main after PR #7 (18 Dec)
+04_SCA_npm_audit/SCA_08_npm_audit_baseline_15Dec.json,Group/SCA_npm_audit/1_Before_fixes/08_npm_audit_baseline_15Dec_SCA-08.json,npm audit baseline (15 Dec)
+04_SCA_npm_audit/SCA_BASE_01_A14_npm_audit.png,Group/SCA_npm_audit/1_Before_fixes/09_A14_npm_audit_SCABASE-01.png,A14 npm audit
+05_PR_Reviews_Merges/FIX_BEFORE_01_R2_FIX1_before_sonar_issue.png,R2_Sandanima/4_Fixes_after_action_plan/R2_F00_01_FIX1_before_sonar_issue_FIXBEFORE-01.png,S7773 open at upload-receipt/route.ts:35 before R2's fix (also in Sandanima's fix pack)
+05_PR_Reviews_Merges/FIX_BEFORE_03_R3_guide_precheck_before_after.png,R3_Perera/4_Fixes_after_action_plan/R3_F00_01_guide_precheck_before_after_FIXBEFORE-03.png,"leader pre-check of the R3 fix guide on a test copy (test DB, later dropped): empty-phone 500 -> 200, X-Powered-By removed, Permissions-Policy/COOP/CORP added, tsc 0 errors, R3 tests 33/33; changes reverted"
+05_PR_Reviews_Merges/FIX_BEFORE_04_R3_guide_precheck_before_after.txt,R3_Perera/4_Fixes_after_action_plan/R3_F00_02_guide_precheck_before_after_FIXBEFORE-04.txt,"leader pre-check of the R3 fix guide on a test copy (test DB, later dropped): empty-phone 500 -> 200, X-Powered-By removed, Permissions-Policy/COOP/CORP added, tsc 0 errors, R3 tests 33/33; changes reverted"
+05_PR_Reviews_Merges/PR1_DIFF_02_PR1_R4_details_and_review.json,R4_Sansiluni/3_Review_and_merge/R4_M01_PR1_details_and_review_PR1DIFF-02.json,PR1 R4 details and review
+05_PR_Reviews_Merges/PR9_TEST_01_R3_T01_production_build.png,R3_Perera/3_Review_and_merge/R3_M01_T01_production_build_PR9TEST-01.png,production build (next build) succeeded
+05_PR_Reviews_Merges/PR9_TEST_02_R3_T01_production_build.txt,R3_Perera/3_Review_and_merge/R3_M02_T01_production_build_PR9TEST-02.txt,production build (next build) succeeded
+05_PR_Reviews_Merges/PR9_TEST_03_R3_T02_live_headers_validation_receipts.png,R3_Perera/3_Review_and_merge/R3_M03_T02_live_headers_validation_receipts_PR9TEST-03.png,"production server: CSP with nonce, frame-ancestors none, X-Frame-Options DENY, nosniff, Referrer-Policy; 7 bad bookings rejected (400); R2 receipt flow 403/403/200 for guest and registered user"
+05_PR_Reviews_Merges/PR9_TEST_04_R3_T02_live_headers_validation_receipts.txt,R3_Perera/3_Review_and_merge/R3_M04_T02_live_headers_validation_receipts_PR9TEST-04.txt,"production server: CSP with nonce, frame-ancestors none, X-Frame-Options DENY, nosniff, Referrer-Policy; 7 bad bookings rejected (400); R2 receipt flow 403/403/200 for guest and registered user"
+05_PR_Reviews_Merges/PR9_TEST_05_R3_T03_typecheck_unit_tests.png,R3_Perera/3_Review_and_merge/R3_M05_T03_typecheck_unit_tests_PR9TEST-05.png,tsc 0 errors; R3 tests 33/33; R2 tests 7/7
+05_PR_Reviews_Merges/PR9_TEST_06_R3_T03_typecheck_unit_tests.txt,R3_Perera/3_Review_and_merge/R3_M06_T03_typecheck_unit_tests_PR9TEST-06.txt,tsc 0 errors; R3 tests 33/33; R2 tests 7/7
+05_PR_Reviews_Merges/PR_00_all_pull_requests_1-18.txt,Group/Pull_requests/01_all_pull_requests_1-18_PR-00.txt,"List of all 18 pull requests: author, state, who merged, review decision, dates"
+05_PR_Reviews_Merges/PR_README_01_README.txt,Group/Pull_requests/02_README_PRREADME-01.txt,README
+05_PR_Reviews_Merges/PR_REVIEW_01_PR7_R2_leader_test_results.txt,R2_Sandanima/3_Review_and_merge/R2_M01_PR7_leader_test_results_PRREVIEW-01.txt,"leader's tests of PR #7 (R2) on a database copy: tsc 0 errors, R2 tests 7/7, token/ownership checks 403/200, approved receipt 409"
+05_PR_Reviews_Merges/PR_REVIEW_02_R2_P03_review_approved_leader.png,R2_Sandanima/3_Review_and_merge/R2_M02_P03_review_approved_leader_PRREVIEW-02.png,leader's approving review on PR #7 (Imasha unavailable for re-approval)
+05_PR_Reviews_Merges/PR_REVIEW_03_R2_P04_merged.png,R2_Sandanima/3_Review_and_merge/R2_M03_P04_merged_PRREVIEW-03.png,"PR #7 merged into main with a merge commit (d965788, 18 Dec)"
+05_PR_Reviews_Merges/PR_REVIEW_04_R3_P03_review_approved_leader.png,R3_Perera/3_Review_and_merge/R3_M07_P03_review_approved_leader_PRREVIEW-04.png,leader's approving review on PR #9 (R3) listing the tests; assigned reviewer unavailable
+05_PR_Reviews_Merges/PR_REVIEW_05_R3_P04_merged.png,R3_Perera/3_Review_and_merge/R3_M08_P04_merged_PRREVIEW-05.png,"PR #9 merged into main with a merge commit (59e9227, 23 Dec)"
+06_Members/R1_Minsandi/R1_01_R1_Minsandi_Action_Plan.docx,R1_Minsandi/5_Member_documents/R1_D01_Minsandi_Action_Plan_R1-01.docx,R1 Minsandi Action Plan
+06_Members/R1_Minsandi/R1_02_R1_Minsandi_Secure_Coding.docx,R1_Minsandi/5_Member_documents/R1_D02_Minsandi_Secure_Coding_R1-02.docx,R1 Minsandi Secure Coding
+06_Members/R1_Minsandi/R1_03_test_accounts.md,R1_Minsandi/5_Member_documents/R1_D03_test_accounts_R1-03.md,test accounts
+06_Members/R1_Minsandi/after/R1_04_R1_A00_sonar_overview_after.png,R1_Minsandi/2_After_control/R1_A01_A00_sonar_overview_after_R1-04.png,R1 A00 sonar overview after
+06_Members/R1_Minsandi/after/R1_05_R1_A01_sonar_math_random_list_after.png,R1_Minsandi/2_After_control/R1_A02_A01_sonar_math_random_list_after_R1-05.png,R1 A01 sonar math random list after
+06_Members/R1_Minsandi/after/R1_06_R1_A02_sonar_new_issue_rate_limit.png,R1_Minsandi/2_After_control/R1_A03_A02_sonar_new_issue_rate_limit_R1-06.png,R1 A02 sonar new issue rate limit
+06_Members/R1_Minsandi/after/R1_07_R1_A03_sonar_activity_after.png,R1_Minsandi/2_After_control/R1_A04_A03_sonar_activity_after_R1-07.png,R1 A03 sonar activity after
+06_Members/R1_Minsandi/after/R1_08_R1_A03b_github_actions_scan.png,R1_Minsandi/2_After_control/R1_A05_A03b_github_actions_scan_R1-08.png,R1 A03b github actions scan
+06_Members/R1_Minsandi/after/R1_09_R1_A04_TC1_locked.png,R1_Minsandi/2_After_control/R1_A06_A04_TC1_locked_R1-09.png,R1 A04 TC1 locked
+06_Members/R1_Minsandi/after/R1_10_R1_A05_TC1_correct_password_refused.png,R1_Minsandi/2_After_control/R1_A07_A05_TC1_correct_password_refused_R1-10.png,R1 A05 TC1 correct password refused
+06_Members/R1_Minsandi/after/R1_11_R1_A06_TC1.png,R1_Minsandi/2_After_control/R1_A08_A06_TC1_R1-11.png,R1 A06 TC1
+06_Members/R1_Minsandi/after/R1_12_R1_A07_TC2.png,R1_Minsandi/2_After_control/R1_A09_A07_TC2_R1-12.png,R1 A07 TC2
+06_Members/R1_Minsandi/after/R1_13_R1_A08_TC3.png,R1_Minsandi/2_After_control/R1_A10_A08_TC3_R1-13.png,R1 A08 TC3
+06_Members/R1_Minsandi/after/R1_14_R1_A09_TC4.png,R1_Minsandi/2_After_control/R1_A11_A09_TC4_R1-14.png,R1 A09 TC4
+06_Members/R1_Minsandi/after/R1_15_R1_A10_TC5.png,R1_Minsandi/2_After_control/R1_A12_A10_TC5_R1-15.png,R1 A10 TC5
+06_Members/R1_Minsandi/after/R1_16_R1_A10b_timing.png,R1_Minsandi/2_After_control/R1_A13_A10b_timing_R1-16.png,R1 A10b timing
+06_Members/R1_Minsandi/after/R1_17_R1_A11_TC6.png,R1_Minsandi/2_After_control/R1_A14_A11_TC6_R1-17.png,R1 A11 TC6
+06_Members/R1_Minsandi/after/R1_18_R1_A12_TC7.png,R1_Minsandi/2_After_control/R1_A15_A12_TC7_R1-18.png,R1 A12 TC7
+06_Members/R1_Minsandi/after/R1_19_R1_A13_TC8.png,R1_Minsandi/2_After_control/R1_A16_A13_TC8_R1-19.png,R1 A13 TC8
+06_Members/R1_Minsandi/after/R1_20_R1_A14_lockout_email_log.png,R1_Minsandi/2_After_control/R1_A17_A14_lockout_email_log_R1-20.png,R1 A14 lockout email log
+06_Members/R1_Minsandi/after/R1_21_R1_A15_audit_log_after.png,R1_Minsandi/2_After_control/R1_A18_A15_audit_log_after_R1-21.png,R1 A15 audit log after
+06_Members/R1_Minsandi/after/R1_22_R1_A15b_audit_log_lockout_details.png,R1_Minsandi/2_After_control/R1_A19_A15b_audit_log_lockout_details_R1-22.png,R1 A15b audit log lockout details
+06_Members/R1_Minsandi/after/R1_23_R1_A19_zap_summary.png,R1_Minsandi/2_After_control/R1_A20_A19_zap_summary_R1-23.png,R1 A19 zap summary
+06_Members/R1_Minsandi/after/R1_24_R1_A20_npm_audit.png,R1_Minsandi/2_After_control/R1_A21_A20_npm_audit_R1-24.png,R1 A20 npm audit
+06_Members/R1_Minsandi/after/R1_25_R1_P01_pull_request.png,R1_Minsandi/3_Review_and_merge/R1_M01_P01_pull_request_R1-25.png,R1 P01 pull request
+06_Members/R1_Minsandi/after/R1_26_R1_P02_files_changed.png,R1_Minsandi/3_Review_and_merge/R1_M02_P02_files_changed_R1-26.png,R1 P02 files changed
+06_Members/R1_Minsandi/after/R1_27_R1_P03_review_approved.png,R1_Minsandi/3_Review_and_merge/R1_M03_P03_review_approved_R1-27.png,R1 P03 review approved
+06_Members/R1_Minsandi/after/R1_28_R1_P04_merged.png,R1_Minsandi/3_Review_and_merge/R1_M04_P04_merged_R1-28.png,R1 P04 merged
+06_Members/R1_Minsandi/after/R1_29_R1_P05_my_review_of_PR2.png,R1_Minsandi/3_Review_and_merge/R1_M05_P05_my_review_of_PR2_R1-29.png,R1 P05 my review of PR2
+06_Members/R1_Minsandi/after/R1_30_R1_ZAP_Report.html,R1_Minsandi/2_After_control/R1_A22_ZAP_Report_R1-30.html,R1 ZAP Report
+06_Members/R1_Minsandi/after/R1_31_R1_after_results.txt,R1_Minsandi/2_After_control/R1_A23_after_results_R1-31.txt,R1 after results
+06_Members/R1_Minsandi/after/R1_32_R1_npm_audit.txt,R1_Minsandi/2_After_control/R1_A24_npm_audit_R1-32.txt,R1 npm audit
+06_Members/R1_Minsandi/after/R1_33_R1_C01_files_changed.png,R1_Minsandi/2_After_control/R1_A25_C01_files_changed_R1-33.png,R1 C01 files changed
+06_Members/R1_Minsandi/after/R1_34_R1_C02_rate_limit_code.png,R1_Minsandi/2_After_control/R1_A26_C02_rate_limit_code_R1-34.png,R1 C02 rate limit code
+06_Members/R1_Minsandi/after/R1_35_R1_C02b_rate_limit_counter_code.png,R1_Minsandi/2_After_control/R1_A27_C02b_rate_limit_counter_code_R1-35.png,R1 C02b rate limit counter code
+06_Members/R1_Minsandi/after/R1_36_R1_C02c_rate_limit_account_check.png,R1_Minsandi/2_After_control/R1_A28_C02c_rate_limit_account_check_R1-36.png,R1 C02c rate limit account check
+06_Members/R1_Minsandi/after/R1_37_R1_C03_crypto_code.png,R1_Minsandi/2_After_control/R1_A29_C03_crypto_code_R1-37.png,R1 C03 crypto code
+06_Members/R1_Minsandi/after/R1_38_R1_C03b_crypto_code_send_otp.png,R1_Minsandi/2_After_control/R1_A30_C03b_crypto_code_send_otp_R1-38.png,R1 C03b crypto code send otp
+06_Members/R1_Minsandi/after/R1_39_R1_C04_client_ip_code.png,R1_Minsandi/2_After_control/R1_A31_C04_client_ip_code_R1-39.png,R1 C04 client ip code
+06_Members/R1_Minsandi/after/R1_40_R1_C05_migration.png,R1_Minsandi/2_After_control/R1_A32_C05_migration_R1-40.png,R1 C05 migration
+06_Members/R1_Minsandi/after/R1_41_R1_C06_timing_fix.png,R1_Minsandi/2_After_control/R1_A33_C06_timing_fix_R1-41.png,R1 C06 timing fix
+06_Members/R1_Minsandi/after/R1_42_R1_C07_verify_mfa_cancel.png,R1_Minsandi/2_After_control/R1_A34_C07_verify_mfa_cancel_R1-42.png,R1 C07 verify mfa cancel
+06_Members/R1_Minsandi/before/R1_43_R1_B00_sonar_overview_before.png,R1_Minsandi/1_Before_control/R1_B01_B00_sonar_overview_before_R1-43.png,R1 B00 sonar overview before
+06_Members/R1_Minsandi/before/R1_44_R1_B01_sonar_math_random_list.png,R1_Minsandi/1_Before_control/R1_B02_B01_sonar_math_random_list_R1-44.png,R1 B01 sonar math random list
+06_Members/R1_Minsandi/before/R1_45_R1_B02_sonar_admin_mfa_issue.png,R1_Minsandi/1_Before_control/R1_B03_B02_sonar_admin_mfa_issue_R1-45.png,R1 B02 sonar admin mfa issue
+06_Members/R1_Minsandi/before/R1_46_R1_B02b_sonar_admin_mfa_issue_row.png,R1_Minsandi/1_Before_control/R1_B04_B02b_sonar_admin_mfa_issue_row_R1-46.png,R1 B02b sonar admin mfa issue row
+06_Members/R1_Minsandi/before/R1_47_R1_B03_sonar_activity.png,R1_Minsandi/1_Before_control/R1_B05_B03_sonar_activity_R1-47.png,R1 B03 sonar activity
+06_Members/R1_Minsandi/before/R1_48_R1_B04_TC1_six_wrong_logins.png,R1_Minsandi/1_Before_control/R1_B06_B04_TC1_six_wrong_logins_R1-48.png,R1 B04 TC1 six wrong logins
+06_Members/R1_Minsandi/before/R1_49_R1_B05_TC1.png,R1_Minsandi/1_Before_control/R1_B07_B05_TC1_R1-49.png,R1 B05 TC1
+06_Members/R1_Minsandi/before/R1_50_R1_B05_TC1_no_lockout.png,R1_Minsandi/1_Before_control/R1_B08_B05_TC1_no_lockout_R1-50.png,R1 B05 TC1 no lockout
+06_Members/R1_Minsandi/before/R1_51_R1_B06_TC2.png,R1_Minsandi/1_Before_control/R1_B09_B06_TC2_R1-51.png,R1 B06 TC2
+06_Members/R1_Minsandi/before/R1_52_R1_B07_TC3.png,R1_Minsandi/1_Before_control/R1_B10_B07_TC3_R1-52.png,R1 B07 TC3
+06_Members/R1_Minsandi/before/R1_53_R1_B08_TC4.png,R1_Minsandi/1_Before_control/R1_B11_B08_TC4_R1-53.png,R1 B08 TC4
+06_Members/R1_Minsandi/before/R1_54_R1_B09_TC5.png,R1_Minsandi/1_Before_control/R1_B12_B09_TC5_R1-54.png,R1 B09 TC5
+06_Members/R1_Minsandi/before/R1_55_R1_B10_TC6.png,R1_Minsandi/1_Before_control/R1_B13_B10_TC6_R1-55.png,R1 B10 TC6
+06_Members/R1_Minsandi/before/R1_56_R1_B11_audit_log_before.png,R1_Minsandi/1_Before_control/R1_B14_B11_audit_log_before_R1-56.png,R1 B11 audit log before
+06_Members/R1_Minsandi/before/R1_57_R1_B11b_audit_log_no_guest_rows.png,R1_Minsandi/1_Before_control/R1_B15_B11b_audit_log_no_guest_rows_R1-57.png,R1 B11b audit log no guest rows
+06_Members/R1_Minsandi/before/R1_58_R1_B20_guest_10_wrong_passwords_not_blocked.png,R1_Minsandi/1_Before_control/R1_B16_B20_guest_10_wrong_passwords_not_blocked_R1-58.png,R1 B20 guest 10 wrong passwords not blocked
+06_Members/R1_Minsandi/before/R1_59_R1_B21_guest_logged_in_after_10_wrong.png,R1_Minsandi/1_Before_control/R1_B17_B21_guest_logged_in_after_10_wrong_R1-59.png,R1 B21 guest logged in after 10 wrong
+06_Members/R1_Minsandi/before/R1_60_R1_B22_admin_10_wrong_passwords_not_blocked.png,R1_Minsandi/1_Before_control/R1_B18_B22_admin_10_wrong_passwords_not_blocked_R1-60.png,R1 B22 admin 10 wrong passwords not blocked
+06_Members/R1_Minsandi/before/R1_61_R1_B23_admin_password_accepted_after_10_wrong.png,R1_Minsandi/1_Before_control/R1_B19_B23_admin_password_accepted_after_10_wrong_R1-61.png,R1 B23 admin password accepted after 10 wrong
+06_Members/R1_Minsandi/before/R1_62_R1_B24_mfa_code_cancelled_only_after_5_wrong.png,R1_Minsandi/1_Before_control/R1_B20_B24_mfa_code_cancelled_only_after_5_wrong_R1-62.png,R1 B24 mfa code cancelled only after 5 wrong
+06_Members/R1_Minsandi/before/R1_63_R1_B25_mfa_new_login_gives_fresh_guesses.png,R1_Minsandi/1_Before_control/R1_B21_B25_mfa_new_login_gives_fresh_guesses_R1-63.png,R1 B25 mfa new login gives fresh guesses
+06_Members/R1_Minsandi/before/R1_64_R1_B26_audit_log_trusts_fake_ip.png,R1_Minsandi/1_Before_control/R1_B22_B26_audit_log_trusts_fake_ip_R1-64.png,R1 B26 audit log trusts fake ip
+06_Members/R1_Minsandi/before/R1_65_R1_B27_audit_log_no_guest_failures.png,R1_Minsandi/1_Before_control/R1_B23_B27_audit_log_no_guest_failures_R1-65.png,R1 B27 audit log no guest failures
+06_Members/R1_Minsandi/before/R1_66_R1_B28_register_reveals_existing_email.png,R1_Minsandi/1_Before_control/R1_B24_B28_register_reveals_existing_email_R1-66.png,R1 B28 register reveals existing email
+06_Members/R1_Minsandi/before/R1_67_R1_B29_phone_6th_code_sent_no_limit.png,R1_Minsandi/1_Before_control/R1_B25_B29_phone_6th_code_sent_no_limit_R1-67.png,R1 B29 phone 6th code sent no limit
+06_Members/R1_Minsandi/before/R1_68_R1_B30_phone_10_wrong_codes_not_cancelled.png,R1_Minsandi/1_Before_control/R1_B26_B30_phone_10_wrong_codes_not_cancelled_R1-68.png,R1 B30 phone 10 wrong codes not cancelled
+06_Members/R1_Minsandi/before/R1_69_R1_before_results.txt,R1_Minsandi/1_Before_control/R1_B27_before_results_R1-69.txt,R1 before results
+06_Members/R1_Minsandi/before/R1_70_browser_steps_log.txt,R1_Minsandi/1_Before_control/R1_B28_browser_steps_log_R1-70.txt,browser steps log
+06_Members/R1_Minsandi/before/R1_71_R1_B05_TC1.png,R1_Minsandi/1_Before_control/R1_B29_B05_TC1_R1-71.png,R1 B05 TC1
+06_Members/R1_Minsandi/before/R1_72_R1_B06_TC2.png,R1_Minsandi/1_Before_control/R1_B30_B06_TC2_R1-72.png,R1 B06 TC2
+06_Members/R1_Minsandi/before/R1_73_R1_B07_TC3.png,R1_Minsandi/1_Before_control/R1_B31_B07_TC3_R1-73.png,R1 B07 TC3
+06_Members/R1_Minsandi/before/R1_74_R1_B08_TC4.png,R1_Minsandi/1_Before_control/R1_B32_B08_TC4_R1-74.png,R1 B08 TC4
+06_Members/R1_Minsandi/before/R1_75_R1_B09_TC5.png,R1_Minsandi/1_Before_control/R1_B33_B09_TC5_R1-75.png,R1 B09 TC5
+06_Members/R1_Minsandi/before/R1_76_R1_B10_TC6.png,R1_Minsandi/1_Before_control/R1_B34_B10_TC6_R1-76.png,R1 B10 TC6
+06_Members/R1_Minsandi/before/R1_77_r1_tests_before.txt,R1_Minsandi/1_Before_control/R1_B35_r1_tests_before_R1-77.txt,r1 tests before
+06_Members/R1_Minsandi/fixes/R1_78_R1_FIX1_A01_sonar_overview_after_fix.png,R1_Minsandi/3_Review_and_merge/R1_M06_FIX1_A01_sonar_overview_after_fix_R1-78.png,R1 FIX1 A01 sonar overview after fix
+06_Members/R1_Minsandi/fixes/R1_79_R1_FIX1_A02_sonar_security_issues_after_fix.png,R1_Minsandi/3_Review_and_merge/R1_M07_FIX1_A02_sonar_security_issues_after_fix_R1-79.png,R1 FIX1 A02 sonar security issues after fix
+06_Members/R1_Minsandi/fixes/R1_80_R1_FIX1_A03_sonar_activity_after_fix.png,R1_Minsandi/3_Review_and_merge/R1_M08_FIX1_A03_sonar_activity_after_fix_R1-80.png,R1 FIX1 A03 sonar activity after fix
+06_Members/R1_Minsandi/fixes/R1_81_R1_FIX1_A04_github_actions_scan.png,R1_Minsandi/3_Review_and_merge/R1_M09_FIX1_A04_github_actions_scan_R1-81.png,R1 FIX1 A04 github actions scan
+06_Members/R1_Minsandi/fixes/R1_82_R1_FIX1_P01_pull_request.png,R1_Minsandi/3_Review_and_merge/R1_M10_FIX1_P01_pull_request_R1-82.png,R1 FIX1 P01 pull request
+06_Members/R1_Minsandi/fixes/R1_83_R1_FIX1_P02_files_changed.png,R1_Minsandi/3_Review_and_merge/R1_M11_FIX1_P02_files_changed_R1-83.png,R1 FIX1 P02 files changed
+06_Members/R1_Minsandi/fixes/R1_84_R1_FIX1_P03_review_approved.png,R1_Minsandi/3_Review_and_merge/R1_M12_FIX1_P03_review_approved_R1-84.png,R1 FIX1 P03 review approved
+06_Members/R1_Minsandi/fixes/R1_85_R1_FIX1_P04_merged.png,R1_Minsandi/3_Review_and_merge/R1_M13_FIX1_P04_merged_R1-85.png,R1 FIX1 P04 merged
+06_Members/R1_Minsandi/fixes/R1_86_R1_FIX1_after_results.txt,R1_Minsandi/3_Review_and_merge/R1_M14_FIX1_after_results_R1-86.txt,R1 FIX1 after results
+06_Members/R1_Minsandi/fixes/R1_87_R1_FIX1_before_results.txt,R1_Minsandi/3_Review_and_merge/R1_M15_FIX1_before_results_R1-87.txt,R1 FIX1 before results
+06_Members/R1_Minsandi/tools/R1_88_R1_ZAP_Report.json,R1_Minsandi/2_After_control/R1_A35_ZAP_Report_R1-88.json,R1 ZAP Report
+06_Members/R2_Sandanima/01_Before/R2_03_B01_before-upload_receipt_no_auth.png,R2_Sandanima/1_Before_control/R2_B01_B01_before-upload_receipt_no_auth_R2-03.png,B01 before upload receipt no auth
+06_Members/R2_Sandanima/01_Before/R2_04_B02_before-upload_receipt_no_cookies.png,R2_Sandanima/1_Before_control/R2_B02_B02_before-upload_receipt_no_cookies_R2-04.png,B02 before upload receipt no cookies
+06_Members/R2_Sandanima/01_Before/R2_05_B03_R2_TC01_Before_Unauthorized_Receipt.png,R2_Sandanima/1_Before_control/R2_B03_B03_TC01_Before_Unauthorized_Receipt_R2-05.png,B03 R2 TC01 Before Unauthorized Receipt
+06_Members/R2_Sandanima/01_Before/R2_06_B04_R2_TC02_Before_Ownership_Code.png,R2_Sandanima/1_Before_control/R2_B04_B04_TC02_Before_Ownership_Code_R2-06.png,B04 R2 TC02 Before Ownership Code
+06_Members/R2_Sandanima/01_Before/R2_07_B05_R2_TC04_Before_Receipt_Overwrite_Code.png,R2_Sandanima/1_Before_control/R2_B05_B05_TC04_Before_Receipt_Overwrite_Code_R2-07.png,B05 R2 TC04 Before Receipt Overwrite Code
+06_Members/R2_Sandanima/01_Before/R2_08_B06_R2_TC05_TC06_Before_Frontend_Validation.png,R2_Sandanima/1_Before_control/R2_B06_B06_TC05_TC06_Before_Frontend_Validation_R2-08.png,B06 R2 TC05 TC06 Before Frontend Validation
+06_Members/R2_Sandanima/01_Before/R2_09_B07_R2_TC07_Before_Receipt_Link_Code.png,R2_Sandanima/1_Before_control/R2_B07_B07_TC07_Before_Receipt_Link_Code_R2-09.png,B07 R2 TC07 Before Receipt Link Code
+06_Members/R2_Sandanima/01_Before/R2_10_B08_R2_TC12_Before_Guest_Receipt_Link.png,R2_Sandanima/1_Before_control/R2_B08_B08_TC12_Before_Guest_Receipt_Link_R2-10.png,B08 R2 TC12 Before Guest Receipt Link
+06_Members/R2_Sandanima/02_After/R2_11_A01_R2_After_Valid_Receipt_Upload-with_receipt.png,R2_Sandanima/2_After_control/R2_A01_A01_After_Valid_Receipt_Upload-with_receipt_R2-11.png,A01 R2 After Valid Receipt Upload with receipt
+06_Members/R2_Sandanima/02_After/R2_12_A02_R2_After_Pending_Receipt_Replacement.png,R2_Sandanima/2_After_control/R2_A02_A02_After_Pending_Receipt_Replacement_R2-12.png,A02 R2 After Pending Receipt Replacement
+06_Members/R2_Sandanima/02_After/R2_13_A03_R2_After_Valid_Receipt_Without_Image.png,R2_Sandanima/2_After_control/R2_A03_A03_After_Valid_Receipt_Without_Image_R2-13.png,A03 R2 After Valid Receipt Without Image
+06_Members/R2_Sandanima/02_After/R2_14_A04_R2_After_Upload_Grant_Consumed.png,R2_Sandanima/2_After_control/R2_A04_A04_After_Upload_Grant_Consumed_R2-14.png,A04 R2 After Upload Grant Consumed
+06_Members/R2_Sandanima/02_After/R2_15_A05_R2_After_Receipt_Image_Preservation.png,R2_Sandanima/2_After_control/R2_A05_A05_After_Receipt_Image_Preservation_R2-15.png,A05 R2 After Receipt Image Preservation
+06_Members/R2_Sandanima/02_After/R2_16_A06_R2_After_Secure_Receipt_Transaction.png,R2_Sandanima/2_After_control/R2_A06_A06_After_Secure_Receipt_Transaction_R2-16.png,A06 R2 After Secure Receipt Transaction
+06_Members/R2_Sandanima/02_After/R2_17_A07_R2_After_Transactional_Receipt_Protection.png,R2_Sandanima/2_After_control/R2_A07_A07_After_Transactional_Receipt_Protection_R2-17.png,A07 R2 After Transactional Receipt Protection
+06_Members/R2_Sandanima/02_After/R2_18_A08_R2_TC05_TC06_After_File_Validation_Helper_Code-1.png,R2_Sandanima/2_After_control/R2_A08_A08_TC05_TC06_After_File_Validation_Helper_Code-1_R2-18.png,A08 R2 TC05 TC06 After File Validation Helper Code 1
+06_Members/R2_Sandanima/02_After/R2_19_A09_R2_TC07_After_Trusted_Asset_Verification_Code.png,R2_Sandanima/2_After_control/R2_A09_A09_TC07_After_Trusted_Asset_Verification_Code_R2-19.png,A09 R2 TC07 After Trusted Asset Verification Code
+06_Members/R2_Sandanima/02_After/R2_20_A10_R2_TC02_After_Upload_Grant_Authorization.png,R2_Sandanima/2_After_control/R2_A10_A10_TC02_After_Upload_Grant_Authorization_R2-20.png,A10 R2 TC02 After Upload Grant Authorization
+06_Members/R2_Sandanima/02_After/R2_21_A11_R2_After_Security_Audit_Helper.png,R2_Sandanima/2_After_control/R2_A11_A11_After_Security_Audit_Helper_R2-21.png,A11 R2 After Security Audit Helper
+06_Members/R2_Sandanima/02_After/R2_22_A12_R2_After_Upload_Grant_Verification_Code.png,R2_Sandanima/2_After_control/R2_A12_A12_After_Upload_Grant_Verification_Code_R2-22.png,A12 R2 After Upload Grant Verification Code
+06_Members/R2_Sandanima/02_After/R2_23_A13_R2_Final_Registered_Guest_Booking.png,R2_Sandanima/2_After_control/R2_A13_A13_Final_Registered_Guest_Booking_R2-23.png,A13 R2 Final Registered Guest Booking
+06_Members/R2_Sandanima/02_After/R2_24_A13_R2_Final_Registered_Guest_Booking.webp,R2_Sandanima/2_After_control/R2_A14_A13_Final_Registered_Guest_Booking_R2-24.webp,A13 R2 Final Registered Guest Booking
+06_Members/R2_Sandanima/02_After/R2_25_A14_R2_Final_Registered_Guest_Receipt.png,R2_Sandanima/2_After_control/R2_A15_A14_Final_Registered_Guest_Receipt_R2-25.png,A14 R2 Final Registered Guest Receipt
+06_Members/R2_Sandanima/02_After/R2_26_A14_R2_Final_Registered_Guest_Receipt.webp,R2_Sandanima/2_After_control/R2_A16_A14_Final_Registered_Guest_Receipt_R2-26.webp,A14 R2 Final Registered Guest Receipt
+06_Members/R2_Sandanima/02_After/R2_27_A15_R2_Final_Receipt_Audit_Events.png,R2_Sandanima/2_After_control/R2_A17_A15_Final_Receipt_Audit_Events_R2-27.png,A15 R2 Final Receipt Audit Events
+06_Members/R2_Sandanima/02_After/R2_28_A15_R2_Final_Receipt_Audit_Events.webp,R2_Sandanima/2_After_control/R2_A18_A15_Final_Receipt_Audit_Events_R2-28.webp,A15 R2 Final Receipt Audit Events
+06_Members/R2_Sandanima/02_After/R2_29_A16_R2_Final_Booking_Ownership_Code.png,R2_Sandanima/2_After_control/R2_A19_A16_Final_Booking_Ownership_Code_R2-29.png,A16 R2 Final Booking Ownership Code
+06_Members/R2_Sandanima/02_After/R2_30_A16_R2_Final_Booking_Ownership_Code.webp,R2_Sandanima/2_After_control/R2_A20_A16_Final_Booking_Ownership_Code_R2-30.webp,A16 R2 Final Booking Ownership Code
+06_Members/R2_Sandanima/02_After/R2_31_A17_R2_Final_Receipt_Operation_Authorization.png,R2_Sandanima/2_After_control/R2_A21_A17_Final_Receipt_Operation_Authorization_R2-31.png,A17 R2 Final Receipt Operation Authorization
+06_Members/R2_Sandanima/02_After/R2_32_A17_R2_Final_Receipt_Operation_Authorization.webp,R2_Sandanima/2_After_control/R2_A22_A17_Final_Receipt_Operation_Authorization_R2-32.webp,A17 R2 Final Receipt Operation Authorization
+06_Members/R2_Sandanima/02_After/R2_33_A18_R2_Final_Guest_Receipt_Permissions.png,R2_Sandanima/2_After_control/R2_A23_A18_Final_Guest_Receipt_Permissions_R2-33.png,A18 R2 Final Guest Receipt Permissions
+06_Members/R2_Sandanima/02_After/R2_34_A18_R2_Final_Guest_Receipt_Permissions.webp,R2_Sandanima/2_After_control/R2_A24_A18_Final_Guest_Receipt_Permissions_R2-34.webp,A18 R2 Final Guest Receipt Permissions
+06_Members/R2_Sandanima/02_After/R2_35_A19_R2_R5_Shared_Booking_Access_Verification.png,R2_Sandanima/2_After_control/R2_A25_A19_R5_Shared_Booking_Access_Verification_R2-35.png,A19 R2 R5 Shared Booking Access Verification
+06_Members/R2_Sandanima/02_After/R2_36_A19_R2_R5_Shared_Booking_Access_Verification.webp,R2_Sandanima/2_After_control/R2_A26_A19_R5_Shared_Booking_Access_Verification_R2-36.webp,A19 R2 R5 Shared Booking Access Verification
+06_Members/R2_Sandanima/02_After/R2_37_A20_R2_Final_Upload_Grant_Lifecycle.png,R2_Sandanima/2_After_control/R2_A27_A20_Final_Upload_Grant_Lifecycle_R2-37.png,A20 R2 Final Upload Grant Lifecycle
+06_Members/R2_Sandanima/02_After/R2_38_A20_R2_Final_Upload_Grant_Lifecycle.webp,R2_Sandanima/2_After_control/R2_A28_A20_Final_Upload_Grant_Lifecycle_R2-38.webp,A20 R2 Final Upload Grant Lifecycle
+06_Members/R2_Sandanima/03_Initial_validation/R2_39_V01_R2_Final_Implementation_Commit.png,R2_Sandanima/2_After_control/R2_A29_V01_Final_Implementation_Commit_R2-39.png,V01 R2 Final Implementation Commit
+06_Members/R2_Sandanima/03_Initial_validation/R2_40_V02_R2_Final_Prisma_Validation.png,R2_Sandanima/2_After_control/R2_A30_V02_Final_Prisma_Validation_R2-40.png,V02 R2 Final Prisma Validation
+06_Members/R2_Sandanima/03_Initial_validation/R2_41_V03_R2_Final_ESLint_Validation.png,R2_Sandanima/2_After_control/R2_A31_V03_Final_ESLint_Validation_R2-41.png,V03 R2 Final ESLint Validation
+06_Members/R2_Sandanima/03_Initial_validation/R2_42_V04_R2_Final_Build_Exit_Code.png,R2_Sandanima/2_After_control/R2_A32_V04_Final_Build_Exit_Code_R2-42.png,V04 R2 Final Build Exit Code
+06_Members/R2_Sandanima/03_Initial_validation/R2_43_V05_R2_Final_Commit_History.png,R2_Sandanima/2_After_control/R2_A33_V05_Final_Commit_History_R2-43.png,V05 R2 Final Commit History
+06_Members/R2_Sandanima/03_Initial_validation/R2_44_V06_R2_Final_Changed_Files.png,R2_Sandanima/2_After_control/R2_A34_V06_Final_Changed_Files_R2-44.png,V06 R2 Final Changed Files
+06_Members/R2_Sandanima/03_Initial_validation/R2_45_V06_R2_Final_Changed_Files.webp,R2_Sandanima/2_After_control/R2_A35_V06_Final_Changed_Files_R2-45.webp,V06 R2 Final Changed Files
+06_Members/R2_Sandanima/03_Initial_validation/R2_46_V07_R2_Final_Code_Contribution.png,R2_Sandanima/2_After_control/R2_A36_V07_Final_Code_Contribution_R2-46.png,V07 R2 Final Code Contribution
+06_Members/R2_Sandanima/03_Initial_validation/R2_47_V07_R2_Final_Code_Contribution.webp,R2_Sandanima/2_After_control/R2_A37_V07_Final_Code_Contribution_R2-47.webp,V07 R2 Final Code Contribution
+06_Members/R2_Sandanima/04_Peer_review/R2_48_R01_R2_Final_PR_Approval.png,R2_Sandanima/3_Review_and_merge/R2_M04_R01_Final_PR_Approval_R2-48.png,R01 R2 Final PR Approval
+06_Members/R2_Sandanima/04_Peer_review/R2_49_R01_R2_Final_PR_Approval.webp,R2_Sandanima/3_Review_and_merge/R2_M05_R01_Final_PR_Approval_R2-49.webp,R01 R2 Final PR Approval
+06_Members/R2_Sandanima/04_Peer_review/R2_50_R02_R2_Review_Given_R1_Submitted.png,R2_Sandanima/3_Review_and_merge/R2_M06_R02_Review_Given_Submitted_R2-50.png,R02 R2 Review Given R1 Submitted
+06_Members/R2_Sandanima/04_Peer_review/R2_51_R02_R2_Review_Given_R1_Submitted.webp,R2_Sandanima/3_Review_and_merge/R2_M07_R02_Review_Given_Submitted_R2-51.webp,R02 R2 Review Given R1 Submitted
+06_Members/R2_Sandanima/04_Peer_review/R2_52_R03_R2_CR01_Reviewer_Feedback_Response.png,R2_Sandanima/3_Review_and_merge/R2_M08_R03_CR01_Reviewer_Feedback_Response_R2-52.png,R03 R2 CR01 Reviewer Feedback Response
+06_Members/R2_Sandanima/04_Peer_review/R2_53_R03_R2_CR01_Reviewer_Feedback_Response.webp,R2_Sandanima/3_Review_and_merge/R2_M09_R03_CR01_Reviewer_Feedback_Response_R2-53.webp,R03 R2 CR01 Reviewer Feedback Response
+06_Members/R2_Sandanima/05_Fix_and_checks/R2_54_F01_R2_CR01_After_Regression_Tests.png,R2_Sandanima/3_Review_and_merge/R2_M10_F01_CR01_After_Regression_Tests_R2-54.png,F01 R2 CR01 After Regression Tests
+06_Members/R2_Sandanima/05_Fix_and_checks/R2_55_F01_R2_CR01_After_Regression_Tests.webp,R2_Sandanima/3_Review_and_merge/R2_M11_F01_CR01_After_Regression_Tests_R2-55.webp,F01 R2 CR01 After Regression Tests
+06_Members/R2_Sandanima/05_Fix_and_checks/R2_56_F02_R2_CR01_After_TypeScript_Validation.png,R2_Sandanima/3_Review_and_merge/R2_M12_F02_CR01_After_TypeScript_Validation_R2-56.png,F02 R2 CR01 After TypeScript Validation
+06_Members/R2_Sandanima/05_Fix_and_checks/R2_57_F02_R2_CR01_After_TypeScript_Validation.webp,R2_Sandanima/3_Review_and_merge/R2_M13_F02_CR01_After_TypeScript_Validation_R2-57.webp,F02 R2 CR01 After TypeScript Validation
+06_Members/R2_Sandanima/05_Fix_and_checks/R2_58_F03_R2_CR01_After_Production_Build.png,R2_Sandanima/3_Review_and_merge/R2_M14_F03_CR01_After_Production_Build_R2-58.png,F03 R2 CR01 After Production Build
+06_Members/R2_Sandanima/05_Fix_and_checks/R2_59_F03_R2_CR01_After_Production_Build.webp,R2_Sandanima/3_Review_and_merge/R2_M15_F03_CR01_After_Production_Build_R2-59.webp,F03 R2 CR01 After Production Build
+06_Members/R2_Sandanima/05_Fix_and_checks/R2_60_F04_R2_CR01_Final_TypeScript_Validation.png,R2_Sandanima/3_Review_and_merge/R2_M16_F04_CR01_Final_TypeScript_Validation_R2-60.png,F04 R2 CR01 Final TypeScript Validation
+06_Members/R2_Sandanima/05_Fix_and_checks/R2_61_F04_R2_CR01_Final_TypeScript_Validation.webp,R2_Sandanima/3_Review_and_merge/R2_M17_F04_CR01_Final_TypeScript_Validation_R2-61.webp,F04 R2 CR01 Final TypeScript Validation
+06_Members/R2_Sandanima/05_Fix_and_checks/R2_62_F05_R2_CR01_Final_Staged_Changes.png,R2_Sandanima/3_Review_and_merge/R2_M18_F05_CR01_Final_Staged_Changes_R2-62.png,F05 R2 CR01 Final Staged Changes
+06_Members/R2_Sandanima/05_Fix_and_checks/R2_63_F05_R2_CR01_Final_Staged_Changes.webp,R2_Sandanima/3_Review_and_merge/R2_M19_F05_CR01_Final_Staged_Changes_R2-63.webp,F05 R2 CR01 Final Staged Changes
+06_Members/R2_Sandanima/05_Fix_and_checks/R2_64_F06_R2_CR01_Fix_Commit.png,R2_Sandanima/3_Review_and_merge/R2_M20_F06_CR01_Fix_Commit_R2-64.png,F06 R2 CR01 Fix Commit
+06_Members/R2_Sandanima/05_Fix_and_checks/R2_65_F06_R2_CR01_Fix_Commit.webp,R2_Sandanima/3_Review_and_merge/R2_M21_F06_CR01_Fix_Commit_R2-65.webp,F06 R2 CR01 Fix Commit
+06_Members/R2_Sandanima/06_Guest_checkout/R2_66_G01_R2_CR01_Guest_Booking_Confirmation.png,R2_Sandanima/3_Review_and_merge/R2_M22_G01_CR01_Guest_Booking_Confirmation_R2-66.png,G01 R2 CR01 Guest Booking Confirmation
+06_Members/R2_Sandanima/06_Guest_checkout/R2_67_G01_R2_CR01_Guest_Booking_Confirmation.webp,R2_Sandanima/3_Review_and_merge/R2_M23_G01_CR01_Guest_Booking_Confirmation_R2-67.webp,G01 R2 CR01 Guest Booking Confirmation
+06_Members/R2_Sandanima/06_Guest_checkout/R2_68_G02_R2_CR01_Guest_Upload_Page.png,R2_Sandanima/3_Review_and_merge/R2_M24_G02_CR01_Guest_Upload_Page_R2-68.png,G02 R2 CR01 Guest Upload Page
+06_Members/R2_Sandanima/06_Guest_checkout/R2_69_G02_R2_CR01_Guest_Upload_Page.webp,R2_Sandanima/3_Review_and_merge/R2_M25_G02_CR01_Guest_Upload_Page_R2-69.webp,G02 R2 CR01 Guest Upload Page
+06_Members/R2_Sandanima/06_Guest_checkout/R2_70_G03_R2_CR01_Guest_Upload_Success.png,R2_Sandanima/3_Review_and_merge/R2_M26_G03_CR01_Guest_Upload_Success_R2-70.png,G03 R2 CR01 Guest Upload Success
+06_Members/R2_Sandanima/06_Guest_checkout/R2_71_G03_R2_CR01_Guest_Upload_Success.webp,R2_Sandanima/3_Review_and_merge/R2_M27_G03_CR01_Guest_Upload_Success_R2-71.webp,G03 R2 CR01 Guest Upload Success
+06_Members/R2_Sandanima/06_Guest_checkout/R2_72_G04_R2_CR01_Unregistered_Guest_Database.png,R2_Sandanima/3_Review_and_merge/R2_M28_G04_CR01_Unregistered_Guest_Database_R2-72.png,G04 R2 CR01 Unregistered Guest Database
+06_Members/R2_Sandanima/06_Guest_checkout/R2_73_G04_R2_CR01_Unregistered_Guest_Database.webp,R2_Sandanima/3_Review_and_merge/R2_M29_G04_CR01_Unregistered_Guest_Database_R2-73.webp,G04 R2 CR01 Unregistered Guest Database
+06_Members/R2_Sandanima/06_Guest_checkout/R2_74_G05_R2_CR01_Guest_Receipt_Database.png,R2_Sandanima/3_Review_and_merge/R2_M30_G05_CR01_Guest_Receipt_Database_R2-74.png,G05 R2 CR01 Guest Receipt Database
+06_Members/R2_Sandanima/06_Guest_checkout/R2_75_G05_R2_CR01_Guest_Receipt_Database.webp,R2_Sandanima/3_Review_and_merge/R2_M31_G05_CR01_Guest_Receipt_Database_R2-75.webp,G05 R2 CR01 Guest Receipt Database
+06_Members/R2_Sandanima/07_Registered_guest/R2_76_U01_R2_CR01_Registered_Upload_Success.png,R2_Sandanima/3_Review_and_merge/R2_M32_U01_CR01_Registered_Upload_Success_R2-76.png,U01 R2 CR01 Registered Upload Success
+06_Members/R2_Sandanima/07_Registered_guest/R2_77_U01_R2_CR01_Registered_Upload_Success.webp,R2_Sandanima/3_Review_and_merge/R2_M33_U01_CR01_Registered_Upload_Success_R2-77.webp,U01 R2 CR01 Registered Upload Success
+06_Members/R2_Sandanima/07_Registered_guest/R2_78_U02_R2_CR01_Registered_Receipt_Database.png,R2_Sandanima/3_Review_and_merge/R2_M34_U02_CR01_Registered_Receipt_Database_R2-78.png,U02 R2 CR01 Registered Receipt Database
+06_Members/R2_Sandanima/07_Registered_guest/R2_79_U02_R2_CR01_Registered_Receipt_Database.webp,R2_Sandanima/3_Review_and_merge/R2_M35_U02_CR01_Registered_Receipt_Database_R2-79.webp,U02 R2 CR01 Registered Receipt Database
+06_Members/R2_Sandanima/R2_01_00_START_HERE.html,R2_Sandanima/5_Member_documents/R2_D01_00_START_HERE_R2-01.html,00 START HERE
+06_Members/R2_Sandanima/R2_02_R2_Fix_Guide.docx,R2_Sandanima/5_Member_documents/R2_D02_Fix_Guide_R2-02.docx,R2 Fix Guide
+06_Members/R2_Sandanima/pack/R2_80_R2_Action_Plan_Rows.docx,R2_Sandanima/5_Member_documents/R2_D03_Action_Plan_Rows_R2-80.docx,R2 Action Plan Rows
+06_Members/R2_Sandanima/pack/R2_81_R2_Evidence_Checklist.txt,R2_Sandanima/5_Member_documents/R2_D04_Evidence_Checklist_R2-81.txt,R2 Evidence Checklist
+06_Members/R2_Sandanima/pack/R2_83_R2_S7773_SonarQube_issue.txt,R2_Sandanima/4_Fixes_after_action_plan/R2_F00_02_S7773_SonarQube_issue_R2-83.txt,R2 S7773 SonarQube issue
+06_Members/R3_Perera/01_Before/R3_02_R3_before_01_missing_security_headers.png,R3_Perera/1_Before_control/R3_B01_before_01_missing_security_headers_R3-02.png,R3 before 01 missing security headers
+06_Members/R3_Perera/01_Before/R3_03_R3_before_02_invalid_email_accepted.png,R3_Perera/1_Before_control/R3_B02_before_02_invalid_email_accepted_R3-03.png,R3 before 02 invalid email accepted
+06_Members/R3_Perera/01_Before/R3_04_R3_before_03_excessive_input_length.png,R3_Perera/1_Before_control/R3_B03_before_03_excessive_input_length_R3-04.png,R3 before 03 excessive input length
+06_Members/R3_Perera/01_Before/R3_05_R3_before_04_malformed_json.png,R3_Perera/1_Before_control/R3_B04_before_04_malformed_json_R3-05.png,R3 before 04 malformed json
+06_Members/R3_Perera/01_Before/R3_06_R3_before_05_clickjacking.png,R3_Perera/1_Before_control/R3_B05_before_05_clickjacking_R3-06.png,R3 before 05 clickjacking
+06_Members/R3_Perera/01_Before/R3_07_R3_before_06_html_input.png,R3_Perera/1_Before_control/R3_B06_before_06_html_input_R3-07.png,R3 before 06 html input
+06_Members/R3_Perera/01_Before/R3_08_R3_before_07_html_rendering_code_01.png,R3_Perera/1_Before_control/R3_B07_before_07_html_rendering_code_01_R3-08.png,R3 before 07 html rendering code 01
+06_Members/R3_Perera/01_Before/R3_09_R3_before_07_html_rendering_code_02.png,R3_Perera/1_Before_control/R3_B08_before_07_html_rendering_code_02_R3-09.png,R3 before 07 html rendering code 02
+06_Members/R3_Perera/01_Before/R3_10_R3_before_07_html_stored.png,R3_Perera/1_Before_control/R3_B09_before_07_html_stored_R3-10.png,R3 before 07 html stored
+06_Members/R3_Perera/01_Before/R3_11_R3_before_08_validation_audit_log.png,R3_Perera/1_Before_control/R3_B10_before_08_validation_audit_log_R3-11.png,R3 before 08 validation audit log
+06_Members/R3_Perera/01_Before/R3_12_R3_before_09_email_output_encoding_01.png,R3_Perera/1_Before_control/R3_B11_before_09_email_output_encoding_01_R3-12.png,R3 before 09 email output encoding 01
+06_Members/R3_Perera/01_Before/R3_13_R3_before_09_email_output_encoding_02.png,R3_Perera/1_Before_control/R3_B12_before_09_email_output_encoding_02_R3-13.png,R3 before 09 email output encoding 02
+06_Members/R3_Perera/01_Before/R3_14_R3_before_10_git_baseline.png,R3_Perera/1_Before_control/R3_B13_before_10_git_baseline_R3-14.png,R3 before 10 git baseline
+06_Members/R3_Perera/02_After/R3_15_R3_after_02_invalid_email_rejected.png,R3_Perera/2_After_control/R3_A01_after_02_invalid_email_rejected_R3-15.png,R3 after 02 invalid email rejected
+06_Members/R3_Perera/02_After/R3_16_R3_after_03_excessive_input_length_rejected.png,R3_Perera/2_After_control/R3_A02_after_03_excessive_input_length_rejected_R3-16.png,R3 after 03 excessive input length rejected
+06_Members/R3_Perera/02_After/R3_17_R3_after_04_malformed_json_rejected.png,R3_Perera/2_After_control/R3_A03_after_04_malformed_json_rejected_R3-17.png,R3 after 04 malformed json rejected
+06_Members/R3_Perera/02_After/R3_18_R3_after_08_validation_audit_log.png,R3_Perera/2_After_control/R3_A04_after_08_validation_audit_log_R3-18.png,R3 after 08 validation audit log
+06_Members/R3_Perera/02_After/R3_19_R3_after_11_oversized_request_rejected.png,R3_Perera/2_After_control/R3_A05_after_11_oversized_request_rejected_R3-19.png,R3 after 11 oversized request rejected
+06_Members/R3_Perera/02_After/R3_20_R3_after_12_valid_contact_submission.png,R3_Perera/2_After_control/R3_A06_after_12_valid_contact_submission_R3-20.png,R3 after 12 valid contact submission
+06_Members/R3_Perera/02_After/R3_21_R3_after_13_contact_database_verification.png,R3_Perera/2_After_control/R3_A07_after_13_contact_database_verification_R3-21.png,R3 after 13 contact database verification
+06_Members/R3_Perera/02_After/R3_22_R3_after_14_log_injection_rejected.png,R3_Perera/2_After_control/R3_A08_after_14_log_injection_rejected_R3-22.png,R3 after 14 log injection rejected
+06_Members/R3_Perera/02_After/R3_23_R3_after_15_log_injection_prevention.png,R3_Perera/2_After_control/R3_A09_after_15_log_injection_prevention_R3-23.png,R3 after 15 log injection prevention
+06_Members/R3_Perera/02_After/R3_24_R3_after_16_invalid_booking_guest_count.png,R3_Perera/2_After_control/R3_A10_after_16_invalid_booking_guest_count_R3-24.png,R3 after 16 invalid booking guest count
+06_Members/R3_Perera/02_After/R3_25_R3_after_17_invalid_booking_dates.png,R3_Perera/2_After_control/R3_A11_after_17_invalid_booking_dates_R3-25.png,R3 after 17 invalid booking dates
+06_Members/R3_Perera/02_After/R3_26_R3_after_18_invalid_payment_method.png,R3_Perera/2_After_control/R3_A12_after_18_invalid_payment_method_R3-26.png,R3 after 18 invalid payment method
+06_Members/R3_Perera/02_After/R3_27_R3_after_19_booking_validation_audit_log.png,R3_Perera/2_After_control/R3_A13_after_19_booking_validation_audit_log_R3-27.png,R3 after 19 booking validation audit log
+06_Members/R3_Perera/02_After/R3_28_R3_after_20_room_capacity_validation.png,R3_Perera/2_After_control/R3_A14_after_20_room_capacity_validation_R3-28.png,R3 after 20 room capacity validation
+06_Members/R3_Perera/02_After/R3_29_R3_after_21_valid_booking_submission.png,R3_Perera/2_After_control/R3_A15_after_21_valid_booking_submission_R3-29.png,R3 after 21 valid booking submission
+06_Members/R3_Perera/02_After/R3_30_R3_after_22_booking_database_verification.png,R3_Perera/2_After_control/R3_A16_after_22_booking_database_verification_R3-30.png,R3 after 22 booking database verification
+06_Members/R3_Perera/02_After/R3_31_R3_after_23_room_capacity_audit_log.png,R3_Perera/2_After_control/R3_A17_after_23_room_capacity_audit_log_R3-31.png,R3 after 23 room capacity audit log
+06_Members/R3_Perera/02_After/R3_32_R3_after_24_unauthenticated_review_rejected.png,R3_Perera/2_After_control/R3_A18_after_24_unauthenticated_review_rejected_R3-32.png,R3 after 24 unauthenticated review rejected
+06_Members/R3_Perera/02_After/R3_33_R3_after_25_review_input_validation.png,R3_Perera/2_After_control/R3_A19_after_25_review_input_validation_R3-33.png,R3 after 25 review input validation
+06_Members/R3_Perera/02_After/R3_34_R3_after_26_review_validation_audit_log.png,R3_Perera/2_After_control/R3_A20_after_26_review_validation_audit_log_R3-34.png,R3 after 26 review validation audit log
+06_Members/R3_Perera/02_After/R3_35_R3_after_27_review_test_booking_setup.png,R3_Perera/2_After_control/R3_A21_after_27_review_test_booking_setup_R3-35.png,R3 after 27 review test booking setup
+06_Members/R3_Perera/02_After/R3_36_R3_after_27a_review_booking_eligibility.png,R3_Perera/2_After_control/R3_A22_after_27a_review_booking_eligibility_R3-36.png,R3 after 27a review booking eligibility
+06_Members/R3_Perera/02_After/R3_37_R3_after_28_review_business_rule_testing.png,R3_Perera/2_After_control/R3_A23_after_28_review_business_rule_testing_R3-37.png,R3 after 28 review business rule testing
+06_Members/R3_Perera/02_After/R3_38_R3_after_29_review_database_verification.png,R3_Perera/2_After_control/R3_A24_after_29_review_database_verification_R3-38.png,R3 after 29 review database verification
+06_Members/R3_Perera/02_After/R3_39_R3_after_30_output_rendering_code_review.png,R3_Perera/2_After_control/R3_A25_after_30_output_rendering_code_review_R3-39.png,R3 after 30 output rendering code review
+06_Members/R3_Perera/02_After/R3_40_R3_after_31_html_input_submission.png,R3_Perera/2_After_control/R3_A26_after_31_html_input_submission_R3-40.png,R3 after 31 html input submission
+06_Members/R3_Perera/02_After/R3_41_R3_after_32_html_input_database_verification.png,R3_Perera/2_After_control/R3_A27_after_32_html_input_database_verification_R3-41.png,R3 after 32 html input database verification
+06_Members/R3_Perera/02_After/R3_42_R3_after_33_safe_text_component_tests.png,R3_Perera/2_After_control/R3_A28_after_33_safe_text_component_tests_R3-42.png,R3 after 33 safe text component tests
+06_Members/R3_Perera/02_After/R3_43_R3_after_33a_safe_text_component_integration.png,R3_Perera/2_After_control/R3_A29_after_33a_safe_text_component_integration_R3-43.png,R3 after 33a safe text component integration
+06_Members/R3_Perera/02_After/R3_44_R3_after_34_email_output_encoding_tests.png,R3_Perera/2_After_control/R3_A30_after_34_email_output_encoding_tests_R3-44.png,R3 after 34 email output encoding tests
+06_Members/R3_Perera/02_After/R3_45_R3_after_35_email_template_encoding_integration.png,R3_Perera/2_After_control/R3_A31_after_35_email_template_encoding_integration_R3-45.png,R3 after 35 email template encoding integration
+06_Members/R3_Perera/02_After/R3_46_R3_after_36_email_encoding_regression_verification.png,R3_Perera/2_After_control/R3_A32_after_36_email_encoding_regression_verification_R3-46.png,R3 after 36 email encoding regression verification
+06_Members/R3_Perera/02_After/R3_47_R3_after_37_newsletter_sanitization_tests.png,R3_Perera/2_After_control/R3_A33_after_37_newsletter_sanitization_tests_R3-47.png,R3 after 37 newsletter sanitization tests
+06_Members/R3_Perera/02_After/R3_48_R3_after_38_newsletter_sanitization_integration.png,R3_Perera/2_After_control/R3_A34_after_38_newsletter_sanitization_integration_R3-48.png,R3 after 38 newsletter sanitization integration
+06_Members/R3_Perera/02_After/R3_49_R3_after_39_newsletter_regression_verification.png,R3_Perera/2_After_control/R3_A35_after_39_newsletter_regression_verification_R3-49.png,R3 after 39 newsletter regression verification
+06_Members/R3_Perera/02_After/R3_50_R3_after_40_security_headers_verification.png,R3_Perera/2_After_control/R3_A36_after_40_security_headers_verification_R3-50.png,R3 after 40 security headers verification
+06_Members/R3_Perera/02_After/R3_51_R3_after_41_csp_inline_script_blocked.png,R3_Perera/2_After_control/R3_A37_after_41_csp_inline_script_blocked_R3-51.png,R3 after 41 csp inline script blocked
+06_Members/R3_Perera/02_After/R3_52_R3_after_42_clickjacking_blocked.png,R3_Perera/2_After_control/R3_A38_after_42_clickjacking_blocked_R3-52.png,R3 after 42 clickjacking blocked
+06_Members/R3_Perera/02_After/R3_53_R3_after_44_production_build.png,R3_Perera/2_After_control/R3_A39_after_44_production_build_R3-53.png,R3 after 44 production build
+06_Members/R3_Perera/02_After/R3_54_R3_after_45_production_security_headers.png,R3_Perera/2_After_control/R3_A40_after_45_production_security_headers_R3-54.png,R3 after 45 production security headers
+06_Members/R3_Perera/03_GitHub_and_Code_Review/R3_55_R3_after_46_pull_request_created.png,R3_Perera/3_Review_and_merge/R3_M09_after_46_pull_request_created_R3-55.png,R3 after 46 pull request created
+06_Members/R3_Perera/03_GitHub_and_Code_Review/R3_56_R3_after_47_pull_request_files_changed.png,R3_Perera/3_Review_and_merge/R3_M10_after_47_pull_request_files_changed_R3-56.png,R3 after 47 pull request files changed
+06_Members/R3_Perera/03_GitHub_and_Code_Review/R3_57_R3_phase02_01_branch_created.png,R3_Perera/3_Review_and_merge/R3_M11_phase02_01_branch_created_R3-57.png,R3 phase02 01 branch created
+06_Members/R3_Perera/R3_01_R3_Secure_Coding.pdf,R3_Perera/5_Member_documents/R3_D01_Secure_Coding_R3-01.pdf,R3 Secure Coding
+06_Members/R3_Perera/pack/R3_58_R3_Action_Plan_Rows.docx,R3_Perera/5_Member_documents/R3_D02_Action_Plan_Rows_R3-58.docx,R3 Action Plan Rows
+06_Members/R3_Perera/pack/R3_59_R3_Evidence_Checklist.txt,R3_Perera/5_Member_documents/R3_D03_Evidence_Checklist_R3-59.txt,R3 Evidence Checklist
+06_Members/R3_Perera/pack/R3_60_R3_Fix_Guide.docx,R3_Perera/5_Member_documents/R3_D04_Fix_Guide_R3-60.docx,R3 Fix Guide
+06_Members/R3_Perera/pack/R3_62_R3_ZAP_api_scan_CORP_reference.txt,R3_Perera/1_Before_control/R3_B14_ZAP_api_scan_CORP_reference_R3-62.txt,R3 ZAP api scan CORP reference
+06_Members/R3_Perera/pack/R3_63_R3_ZAP_header_alerts_before_reference.png,R3_Perera/1_Before_control/R3_B15_ZAP_header_alerts_before_reference_R3-63.png,R3 ZAP header alerts before reference
+06_Members/R3_Perera/pack/R3_64_R3_ZAP_header_alerts_before_reference.txt,R3_Perera/1_Before_control/R3_B16_ZAP_header_alerts_before_reference_R3-64.txt,R3 ZAP header alerts before reference
+06_Members/R3_Perera/pack/R3_65_R3_before_headers_reference.txt,R3_Perera/1_Before_control/R3_B17_before_headers_reference_R3-65.txt,R3 before headers reference
+06_Members/R4_Sansiluni/1_Action_Plan/R4_02_R4_Sansiluni_Action_Plan.docx,R4_Sansiluni/5_Member_documents/R4_D02_Sansiluni_Action_Plan_R4-02.docx,R4 Sansiluni Action Plan
+06_Members/R4_Sansiluni/2_Evidence/R4_03_R4_after_server_log.txt,R4_Sansiluni/2_After_control/R4_A04_after_server_log_R4-03.txt,R4 after server log
+06_Members/R4_Sansiluni/2_Evidence/R4_04_R4_before_server_log.txt,R4_Sansiluni/1_Before_control/R4_B06_before_server_log_R4-04.txt,R4 before server log
+06_Members/R4_Sansiluni/2_Evidence/R4_05_R4_results.json,R4_Sansiluni/2_After_control/R4_A05_results_R4-05.json,R4 results
+06_Members/R4_Sansiluni/2_Evidence/R4_06_ShieldX_npm_audit.json,R4_Sansiluni/2_After_control/R4_A06_ShieldX_npm_audit_R4-06.json,ShieldX npm audit
+06_Members/R4_Sansiluni/2_Evidence/R4_07_R4_after_01_missing_secret_app_refuses.png,R4_Sansiluni/2_After_control/R4_A07_after_01_missing_secret_app_refuses_R4-07.png,R4 after 01 missing secret app refuses
+06_Members/R4_Sansiluni/2_Evidence/R4_08_R4_after_02_forged_token_rejected.png,R4_Sansiluni/2_After_control/R4_A08_after_02_forged_token_rejected_R4-08.png,R4 after 02 forged token rejected
+06_Members/R4_Sansiluni/2_Evidence/R4_09_R4_after_03_register_form_weak_password.png,R4_Sansiluni/2_After_control/R4_A09_after_03_register_form_weak_password_R4-09.png,R4 after 03 register form weak password (member e-mail or phone masked)
+06_Members/R4_Sansiluni/2_Evidence/R4_10_R4_after_03_register_weak_password_result.png,R4_Sansiluni/2_After_control/R4_A10_after_03_register_weak_password_result_R4-10.png,R4 after 03 register weak password result (member e-mail or phone masked)
+06_Members/R4_Sansiluni/2_Evidence/R4_11_R4_after_04_password_policy_api.png,R4_Sansiluni/2_After_control/R4_A11_after_04_password_policy_api_R4-11.png,R4 after 04 password policy api
+06_Members/R4_Sansiluni/2_Evidence/R4_12_R4_after_05_guest_session_cookie.png,R4_Sansiluni/2_After_control/R4_A12_after_05_guest_session_cookie_R4-12.png,R4 after 05 guest session cookie (member e-mail or phone masked)
+06_Members/R4_Sansiluni/2_Evidence/R4_13_R4_after_06_admin_session_cookie.png,R4_Sansiluni/2_After_control/R4_A13_after_06_admin_session_cookie_R4-13.png,R4 after 06 admin session cookie
+06_Members/R4_Sansiluni/2_Evidence/R4_14_R4_before_01_forged_token_accepted.png,R4_Sansiluni/1_Before_control/R4_B07_before_01_forged_token_accepted_R4-14.png,R4 before 01 forged token accepted
+06_Members/R4_Sansiluni/2_Evidence/R4_15_R4_before_01_missing_secret_app_starts.png,R4_Sansiluni/1_Before_control/R4_B08_before_01_missing_secret_app_starts_R4-15.png,R4 before 01 missing secret app starts
+06_Members/R4_Sansiluni/2_Evidence/R4_16_R4_before_03_register_form_weak_password.png,R4_Sansiluni/1_Before_control/R4_B09_before_03_register_form_weak_password_R4-16.png,R4 before 03 register form weak password (member e-mail or phone masked)
+06_Members/R4_Sansiluni/2_Evidence/R4_17_R4_before_03_register_weak_password_result.png,R4_Sansiluni/1_Before_control/R4_B10_before_03_register_weak_password_result_R4-17.png,R4 before 03 register weak password result
+06_Members/R4_Sansiluni/2_Evidence/R4_18_R4_before_04_password_policy_api.png,R4_Sansiluni/1_Before_control/R4_B11_before_04_password_policy_api_R4-18.png,R4 before 04 password policy api
+06_Members/R4_Sansiluni/2_Evidence/R4_19_R4_before_05_guest_session_cookie.png,R4_Sansiluni/1_Before_control/R4_B12_before_05_guest_session_cookie_R4-19.png,R4 before 05 guest session cookie (member e-mail or phone masked)
+06_Members/R4_Sansiluni/2_Evidence/R4_20_R4_before_06_admin_session_cookie.png,R4_Sansiluni/1_Before_control/R4_B13_before_06_admin_session_cookie_R4-20.png,R4 before 06 admin session cookie
+06_Members/R4_Sansiluni/R4_01_README.txt,R4_Sansiluni/5_Member_documents/R4_D01_README_R4-01.txt,README
+06_Members/R5_Imasha/01_Setup/R5_01_R5_00_baseline.png,R5_Imasha/1_Before_control/R5_B09_00_baseline_R5-01.png,R5 00 baseline
+06_Members/R5_Imasha/01_Setup/R5_02_R5_00_baseline.txt,R5_Imasha/1_Before_control/R5_B10_00_baseline_R5-02.txt,R5 00 baseline
+06_Members/R5_Imasha/02_Before/R5_03_R5_01_TC01_before_checkout_network.png,R5_Imasha/1_Before_control/R5_B11_01_TC01_before_checkout_network_R5-03.png,R5 01 TC01 before checkout network
+06_Members/R5_Imasha/02_Before/R5_04_R5_03_TC02_before_guest.png,R5_Imasha/1_Before_control/R5_B12_03_TC02_before_guest_R5-04.png,R5 03 TC02 before guest
+06_Members/R5_Imasha/02_Before/R5_05_R5_13_TC07_before_guest.png,R5_Imasha/1_Before_control/R5_B13_13_TC07_before_guest_R5-05.png,R5 13 TC07 before guest
+06_Members/R5_Imasha/02_Before/R5_06_R5_17_TC09_before_return_network.png,R5_Imasha/1_Before_control/R5_B14_17_TC09_before_return_network_R5-06.png,R5 17 TC09 before return network
+06_Members/R5_Imasha/02_Before/R5_07_R5_baseline_observations.json,R5_Imasha/1_Before_control/R5_B15_baseline_observations_R5-07.json,R5 baseline observations
+06_Members/R5_Imasha/02_Before/R5_08_R5_before_browser.json,R5_Imasha/1_Before_control/R5_B16_before_browser_R5-08.json,R5 before browser
+06_Members/R5_Imasha/02_Before/R5_09_SHA256.txt,R5_Imasha/1_Before_control/R5_B17_SHA256_R5-09.txt,SHA256
+06_Members/R5_Imasha/02_Before/R5_10_R5_01_TC01_before_app_checkout.png,R5_Imasha/1_Before_control/R5_B18_01_TC01_before_app_checkout_R5-10.png,R5 01 TC01 before app checkout
+06_Members/R5_Imasha/02_Before/R5_11_R5_03_TC02_before_app_staff.png,R5_Imasha/1_Before_control/R5_B19_03_TC02_before_app_staff_R5-11.png,R5 03 TC02 before app staff
+06_Members/R5_Imasha/02_Before/R5_12_R5_05_TC03_before_app_audit.png,R5_Imasha/1_Before_control/R5_B20_05_TC03_before_app_audit_R5-12.png,R5 05 TC03 before app audit
+06_Members/R5_Imasha/02_Before/R5_13_R5_05_TC03_before_app_empty_form.png,R5_Imasha/1_Before_control/R5_B21_05_TC03_before_app_empty_form_R5-13.png,R5 05 TC03 before app empty form
+06_Members/R5_Imasha/02_Before/R5_14_R5_05_TC03_before_app_response.png,R5_Imasha/1_Before_control/R5_B22_05_TC03_before_app_response_R5-14.png,R5 05 TC03 before app response
+06_Members/R5_Imasha/02_Before/R5_15_R5_07_TC04_before_app_terms.png,R5_Imasha/1_Before_control/R5_B23_07_TC04_before_app_terms_R5-15.png,R5 07 TC04 before app terms
+06_Members/R5_Imasha/02_Before/R5_16_R5_09_TC05_before_app_rooms.png,R5_Imasha/1_Before_control/R5_B24_09_TC05_before_app_rooms_R5-16.png,R5 09 TC05 before app rooms
+06_Members/R5_Imasha/02_Before/R5_17_R5_11_TC06_before_app_confirmed.png,R5_Imasha/1_Before_control/R5_B25_11_TC06_before_app_confirmed_R5-17.png,R5 11 TC06 before app confirmed
+06_Members/R5_Imasha/02_Before/R5_18_R5_13_TC07_before_app_access.png,R5_Imasha/1_Before_control/R5_B26_13_TC07_before_app_access_R5-18.png,R5 13 TC07 before app access
+06_Members/R5_Imasha/02_Before/R5_19_R5_13_TC07_before_app_alerts.png,R5_Imasha/1_Before_control/R5_B27_13_TC07_before_app_alerts_R5-19.png,R5 13 TC07 before app alerts
+06_Members/R5_Imasha/02_Before/R5_20_R5_13_TC07_before_app_audit.png,R5_Imasha/1_Before_control/R5_B28_13_TC07_before_app_audit_R5-20.png,R5 13 TC07 before app audit
+06_Members/R5_Imasha/02_Before/R5_21_R5_15_TC08_before_app_order_review.png,R5_Imasha/1_Before_control/R5_B29_15_TC08_before_app_order_review_R5-21.png,R5 15 TC08 before app order review
+06_Members/R5_Imasha/02_Before/R5_22_R5_17_TC09_before_app_pending.png,R5_Imasha/1_Before_control/R5_B30_17_TC09_before_app_pending_R5-22.png,R5 17 TC09 before app pending
+06_Members/R5_Imasha/02_Before/R5_23_R5_19_TC10_before_app_guest.png,R5_Imasha/1_Before_control/R5_B31_19_TC10_before_app_guest_R5-23.png,R5 19 TC10 before app guest
+06_Members/R5_Imasha/02_Before/R5_24_R5_baseline_run.json,R5_Imasha/1_Before_control/R5_B32_baseline_run_R5-24.json,R5 baseline run
+06_Members/R5_Imasha/02_Before/R5_25_R5_database.txt,R5_Imasha/1_Before_control/R5_B33_database_R5-25.txt,R5 database
+06_Members/R5_Imasha/02_Before/R5_26_SHA256.txt,R5_Imasha/1_Before_control/R5_B34_SHA256_R5-26.txt,SHA256
+06_Members/R5_Imasha/03_Implementation/R5_27_R5_Implementation.md,R5_Imasha/2_After_control/R5_A01_Implementation_R5-27.md,R5 Implementation
+06_Members/R5_Imasha/03_Implementation/R5_28_R5_production_build.txt,R5_Imasha/2_After_control/R5_A02_production_build_R5-28.txt,R5 production build
+06_Members/R5_Imasha/03_Implementation/R5_29_R5_source_SHA256.txt,R5_Imasha/2_After_control/R5_A03_source_SHA256_R5-29.txt,R5 source SHA256
+06_Members/R5_Imasha/04_After/R5_30_R5_02_TC01_after_authorized_status.png,R5_Imasha/2_After_control/R5_A04_02_TC01_after_authorized_status_R5-30.png,R5 02 TC01 after authorized status
+06_Members/R5_Imasha/04_After/R5_31_R5_02_TC01_after_checkout_network.png,R5_Imasha/2_After_control/R5_A05_02_TC01_after_checkout_network_R5-31.png,R5 02 TC01 after checkout network
+06_Members/R5_Imasha/04_After/R5_32_R5_02_TC01_after_denied_status.png,R5_Imasha/2_After_control/R5_A06_02_TC01_after_denied_status_R5-32.png,R5 02 TC01 after denied status
+06_Members/R5_Imasha/04_After/R5_33_R5_04_TC02_after_guest.png,R5_Imasha/2_After_control/R5_A07_04_TC02_after_guest_R5-33.png,R5 04 TC02 after guest
+06_Members/R5_Imasha/04_After/R5_34_R5_14_TC07_after_guest.png,R5_Imasha/2_After_control/R5_A08_14_TC07_after_guest_R5-34.png,R5 14 TC07 after guest
+06_Members/R5_Imasha/04_After/R5_35_R5_18_TC09_after_failed_fixture.png,R5_Imasha/2_After_control/R5_A09_18_TC09_after_failed_fixture_R5-35.png,R5 18 TC09 after failed fixture
+06_Members/R5_Imasha/04_After/R5_36_R5_18_TC09_after_return_network.png,R5_Imasha/2_After_control/R5_A10_18_TC09_after_return_network_R5-36.png,R5 18 TC09 after return network
+06_Members/R5_Imasha/04_After/R5_37_R5_18_TC09_after_settled_fixture.png,R5_Imasha/2_After_control/R5_A11_18_TC09_after_settled_fixture_R5-37.png,R5 18 TC09 after settled fixture
+06_Members/R5_Imasha/04_After/R5_38_R5_after_browser.json,R5_Imasha/2_After_control/R5_A12_after_browser_R5-38.json,R5 after browser
+06_Members/R5_Imasha/04_After/R5_39_R5_database_verification.txt,R5_Imasha/2_After_control/R5_A13_database_verification_R5-39.txt,R5 database verification
+06_Members/R5_Imasha/04_After/R5_40_R5_postgres_fixture_results.tap,R5_Imasha/2_After_control/R5_A14_postgres_fixture_results_R5-40.tap,R5 postgres fixture results
+06_Members/R5_Imasha/04_After/R5_41_R5_verified_tests.json,R5_Imasha/2_After_control/R5_A15_verified_tests_R5-41.json,R5 verified tests
+06_Members/R5_Imasha/04_After/R5_42_SHA256.txt,R5_Imasha/2_After_control/R5_A16_SHA256_R5-42.txt,SHA256
+06_Members/R5_Imasha/04_After/R5_43_R5_02_TC01_after_app_checkout.png,R5_Imasha/2_After_control/R5_A17_02_TC01_after_app_checkout_R5-43.png,R5 02 TC01 after app checkout
+06_Members/R5_Imasha/04_After/R5_44_R5_02_TC01_after_app_expired_session.png,R5_Imasha/2_After_control/R5_A18_02_TC01_after_app_expired_session_R5-44.png,R5 02 TC01 after app expired session
+06_Members/R5_Imasha/04_After/R5_45_R5_04_TC02_after_app_staff.png,R5_Imasha/2_After_control/R5_A19_04_TC02_after_app_staff_R5-45.png,R5 04 TC02 after app staff
+06_Members/R5_Imasha/04_After/R5_46_R5_06_TC03_after_app_empty_form.png,R5_Imasha/2_After_control/R5_A20_06_TC03_after_app_empty_form_R5-46.png,R5 06 TC03 after app empty form
+06_Members/R5_Imasha/04_After/R5_47_R5_06_TC03_after_app_rejected.png,R5_Imasha/2_After_control/R5_A21_06_TC03_after_app_rejected_R5-47.png,R5 06 TC03 after app rejected
+06_Members/R5_Imasha/04_After/R5_48_R5_06_TC03_after_app_response.png,R5_Imasha/2_After_control/R5_A22_06_TC03_after_app_response_R5-48.png,R5 06 TC03 after app response
+06_Members/R5_Imasha/04_After/R5_49_R5_08_TC04_after_app_terms.png,R5_Imasha/2_After_control/R5_A23_08_TC04_after_app_terms_R5-49.png,R5 08 TC04 after app terms
+06_Members/R5_Imasha/04_After/R5_50_R5_10_TC05_after_app_duplicate.png,R5_Imasha/2_After_control/R5_A24_10_TC05_after_app_duplicate_R5-50.png,R5 10 TC05 after app duplicate
+06_Members/R5_Imasha/04_After/R5_51_R5_10_TC05_after_app_settled.png,R5_Imasha/2_After_control/R5_A25_10_TC05_after_app_settled_R5-51.png,R5 10 TC05 after app settled
+06_Members/R5_Imasha/04_After/R5_52_R5_12_TC06_after_app_refund.png,R5_Imasha/2_After_control/R5_A26_12_TC06_after_app_refund_R5-52.png,R5 12 TC06 after app refund
+06_Members/R5_Imasha/04_After/R5_53_R5_12_TC06_after_app_stale.png,R5_Imasha/2_After_control/R5_A27_12_TC06_after_app_stale_R5-53.png,R5 12 TC06 after app stale
+06_Members/R5_Imasha/04_After/R5_54_R5_14_TC07_after_app_access.png,R5_Imasha/2_After_control/R5_A28_14_TC07_after_app_access_R5-54.png,R5 14 TC07 after app access
+06_Members/R5_Imasha/04_After/R5_55_R5_14_TC07_after_app_alerts.png,R5_Imasha/2_After_control/R5_A29_14_TC07_after_app_alerts_R5-55.png,R5 14 TC07 after app alerts
+06_Members/R5_Imasha/04_After/R5_56_R5_16_TC08_after_app_unverified.png,R5_Imasha/2_After_control/R5_A30_16_TC08_after_app_unverified_R5-56.png,R5 16 TC08 after app unverified
+06_Members/R5_Imasha/04_After/R5_57_R5_18_TC09_after_app_failed.png,R5_Imasha/2_After_control/R5_A31_18_TC09_after_app_failed_R5-57.png,R5 18 TC09 after app failed
+06_Members/R5_Imasha/04_After/R5_58_R5_18_TC09_after_app_pending.png,R5_Imasha/2_After_control/R5_A32_18_TC09_after_app_pending_R5-58.png,R5 18 TC09 after app pending
+06_Members/R5_Imasha/04_After/R5_59_R5_18_TC09_after_app_settled.png,R5_Imasha/2_After_control/R5_A33_18_TC09_after_app_settled_R5-59.png,R5 18 TC09 after app settled
+06_Members/R5_Imasha/04_After/R5_60_R5_20_TC10_after_app_guest.png,R5_Imasha/2_After_control/R5_A34_20_TC10_after_app_guest_R5-60.png,R5 20 TC10 after app guest
+06_Members/R5_Imasha/04_After/R5_61_R5_database.txt,R5_Imasha/2_After_control/R5_A35_database_R5-61.txt,R5 database
+06_Members/R5_Imasha/04_After/R5_62_R5_regression_run.tap,R5_Imasha/2_After_control/R5_A36_regression_run_R5-62.tap,R5 regression run
+06_Members/R5_Imasha/04_After/R5_63_SHA256.txt,R5_Imasha/2_After_control/R5_A37_SHA256_R5-63.txt,SHA256
+06_Members/R5_Imasha/09_Action_Plan/R5_64_R5_Imasha_Action_Plan.docx,R5_Imasha/5_Member_documents/R5_D02_Imasha_Action_Plan_R5-64.docx,R5 Imasha Action Plan
+06_Members/R5_Imasha/09_Action_Plan/R5_65_R5_Imasha_Action_Plan.pdf,R5_Imasha/5_Member_documents/R5_D03_Imasha_Action_Plan_R5-65.pdf,R5 Imasha Action Plan
+06_Members/R5_Imasha/10_Final_Report/R5_66_R5_Application_Captures.csv,R5_Imasha/5_Member_documents/R5_D04_Application_Captures_R5-66.csv,R5 Application Captures
+06_Members/R5_Imasha/10_Final_Report/R5_67_R5_Imasha_Evaluator_Guide.docx,R5_Imasha/5_Member_documents/R5_D05_Imasha_Evaluator_Guide_R5-67.docx,R5 Imasha Evaluator Guide
+06_Members/R5_Imasha/10_Final_Report/R5_68_R5_Imasha_Secure_Coding.docx,R5_Imasha/5_Member_documents/R5_D06_Imasha_Secure_Coding_R5-68.docx,R5 Imasha Secure Coding
+06_Members/R5_Imasha/10_Final_Report/R5_69_R5_Test_Register.csv,R5_Imasha/5_Member_documents/R5_D07_Test_Register_R5-69.csv,R5 Test Register
+06_Members/R5_Imasha/R5_BEFORE_01_01_sonarqube_overall_summary.png,R5_Imasha/1_Before_control/R5_B01_01_sonarqube_overall_summary_R5BEFORE-01.png,01 sonarqube overall summary
+06_Members/R5_Imasha/R5_BEFORE_02_02_sonarqube_issues_all.png,R5_Imasha/1_Before_control/R5_B02_02_sonarqube_issues_all_R5BEFORE-02.png,02 sonarqube issues all
+06_Members/R5_Imasha/R5_BEFORE_03_03_sonarqube_issues_security.png,R5_Imasha/1_Before_control/R5_B03_03_sonarqube_issues_security_R5BEFORE-03.png,03 sonarqube issues security
+06_Members/R5_Imasha/R5_BEFORE_04_03b_sonarqube_issues_security_scrolled.png,R5_Imasha/1_Before_control/R5_B04_03b_sonarqube_issues_security_scrolled_R5BEFORE-04.png,03b sonarqube issues security scrolled
+06_Members/R5_Imasha/R5_BEFORE_05_04_sonarqube_security_hotspots.png,R5_Imasha/1_Before_control/R5_B05_04_sonarqube_security_hotspots_R5BEFORE-05.png,04 sonarqube security hotspots
+06_Members/R5_Imasha/R5_BEFORE_06_ShieldX_ZAP_Baseline_homepage_only.html,R5_Imasha/1_Before_control/R5_B06_ShieldX_ZAP_Baseline_homepage_only_R5BEFORE-06.html,ShieldX ZAP Baseline homepage only
+06_Members/R5_Imasha/R5_BEFORE_07_ShieldX_ZAP_Report.html,R5_Imasha/1_Before_control/R5_B07_ShieldX_ZAP_Report_R5BEFORE-07.html,ShieldX ZAP Report
+06_Members/R5_Imasha/R5_BEFORE_08_ShieldX_ZAP_Report.json,R5_Imasha/1_Before_control/R5_B08_ShieldX_ZAP_Report_R5BEFORE-08.json,ShieldX ZAP Report
+06_Members/R5_Imasha/R5_DOC_01_action_plan_17Dec.docx,R5_Imasha/5_Member_documents/R5_D01_action_plan_17Dec_R5DOC-01.docx,R5 updated individual action plan (section 1.5)
+06_Members/R5_Imasha/after/R5_EXTRA_01_R5_A00_sonar_overview_after.png,R5_Imasha/2_After_control/R5_A38_A00_sonar_overview_after_R5EXTRA-01.png,R5 A00 sonar overview after
+06_Members/R5_Imasha/after/R5_EXTRA_02_R5_A01_sonar_new_issues.png,R5_Imasha/2_After_control/R5_A39_A01_sonar_new_issues_R5EXTRA-02.png,R5 A01 sonar new issues
+06_Members/R5_Imasha/after/R5_EXTRA_03_R5_P03_review_approved.png,R5_Imasha/3_Review_and_merge/R5_M01_P03_review_approved_R5EXTRA-03.png,R5 P03 review approved
+06_Members/R5_Imasha/after/R5_EXTRA_04_R5_P04_merged.png,R5_Imasha/3_Review_and_merge/R5_M02_P04_merged_R5EXTRA-04.png,R5 P04 merged
+06_Members/R5_Imasha/after/R5_EXTRA_05_R5_live_test_results.txt,R5_Imasha/2_After_control/R5_A40_live_test_results_R5EXTRA-05.txt,R5 live test results
+06_Members/R5_Imasha/after/R5_EXTRA_07_R5_test_cases_results.txt,R5_Imasha/2_After_control/R5_A41_test_cases_results_R5EXTRA-07.txt,R5 test cases results
+07_Documents/DOC_01_MiniProject-Action Plan-Group 16.docx,Group/Documents/01_MiniProject-Action Plan-Group 16_before_fixes_24Dec_DOC-01.docx,"Earlier version (before the fixes, 24 Dec 2026, 68 rows) of the action plan, Word. The final versions are MiniProject-SecureCoding-Group 16.pdf and MiniProject-ActionPlanRegister-Group 16.xlsx."
+07_Documents/DOC_02_MiniProject-Action Plan-Group 16.pdf,Group/Documents/02_MiniProject-Action Plan-Group 16_before_fixes_24Dec_DOC-02.pdf,"Earlier version (before the fixes, 24 Dec 2026, 68 rows) of the action plan, PDF. The final versions are MiniProject-SecureCoding-Group 16.pdf and MiniProject-ActionPlanRegister-Group 16.xlsx."
+07_Documents/DOC_03_MiniProject-Slides-Group 16.pdf,Group/Documents/03_MiniProject-Slides-Group 16_DOC-03.pdf,"Final slides (PDF export of the PowerPoint, 10 slides)"
+07_Documents/DOC_03b_MiniProject-Slides-Group 16.pptx,Group/Documents/04_MiniProject-Slides-Group 16_DOC-03b.pptx,"Final slides (editable PowerPoint, 10 slides)"
+07_Documents/DOC_04_MiniProject-Threat Model-Group 16.pdf,Group/Documents/05_MiniProject-Threat Model-Group 16_DOC-04.pdf,Threat model (STRIDE) the risks R1 to R5 come from (section 1)
+07_Documents/DOC_05_MiniProject-Misuse Case Diagrams-Group 16.pdf,Group/Documents/06_MiniProject-Misuse Case Diagrams-Group 16_DOC-05.pdf,Misuse case diagrams that go with the threat model (section 1)
+08_After_Fixes/AF_01_PR6_overview.png,R4_Sansiluni/4_Fixes_after_action_plan/R4_F01_PR6_overview_AF01.png,PR6 overview
+08_After_Fixes/AF_02_PR6_files_changed_diff.png,R4_Sansiluni/4_Fixes_after_action_plan/R4_F02_PR6_files_changed_diff_AF02.png,PR6 files changed diff
+08_After_Fixes/AF_03_PR6_dev_codes_printed_masked.png,R4_Sansiluni/4_Fixes_after_action_plan/R4_F03_PR6_dev_codes_printed_masked_AF03.png,PR6 dev codes printed masked
+08_After_Fixes/AF_04_PR6_production_codes_not_printed.png,R4_Sansiluni/4_Fixes_after_action_plan/R4_F04_PR6_production_codes_not_printed_AF04.png,PR6 production codes not printed
+08_After_Fixes/AF_05_PR6_checks_summary.png,R4_Sansiluni/4_Fixes_after_action_plan/R4_F05_PR6_checks_summary_AF05.png,PR6 checks summary
+08_After_Fixes/AF_06_PR6_approved_review.png,R4_Sansiluni/4_Fixes_after_action_plan/R4_F06_PR6_approved_review_AF06.png,PR6 approved review
+08_After_Fixes/AF_07_PR6_ready_to_merge.png,R4_Sansiluni/4_Fixes_after_action_plan/R4_F07_PR6_ready_to_merge_AF07.png,PR6 ready to merge
+08_After_Fixes/AF_08_PR6_sonarqube_workflow_run.png,R4_Sansiluni/4_Fixes_after_action_plan/R4_F08_PR6_sonarqube_workflow_run_AF08.png,PR6 sonarqube workflow run
+08_After_Fixes/AF_09_PR6_sonarqube_overview.png,R4_Sansiluni/4_Fixes_after_action_plan/R4_F09_PR6_sonarqube_overview_AF09.png,PR6 sonarqube overview
+08_After_Fixes/AF_100_SCA_next_prisma_advisory_check.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F24_SCA_next_prisma_advisory_check_AF100.png,SCA next prisma advisory check
+08_After_Fixes/AF_101_SCA_next_14.2.35_audit_checks_live.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F25_SCA_next_14.2.35_audit_checks_live_AF101.png,SCA next 14.2.35 audit checks live
+08_After_Fixes/AF_102_next_patch_npm_audit_before.json,R1_Minsandi/4_Fixes_after_action_plan/R1_F26_next_patch_npm_audit_before_AF102.json,next patch npm audit before
+08_After_Fixes/AF_103_next_patch_npm_audit_after.json,R1_Minsandi/4_Fixes_after_action_plan/R1_F27_next_patch_npm_audit_after_AF103.json,next patch npm audit after
+08_After_Fixes/AF_104_PR24_next_patch_opened.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F28_PR24_next_patch_opened_AF104.png,PR24 next patch opened
+08_After_Fixes/AF_105_main_687b49a_npm_audit_after_PR23.json,R1_Minsandi/4_Fixes_after_action_plan/R1_F29_main_687b49a_npm_audit_after_PR23_AF105.json,main 687b49a npm audit after PR23
+08_After_Fixes/AF_106_PR22_approved_review.png,R3_Perera/4_Fixes_after_action_plan/R3_F35_PR22_approved_review_AF106.png,PR22 approved review
+08_After_Fixes/AF_107_ZAP_full_scan_8bb86d7_run_summary.png,Group/DAST_ZAP/2_Repeated_scans_after_fixes/02_ZAP_full_scan_8bb86d7_run_summary_AF107.png,ZAP full scan 8bb86d7 run summary
+08_After_Fixes/AF_108_ZAP_ajax_spider_8bb86d7_run_summary.png,Group/DAST_ZAP/2_Repeated_scans_after_fixes/03_ZAP_ajax_spider_8bb86d7_run_summary_AF108.png,ZAP ajax spider 8bb86d7 run summary
+08_After_Fixes/AF_109_ZAP_full_scan_8bb86d7_report.html,Group/DAST_ZAP/2_Repeated_scans_after_fixes/04_ZAP_full_scan_8bb86d7_report_AF109.html,ZAP full scan 8bb86d7 report
+08_After_Fixes/AF_109_ZAP_full_scan_8bb86d7_report.json,Group/DAST_ZAP/2_Repeated_scans_after_fixes/05_ZAP_full_scan_8bb86d7_report_AF109.json,ZAP full scan 8bb86d7 report
+08_After_Fixes/AF_10_PR8_overview.png,R5_Imasha/4_Fixes_after_action_plan/R5_F01_PR8_overview_AF10.png,PR8 overview
+08_After_Fixes/AF_110_ZAP_ajax_spider_8bb86d7_report.html,Group/DAST_ZAP/2_Repeated_scans_after_fixes/06_ZAP_ajax_spider_8bb86d7_report_AF110.html,ZAP ajax spider 8bb86d7 report
+08_After_Fixes/AF_110_ZAP_ajax_spider_8bb86d7_report.json,Group/DAST_ZAP/2_Repeated_scans_after_fixes/07_ZAP_ajax_spider_8bb86d7_report_AF110.json,ZAP ajax spider 8bb86d7 report
+08_After_Fixes/AF_111_ZAP_api_scan_run1_FAILED_disk_usage.log,Group/DAST_ZAP/2_Repeated_scans_after_fixes/08_ZAP_api_scan_run1_FAILED_disk_usage_AF111.log,ZAP api scan run1 FAILED disk usage
+08_After_Fixes/AF_111_ZAP_api_scan_run1_FAILED_partial_report.html,Group/DAST_ZAP/2_Repeated_scans_after_fixes/09_ZAP_api_scan_run1_FAILED_partial_report_AF111.html,ZAP api scan run1 FAILED partial report
+08_After_Fixes/AF_111_ZAP_api_scan_run1_FAILED_partial_report.json,Group/DAST_ZAP/2_Repeated_scans_after_fixes/10_ZAP_api_scan_run1_FAILED_partial_report_AF111.json,ZAP api scan run1 FAILED partial report
+08_After_Fixes/AF_112_ZAP_full_scan_8bb86d7_alerts_by_risk.png,Group/DAST_ZAP/2_Repeated_scans_after_fixes/11_ZAP_full_scan_8bb86d7_alerts_by_risk_AF112.png,ZAP full scan 8bb86d7 alerts by risk
+08_After_Fixes/AF_113_ZAP_ajax_spider_8bb86d7_alerts_by_risk.png,Group/DAST_ZAP/2_Repeated_scans_after_fixes/12_ZAP_ajax_spider_8bb86d7_alerts_by_risk_AF113.png,ZAP ajax spider 8bb86d7 alerts by risk
+08_After_Fixes/AF_114_ZAP_before_after_vs_action_plan.png,Group/DAST_ZAP/2_Repeated_scans_after_fixes/13_ZAP_before_after_vs_action_plan_AF114.png,ZAP before after vs action plan
+08_After_Fixes/AF_114_ZAP_before_after_vs_action_plan.txt,Group/DAST_ZAP/2_Repeated_scans_after_fixes/14_ZAP_before_after_vs_action_plan_AF114.txt,ZAP before after vs action plan
+08_After_Fixes/AF_115_NEW04_api_contact_json_only_code.png,Group/DAST_ZAP/2_Repeated_scans_after_fixes/15_NEW04_api_contact_json_only_code_AF115.png,NEW04 api contact json only code
+08_After_Fixes/AF_115_NEW04_api_contact_json_only_code.txt,Group/DAST_ZAP/2_Repeated_scans_after_fixes/16_NEW04_api_contact_json_only_code_AF115.txt,NEW04 api contact json only code
+08_After_Fixes/AF_116_ZAP_api_scan_rerun_8bb86d7_run_summary.png,Group/DAST_ZAP/2_Repeated_scans_after_fixes/17_ZAP_api_scan_rerun_8bb86d7_run_summary_AF116.png,ZAP api scan rerun 8bb86d7 run summary
+08_After_Fixes/AF_117_ZAP_api_scan_rerun_8bb86d7_report.html,Group/DAST_ZAP/2_Repeated_scans_after_fixes/18_ZAP_api_scan_rerun_8bb86d7_report_AF117.html,ZAP api scan rerun 8bb86d7 report
+08_After_Fixes/AF_117_ZAP_api_scan_rerun_8bb86d7_report.json,Group/DAST_ZAP/2_Repeated_scans_after_fixes/19_ZAP_api_scan_rerun_8bb86d7_report_AF117.json,ZAP api scan rerun 8bb86d7 report
+08_After_Fixes/AF_117_ZAP_api_scan_rerun_8bb86d7_rules_progress.json,Group/DAST_ZAP/2_Repeated_scans_after_fixes/20_ZAP_api_scan_rerun_8bb86d7_rules_progress_AF117.json,ZAP api scan rerun 8bb86d7 rules progress
+08_After_Fixes/AF_118_ZAP_api_scan_rerun_8bb86d7_alerts_by_risk.png,Group/DAST_ZAP/2_Repeated_scans_after_fixes/21_ZAP_api_scan_rerun_8bb86d7_alerts_by_risk_AF118.png,ZAP api scan rerun 8bb86d7 alerts by risk
+08_After_Fixes/AF_119_PR6_merged_with_approval.png,R4_Sansiluni/4_Fixes_after_action_plan/R4_F11_PR6_merged_with_approval_AF119.png,PR6 merged with approval
+08_After_Fixes/AF_11_PR8_files_changed_diff.png,R5_Imasha/4_Fixes_after_action_plan/R5_F02_PR8_files_changed_diff_AF11.png,PR8 files changed diff
+08_After_Fixes/AF_120_PR8_merged_with_approval.png,R5_Imasha/4_Fixes_after_action_plan/R5_F14_PR8_merged_with_approval_AF120.png,PR8 merged with approval
+08_After_Fixes/AF_121_PR21_merged_with_approval.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F30_PR21_merged_with_approval_AF121.png,PR21 merged with approval
+08_After_Fixes/AF_122_PR22_merged_with_approval.png,R3_Perera/4_Fixes_after_action_plan/R3_F36_PR22_merged_with_approval_AF122.png,PR22 merged with approval
+08_After_Fixes/AF_123_PR23_merged_with_approval.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F31_PR23_merged_with_approval_AF123.png,PR23 merged with approval
+08_After_Fixes/AF_124_PR24_merged_with_approval.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F32_PR24_merged_with_approval_AF124.png,PR24 merged with approval
+08_After_Fixes/AF_125_PR_approvals_and_merges_github_api.png,Group/Pull_requests/PR_approvals_and_merges_github_api_AF125.png,PR approvals and merges github api
+08_After_Fixes/AF_125_PR_approvals_and_merges_github_api.txt,Group/Pull_requests/PR_approvals_and_merges_github_api_AF125.txt,PR approvals and merges github api
+08_After_Fixes/AF_126_SonarQube_8bb86d7_skipped_free_RAM_log.txt,Group/SAST_SonarQube/3_After_fixes/01_SonarQube_8bb86d7_skipped_free_RAM_log_AF126.txt,SonarQube 8bb86d7 skipped free RAM log
+08_After_Fixes/AF_127_sonarqube_overview_8bb86d7.png,Group/SAST_SonarQube/3_After_fixes/02_sonarqube_overview_8bb86d7_AF127.png,"SonarQube overview of final main 8bb86d7 (gate Failed, 2 new issues)"
+08_After_Fixes/AF_128_sonarqube_run_52088020216_8bb86d7.png,Group/SAST_SonarQube/3_After_fixes/03_sonarqube_run_52088020216_8bb86d7_AF128.png,"GitHub run 52088020216: SonarQube workflow on 8bb86d7, success"
+08_After_Fixes/AF_129_sonarqube_analysis_revision_8bb86d7.png,Group/SAST_SonarQube/3_After_fixes/04_sonarqube_analysis_revision_8bb86d7_AF129.png,SonarQube analysis list: latest analysis has revision 8bb86d7
+08_After_Fixes/AF_130_sonarqube_measures_8bb86d7.png,Group/SAST_SonarQube/3_After_fixes/05_sonarqube_measures_8bb86d7_AF130.png,"SonarQube measures for 8bb86d7 (ratings, bugs, vulnerabilities, new issues)"
+08_After_Fixes/AF_131_sonarqube_analysis_warning_8bb86d7.png,Group/SAST_SonarQube/3_After_fixes/06_sonarqube_analysis_warning_8bb86d7_AF131.png,SonarQube analysis task: only warning is the default Python version note
+08_After_Fixes/AF_132_sonarqube_software_quality_counts_8bb86d7.png,Group/SAST_SonarQube/3_After_fixes/07_sonarqube_software_quality_counts_8bb86d7_AF132.png,"SonarQube software-quality issue counts for 8bb86d7 (Security 2, Reliability 152, Maintainability 27)"
+08_After_Fixes/AF_13_PR8_merge_conflict.png,R5_Imasha/4_Fixes_after_action_plan/R5_F03_PR8_merge_conflict_AF13.png,PR8 merge conflict
+08_After_Fixes/AF_14_PR14_overview.png,R2_Sandanima/4_Fixes_after_action_plan/R2_F01_PR14_overview_AF14.png,PR14 overview
+08_After_Fixes/AF_16_PR14_files_changed_diff.png,R2_Sandanima/4_Fixes_after_action_plan/R2_F02_PR14_files_changed_diff_AF16.png,PR14 files changed diff
+08_After_Fixes/AF_17_PR14_CR09_before_long_input_accepted.png,R2_Sandanima/4_Fixes_after_action_plan/R2_F03_PR14_CR09_before_long_input_accepted_AF17.png,PR14 CR09 before long input accepted
+08_After_Fixes/AF_18_PR14_CR09_after_long_input_rejected.png,R2_Sandanima/4_Fixes_after_action_plan/R2_F04_PR14_CR09_after_long_input_rejected_AF18.png,PR14 CR09 after long input rejected
+08_After_Fixes/AF_19_PR14_checks_summary.png,R2_Sandanima/4_Fixes_after_action_plan/R2_F05_PR14_checks_summary_AF19.png,PR14 checks summary
+08_After_Fixes/AF_20_PR14_sonarqube_workflow_run.png,R2_Sandanima/4_Fixes_after_action_plan/R2_F06_PR14_sonarqube_workflow_run_AF20.png,PR14 sonarqube workflow run
+08_After_Fixes/AF_21_PR14_sonarqube_overview.png,R2_Sandanima/4_Fixes_after_action_plan/R2_F07_PR14_sonarqube_overview_AF21.png,PR14 sonarqube overview
+08_After_Fixes/AF_22_PR14_S7773_issue_closed.png,R2_Sandanima/4_Fixes_after_action_plan/R2_F08_PR14_S7773_issue_closed_AF22.png,PR14 S7773 issue closed
+08_After_Fixes/AF_23_PR14_approved_review.png,R2_Sandanima/4_Fixes_after_action_plan/R2_F09_PR14_approved_review_AF23.png,PR14 approved review
+08_After_Fixes/AF_24_PR14_merged.png,R2_Sandanima/4_Fixes_after_action_plan/R2_F10_PR14_merged_AF24.png,PR14 merged
+08_After_Fixes/AF_25_sonarqube_api_measures_after_PR6.txt,R4_Sansiluni/4_Fixes_after_action_plan/R4_F10_sonarqube_api_measures_after_PR6_AF25.txt,sonarqube api measures after PR6
+08_After_Fixes/AF_26_sonarqube_api_measures_after_PR14.txt,R2_Sandanima/4_Fixes_after_action_plan/R2_F11_sonarqube_api_measures_after_PR14_AF26.txt,sonarqube api measures after PR14
+08_After_Fixes/AF_27_sonarqube_api_S7773_issues_after_PR14.txt,R2_Sandanima/4_Fixes_after_action_plan/R2_F12_sonarqube_api_S7773_issues_after_PR14_AF27.txt,sonarqube api S7773 issues after PR14 (member e-mail or phone masked)
+08_After_Fixes/AF_28_sonarqube_api_new_code_issues_after_PR14.txt,R2_Sandanima/4_Fixes_after_action_plan/R2_F13_sonarqube_api_new_code_issues_after_PR14_AF28.txt,sonarqube api new code issues after PR14 (member e-mail or phone masked)
+08_After_Fixes/AF_29_PR20_SAST11_opened.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F01_PR20_SAST11_opened_AF29.png,PR20 SAST11 opened
+08_After_Fixes/AF_30_PR19_overview.png,R3_Perera/4_Fixes_after_action_plan/R3_F01_PR19_overview_AF30.png,PR19 overview
+08_After_Fixes/AF_32_PR19_files_changed_diff.png,R3_Perera/4_Fixes_after_action_plan/R3_F02_PR19_files_changed_diff_AF32.png,PR19 files changed diff
+08_After_Fixes/AF_33_PR19_headers_before_main.png,R3_Perera/4_Fixes_after_action_plan/R3_F03_PR19_headers_before_main_AF33.png,PR19 headers before main
+08_After_Fixes/AF_34_PR19_headers_after.png,R3_Perera/4_Fixes_after_action_plan/R3_F04_PR19_headers_after_AF34.png,PR19 headers after
+08_After_Fixes/AF_35_PR19_browser_checks_before_after.png,R3_Perera/4_Fixes_after_action_plan/R3_F05_PR19_browser_checks_before_after_AF35.png,PR19 browser checks before after
+08_After_Fixes/AF_36_PR19_after_contact_google_maps_frame.png,R3_Perera/4_Fixes_after_action_plan/R3_F06_PR19_after_contact_google_maps_frame_AF36.png,PR19 after contact google maps frame
+08_After_Fixes/AF_37_PR19_after_admin_cloudinary_avatar.png,R3_Perera/4_Fixes_after_action_plan/R3_F07_PR19_after_admin_cloudinary_avatar_AF37.png,PR19 after admin cloudinary avatar
+08_After_Fixes/AF_38_PR19_after_google_signin_redirect_started.png,R3_Perera/4_Fixes_after_action_plan/R3_F08_PR19_after_google_signin_redirect_started_AF38.png,PR19 after google signin redirect started
+08_After_Fixes/AF_39_PR19_after_payhere_sandbox_redirect_started.png,R3_Perera/4_Fixes_after_action_plan/R3_F09_PR19_after_payhere_sandbox_redirect_started_AF39.png,PR19 after payhere sandbox redirect started
+08_After_Fixes/AF_40_PR19_checks_summary.png,R3_Perera/4_Fixes_after_action_plan/R3_F10_PR19_checks_summary_AF40.png,PR19 checks summary
+08_After_Fixes/AF_41_PR19_headers_before_raw.txt,R3_Perera/4_Fixes_after_action_plan/R3_F11_PR19_headers_before_raw_AF41.txt,PR19 headers before raw
+08_After_Fixes/AF_42_PR19_headers_after_raw.txt,R3_Perera/4_Fixes_after_action_plan/R3_F12_PR19_headers_after_raw_AF42.txt,PR19 headers after raw
+08_After_Fixes/AF_43_PR19_sonarqube_workflow_run.png,R3_Perera/4_Fixes_after_action_plan/R3_F13_PR19_sonarqube_workflow_run_AF43.png,PR19 sonarqube workflow run
+08_After_Fixes/AF_44_PR19_sonarqube_overview.png,R3_Perera/4_Fixes_after_action_plan/R3_F14_PR19_sonarqube_overview_AF44.png,PR19 sonarqube overview
+08_After_Fixes/AF_45_PR19_S3516_issue_fixed.png,R3_Perera/4_Fixes_after_action_plan/R3_F15_PR19_S3516_issue_fixed_AF45.png,PR19 S3516 issue fixed
+08_After_Fixes/AF_46_PR19_approved_review.png,R3_Perera/4_Fixes_after_action_plan/R3_F16_PR19_approved_review_AF46.png,PR19 approved review
+08_After_Fixes/AF_47_PR19_merged.png,R3_Perera/4_Fixes_after_action_plan/R3_F17_PR19_merged_AF47.png,PR19 merged
+08_After_Fixes/AF_48_sonarqube_api_measures_after_PR19.txt,R3_Perera/4_Fixes_after_action_plan/R3_F18_sonarqube_api_measures_after_PR19_AF48.txt,sonarqube api measures after PR19
+08_After_Fixes/AF_49_sonarqube_api_S3516_after_PR19.txt,R3_Perera/4_Fixes_after_action_plan/R3_F19_sonarqube_api_S3516_after_PR19_AF49.txt,sonarqube api S3516 after PR19
+08_After_Fixes/AF_50_sonarqube_api_new_code_issues_after_PR19.txt,R3_Perera/4_Fixes_after_action_plan/R3_F20_sonarqube_api_new_code_issues_after_PR19_AF50.txt,sonarqube api new code issues after PR19 (member e-mail or phone masked)
+08_After_Fixes/AF_51_PR20_approved_by_Sandanima.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F02_PR20_approved_by_Sandanima_AF51.png,PR20 approved by Sandanima
+08_After_Fixes/AF_52_PR20_merged.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F03_PR20_merged_AF52.png,PR20 merged
+08_After_Fixes/AF_53_PR20_sonarqube_workflow_run.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F04_PR20_sonarqube_workflow_run_AF53.png,PR20 sonarqube workflow run
+08_After_Fixes/AF_54_PR20_sonarqube_overview.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F05_PR20_sonarqube_overview_AF54.png,PR20 sonarqube overview
+08_After_Fixes/AF_55_PR20_S5443_issue_fixed.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F06_PR20_S5443_issue_fixed_AF55.png,PR20 S5443 issue fixed
+08_After_Fixes/AF_56_SAST11_zap_api_scan_run_summary.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F07_SAST11_zap_api_scan_run_summary_AF56.png,SAST11 zap api scan run summary
+08_After_Fixes/AF_57_SAST11_zap_api_scan_log_artifact_alerts.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F08_SAST11_zap_api_scan_log_artifact_alerts_AF57.png,SAST11 zap api scan log artifact alerts
+08_After_Fixes/AF_58_SAST11_zap_api_report.html,R1_Minsandi/4_Fixes_after_action_plan/R1_F09_SAST11_zap_api_report_AF58.html,SAST11 zap api report
+08_After_Fixes/AF_59_SAST11_zap_api_report.json,R1_Minsandi/4_Fixes_after_action_plan/R1_F10_SAST11_zap_api_report_AF59.json,SAST11 zap api report
+08_After_Fixes/AF_60_D1_npm_audit_fix_before_after_packages.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F11_D1_npm_audit_fix_before_after_packages_AF60.png,D1 npm audit fix before after packages
+08_After_Fixes/AF_61_D1_checks_summary.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F12_D1_checks_summary_AF61.png,D1 checks summary
+08_After_Fixes/AF_62_D1_npm_audit_before.json,R1_Minsandi/4_Fixes_after_action_plan/R1_F13_D1_npm_audit_before_AF62.json,D1 npm audit before
+08_After_Fixes/AF_63_D1_npm_audit_after.json,R1_Minsandi/4_Fixes_after_action_plan/R1_F14_D1_npm_audit_after_AF63.json,D1 npm audit after
+08_After_Fixes/AF_64_PR21_D1_npm_audit_fix_opened.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F15_PR21_D1_npm_audit_fix_opened_AF64.png,PR21 D1 npm audit fix opened
+08_After_Fixes/AF_65_D2_remove_firebase_audit_and_checks.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F16_D2_remove_firebase_audit_and_checks_AF65.png,D2 remove firebase audit and checks
+08_After_Fixes/AF_66_D2_npm_audit_after_firebase_removed.json,R1_Minsandi/4_Fixes_after_action_plan/R1_F17_D2_npm_audit_after_firebase_removed_AF66.json,D2 npm audit after firebase removed
+08_After_Fixes/AF_67_PR21_sonarqube_workflow_run.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F18_PR21_sonarqube_workflow_run_AF67.png,PR21 sonarqube workflow run
+08_After_Fixes/AF_68_PR21_sonarqube_overview.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F19_PR21_sonarqube_overview_AF68.png,PR21 sonarqube overview
+08_After_Fixes/AF_69_main_d67ca9b_npm_audit_after_PR21.json,R1_Minsandi/4_Fixes_after_action_plan/R1_F20_main_d67ca9b_npm_audit_after_PR21_AF69.json,main d67ca9b npm audit after PR21
+08_After_Fixes/AF_70_PR23_D2_remove_firebase_opened.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F21_PR23_D2_remove_firebase_opened_AF70.png,PR23 D2 remove firebase opened
+08_After_Fixes/AF_71_PR23_npm_audit_after_firebase_removed_rebased.json,R1_Minsandi/4_Fixes_after_action_plan/R1_F22_PR23_npm_audit_after_firebase_removed_rebased_AF71.json,PR23 npm audit after firebase removed rebased
+08_After_Fixes/AF_72_DAST07_home_reviews_section_local.png,Group/DAST_ZAP/2_Repeated_scans_after_fixes/01_DAST07_home_reviews_section_local_AF72.png,DAST07 home reviews section local
+08_After_Fixes/AF_74_PR8_rebased_commits.png,R5_Imasha/4_Fixes_after_action_plan/R5_F04_PR8_rebased_commits_AF74.png,PR8 rebased commits
+08_After_Fixes/AF_75_PR8_files_changed_rebased.png,R5_Imasha/4_Fixes_after_action_plan/R5_F05_PR8_files_changed_rebased_AF75.png,PR8 files changed rebased
+08_After_Fixes/AF_76_D2_firebase_git_history_check.png,R1_Minsandi/4_Fixes_after_action_plan/R1_F23_D2_firebase_git_history_check_AF76.png,D2 firebase git history check
+08_After_Fixes/AF_77_PR8_live_before_main.png,R5_Imasha/4_Fixes_after_action_plan/R5_F06_PR8_live_before_main_AF77.png,PR8 live before main
+08_After_Fixes/AF_78_PR8_live_after.png,R5_Imasha/4_Fixes_after_action_plan/R5_F07_PR8_live_after_AF78.png,PR8 live after
+08_After_Fixes/AF_79_PR8_CR29_before_after.png,R5_Imasha/4_Fixes_after_action_plan/R5_F08_PR8_CR29_before_after_AF79.png,PR8 CR29 before after
+08_After_Fixes/AF_80_PR8_checks_summary.png,R5_Imasha/4_Fixes_after_action_plan/R5_F09_PR8_checks_summary_AF80.png,PR8 checks summary
+08_After_Fixes/AF_81_PR8_lowercase_coupon_main_vs_pr8.png,R5_Imasha/4_Fixes_after_action_plan/R5_F10_PR8_lowercase_coupon_main_vs_pr8_AF81.png,PR8 lowercase coupon main vs pr8
+08_After_Fixes/AF_82_PR8_approved_review.png,R5_Imasha/4_Fixes_after_action_plan/R5_F11_PR8_approved_review_AF82.png,PR8 approved review
+08_After_Fixes/AF_83_PR8_sonarqube_workflow_run.png,R5_Imasha/4_Fixes_after_action_plan/R5_F12_PR8_sonarqube_workflow_run_AF83.png,PR8 sonarqube workflow run
+08_After_Fixes/AF_84_PR8_sonarqube_overview.png,R5_Imasha/4_Fixes_after_action_plan/R5_F13_PR8_sonarqube_overview_AF84.png,PR8 sonarqube overview
+08_After_Fixes/AF_86_PR22_overview.png,R3_Perera/4_Fixes_after_action_plan/R3_F21_PR22_overview_AF86.png,PR22 overview
+08_After_Fixes/AF_87_PR22_files_changed.png,R3_Perera/4_Fixes_after_action_plan/R3_F22_PR22_files_changed_AF87.png,PR22 files changed
+08_After_Fixes/AF_88_PR22_headers_before_main.png,R3_Perera/4_Fixes_after_action_plan/R3_F23_PR22_headers_before_main_AF88.png,PR22 headers before main
+08_After_Fixes/AF_89_PR22_headers_after.png,R3_Perera/4_Fixes_after_action_plan/R3_F24_PR22_headers_after_AF89.png,PR22 headers after
+08_After_Fixes/AF_90_PR22_browser_checks_before_after.png,R3_Perera/4_Fixes_after_action_plan/R3_F25_PR22_browser_checks_before_after_AF90.png,PR22 browser checks before after
+08_After_Fixes/AF_91_PR22_before_signout_page.png,R3_Perera/4_Fixes_after_action_plan/R3_F26_PR22_before_signout_page_AF91.png,PR22 before signout page
+08_After_Fixes/AF_91b_PR22_before_error_page.png,R3_Perera/4_Fixes_after_action_plan/R3_F27_PR22_before_error_page_AF91b.png,PR22 before error page
+08_After_Fixes/AF_92_PR22_after_signout_page_unstyled.png,R3_Perera/4_Fixes_after_action_plan/R3_F28_PR22_after_signout_page_unstyled_AF92.png,PR22 after signout page unstyled
+08_After_Fixes/AF_92b_PR22_after_error_page_unstyled.png,R3_Perera/4_Fixes_after_action_plan/R3_F29_PR22_after_error_page_unstyled_AF92b.png,PR22 after error page unstyled
+08_After_Fixes/AF_93_PR22_after_CR30_admin_messages_escaped.png,R3_Perera/4_Fixes_after_action_plan/R3_F30_PR22_after_CR30_admin_messages_escaped_AF93.png,PR22 after CR30 admin messages escaped
+08_After_Fixes/AF_94_PR22_checks_summary.png,R3_Perera/4_Fixes_after_action_plan/R3_F31_PR22_checks_summary_AF94.png,PR22 checks summary
+08_After_Fixes/AF_95_PR22_headers_before_raw.txt,R3_Perera/4_Fixes_after_action_plan/R3_F32_PR22_headers_before_raw_AF95.txt,PR22 headers before raw
+08_After_Fixes/AF_96_PR22_headers_after_raw.txt,R3_Perera/4_Fixes_after_action_plan/R3_F33_PR22_headers_after_raw_AF96.txt,PR22 headers after raw
+08_After_Fixes/AF_97_PR22_changes_requested_review.png,R3_Perera/4_Fixes_after_action_plan/R3_F34_PR22_changes_requested_review_AF97.png,PR22 changes requested review
+08_After_Fixes/AF_98_main_branch_protection_1.png,Group/Branch_protection/01_main_branch_protection_1_AF98.png,main branch protection 1
+08_After_Fixes/AF_98_main_branch_protection_2.png,Group/Branch_protection/02_main_branch_protection_2_AF98.png,main branch protection 2
+08_After_Fixes/AF_98_main_branch_protection_3.png,Group/Branch_protection/03_main_branch_protection_3_AF98.png,main branch protection 3
+08_After_Fixes/AF_98a_branch_protection_list.png,Group/Branch_protection/04_branch_protection_list_AF98a.png,branch protection list
+08_After_Fixes/AF_99a_PROC01_before_bypass_off.png,Group/Branch_protection/05_PROC01_before_bypass_off_AF99a.png,PROC01 before bypass off
+08_After_Fixes/AF_99b_PROC01_after_bypass_on.png,Group/Branch_protection/06_PROC01_after_bypass_on_AF99b.png,PROC01 after bypass on
+08_After_Fixes/AF_99c_PROC01_settings_before_after.png,Group/Branch_protection/07_PROC01_settings_before_after_AF99c.png,PROC01 settings before after
+08_After_Fixes/FINAL_SUMMARY.md,Group/Results_after_fixes/FINAL_SUMMARY.md,"final summary of Step 7: changed IDs, SonarQube, ZAP, npm audit, NEW-01 to NEW-05"
+08_After_Fixes/SCA_07_npm_audit_after_fixes.json,Group/SCA_npm_audit/2_After_fixes/SCA_after_fixes_npm_audit_main_8bb86d7_SCA07.json,"npm audit of final main after all fixes (13 issues: 1 critical, 5 high, 7 moderate)"
+08_After_Fixes/status_after_fixes.md,Group/Results_after_fixes/status_after_fixes.md,status after fixes
+225099U_R2_Additional_Evidence.zip/R2_TC03_Approved_Receipt_409.png,R2_Sandanima/4_Fixes_after_action_plan/R2_F14_TC03_after_fix_approved_receipt_409_AF133.png,"TC3 retest: uploading a new receipt for a booking whose receipt is already APPROVED is refused with 409 Conflict (""Receipt cannot be replaced in its current state"")"
+225099U_R2_Additional_Evidence.zip/R2_TC03_Approved_Receipt_Unchanged.png,R2_Sandanima/4_Fixes_after_action_plan/R2_F15_TC03_after_fix_receipt_unchanged_APPROVED_AF134.png,TC3 retest: the bank transfer receipt in the database is unchanged and still APPROVED after the refused upload
+225099U_R2_Additional_Evidence.zip/R2_TC08_Receipt_Access_Denied_Audit.png,R2_Sandanima/4_Fixes_after_action_plan/R2_F17_TC08_after_fix_RECEIPT_ACCESS_DENIED_audit_event_AF136.png,TC8 retest: the refused attempt is written to the audit log as RECEIPT_ACCESS_DENIED
+225099U_R2_Additional_Evidence.zip/R2_TC08_Unauthorized_Receipt_403.png,R2_Sandanima/4_Fixes_after_action_plan/R2_F16_TC08_after_fix_unauthorized_receipt_403_AF135.png,"TC8 retest: a receipt upload without access to the booking (incognito, signed out) is refused with 403 Forbidden (""Receipt access denied"")"
+IS4660_MiniProject_Group16_Submission.zip/MiniProject-ActionPlanRegister-Group 16.xlsx,Group/Documents/MiniProject-ActionPlanRegister-Group 16.xlsx,"FINAL action plan register (77 items: 48 Fixed, 11 Open, 14 Accepted, 4 Closed)"
+IS4660_MiniProject_Group16_Submission.zip/MiniProject-SecureCoding-Group 16.pdf,Group/Documents/MiniProject-SecureCoding-Group 16.pdf,"FINAL group report (Secure Coding report, 31 pages)"
+R4_Evidence.zip/R4_Evidence/00_R4_Evidence_Index.pdf,R4_Sansiluni/5_Member_documents/R4_D03_R4_Evidence_Index_R4EV.pdf,"R4 evidence index: every R4 control, where it is in the code, and its test evidence (one old weak seed value masked)"
+R4_Evidence.zip/R4_Evidence/01_Pull_Requests/PR1_01_open_pull_request_files.png,R4_Sansiluni/3_Review_and_merge/R4_M02_PR1_01_open_pull_request_files_R4EV.png,PR #1 being opened: files changed (.env.example shows variable names only)
+R4_Evidence.zip/R4_Evidence/01_Pull_Requests/PR1_02_description_and_test_cases.png,R4_Sansiluni/3_Review_and_merge/R4_M03_PR1_02_description_and_test_cases_R4EV.png,PR #1 description and the 6 test cases with results (test passwords masked)
+R4_Evidence.zip/R4_Evidence/01_Pull_Requests/PR1_03_test_cases_review_merged.png,R4_Sansiluni/3_Review_and_merge/R4_M04_PR1_03_test_cases_review_merged_R4EV.png,"PR #1 extra test cases, merge by the leader (b904e31) (old seed passwords masked)"
+R4_Evidence.zip/R4_Evidence/01_Pull_Requests/PR2_01_merge_commit_diff.png,R4_Sansiluni/3_Review_and_merge/R4_M05_PR2_01_merge_commit_diff_R4EV.png,PR #2 merge commit d83c26a: files changed (.env.example comment for the seed password variables)
+R4_Evidence.zip/R4_Evidence/01_Pull_Requests/PR2_02_test_cases.png,R4_Sansiluni/3_Review_and_merge/R4_M06_PR2_02_test_cases_R4EV.png,PR #2 test cases: ReDoS attack email rejected with HTTP 400 in about 110 ms; seed refuses a weak password (test password and weak value masked)
+R4_Evidence.zip/R4_Evidence/01_Pull_Requests/PR2_03_test_cases_checklist.png,R4_Sansiluni/3_Review_and_merge/R4_M07_PR2_03_test_cases_checklist_R4EV.png,PR #2 test cases 4 to 6 and checklist (weak value masked)
+R4_Evidence.zip/R4_Evidence/01_Pull_Requests/PR2_04_review_approved_merged.png,R4_Sansiluni/3_Review_and_merge/R4_M08_PR2_04_review_approved_merged_R4EV.png,"PR #2 approved by the leader with test notes, then merged (d83c26a)"
+R4_Evidence.zip/R4_Evidence/01_Pull_Requests/PR2_05_merged_closed.png,R4_Sansiluni/3_Review_and_merge/R4_M09_PR2_05_merged_closed_R4EV.png,PR #2 merged and closed
+R4_Evidence.zip/R4_Evidence/01_Pull_Requests/PR6_01_description_and_test_cases.png,R4_Sansiluni/3_Review_and_merge/R4_M10_PR6_01_description_and_test_cases_R4EV.png,PR #6 (CR-02) description and tests: login codes not printed in production
+R4_Evidence.zip/R4_Evidence/01_Pull_Requests/PR6_02_review_approved_merged.png,R4_Sansiluni/3_Review_and_merge/R4_M11_PR6_02_review_approved_merged_R4EV.png,PR #6 approved by the leader and merged (5805893)
+R4_Evidence.zip/R4_Evidence/03_DAST_ZAP/R4_ZAP_Report_AFTER_d83c26a.html,R4_Sansiluni/2_After_control/R4_A16_ZAP_Report_AFTER_d83c26a_R4EV.html,R4 ZAP report AFTER the control (commit d83c26a)
+R4_Evidence.zip/R4_Evidence/03_DAST_ZAP/R4_ZAP_Report_AFTER_d83c26a.json,R4_Sansiluni/2_After_control/R4_A17_ZAP_Report_AFTER_d83c26a_R4EV.json,"R4 ZAP report AFTER the control (commit d83c26a), JSON"
+R4_Evidence.zip/R4_Evidence/03_DAST_ZAP/R4_ZAP_Report_BEFORE_fe6422a.html,R4_Sansiluni/2_After_control/R4_A14_ZAP_Report_BEFORE_fe6422a_R4EV.html,"R4 ZAP report BEFORE the control (commit fe6422a), for comparison"
+R4_Evidence.zip/R4_Evidence/03_DAST_ZAP/R4_ZAP_Report_BEFORE_fe6422a.json,R4_Sansiluni/2_After_control/R4_A15_ZAP_Report_BEFORE_fe6422a_R4EV.json,"R4 ZAP report BEFORE the control (commit fe6422a), JSON"
+R4_Evidence.zip/R4_Evidence/04_Code_Changes/R4_commit_log.txt,R4_Sansiluni/5_Member_documents/R4_D04_R4_commit_log_R4EV.txt,"R4 commit log (commits of PR #1, #2 and #6)"
+08_After_Fixes/AF_12_PR8_full_diff.txt,(not included),full source-code diff (source code is not published; the files-changed screenshots are kept)
+08_After_Fixes/AF_15_PR14_full_diff.txt,(not included),full source-code diff (source code is not published; the files-changed screenshots are kept)
+08_After_Fixes/AF_31_PR19_full_diff.txt,(not included),full source-code diff (source code is not published; the files-changed screenshots are kept)
+08_After_Fixes/AF_73_PR8_full_diff_rebased.txt,(not included),full source-code diff (source code is not published; the files-changed screenshots are kept)
+08_After_Fixes/AF_85_PR22_full_diff.txt,(not included),full source-code diff (source code is not published; the files-changed screenshots are kept)
+01_SAST/SAST_CI_01_sonar-project.properties,(not included),code or config file (.properties); not evidence output
+01_SAST/SAST_CI_02_sonarqube.yml,(not included),code or config file (.yml); not evidence output
+05_PR_Reviews_Merges/PR1_DIFF_01_PR1_R4.diff,(not included),code or config file (.diff); not evidence output
+06_Members/R1_Minsandi/tools/R1_89_capture-blocks.ps1,(not included),code or config file (.ps1); not evidence output
+06_Members/R1_Minsandi/tools/R1_90_r1-tests.mjs,(not included),code or config file (.mjs); not evidence output
+06_Members/R1_Minsandi/tools/R1_91_r1_before_screens.cjs,(not included),code or config file (.cjs); not evidence output
+06_Members/R1_Minsandi/tools/R1_92_r1_tests.cjs,(not included),code or config file (.cjs); not evidence output
+06_Members/R1_Minsandi/tools/R1_93_run_and_capture.ps1,(not included),code or config file (.ps1); not evidence output
+06_Members/R3_Perera/pack/R3_66_r3-headers-check.mjs,(not included),code or config file (.mjs); not evidence output
+06_Members/R3_Perera/pack/R3_67_r3-phone-test.mjs,(not included),code or config file (.mjs); not evidence output
+R4_Evidence.zip/R4_Evidence/02_SAST_SonarQube/After/01_overview_quality_gate_passed.png,(not included),"identical to a file already in R4_Sansiluni (same content), not added again"
+R4_Evidence.zip/R4_Evidence/02_SAST_SonarQube/After/02_issues_list_S8786_zero.png,(not included),"identical to a file already in R4_Sansiluni (same content), not added again"
+R4_Evidence.zip/R4_Evidence/02_SAST_SonarQube/After/03_register_route_fixed_code.png,(not included),"identical to a file already in R4_Sansiluni (same content), not added again"
+R4_Evidence.zip/R4_Evidence/02_SAST_SonarQube/Before/01_overview_quality_gate_failed.png,(not included),"identical to a file already in R4_Sansiluni (same content), not added again"
+R4_Evidence.zip/R4_Evidence/02_SAST_SonarQube/Before/02_issues_list_S8786.png,(not included),"identical to a file already in R4_Sansiluni (same content), not added again"
+R4_Evidence.zip/R4_Evidence/02_SAST_SonarQube/Before/02b_issues_list_S8786_scrolled.png,(not included),"identical to a file already in R4_Sansiluni (same content), not added again"
+R4_Evidence.zip/R4_Evidence/02_SAST_SonarQube/Before/03_issue_detail_register_route.png,(not included),"identical to a file already in R4_Sansiluni (same content), not added again"
+R4_Evidence.zip/R4_Evidence/02_SAST_SonarQube/Before/03b_rule_description_S8786.png,(not included),"identical to a file already in R4_Sansiluni (same content), not added again"
+R4_Evidence.zip/R4_Evidence/04_Code_Changes/PR1_R4_secret_and_password_management.diff,(not included),"code diff, left out because the code repository is private"
+R4_Evidence.zip/R4_Evidence/04_Code_Changes/PR2_R4_redos_regex_and_seed_passwords.diff,(not included),"code diff, left out because the code repository is private"
+R4_Evidence.zip/R4_Evidence/04_Code_Changes/PR6_R4_no_login_codes_in_production_logs.diff,(not included),"code diff, left out because the code repository is private"
+R4_Evidence.zip/R4_Evidence/00_R4_Evidence_Index.html,(not included),HTML copy of the evidence index; the PDF is included

@@ -1,0 +1,24 @@
+PR #9 (R3) head e309401 - live tests against the production build (next start, port 3001, test database copy)
+Test data: guest bookings with country LK, valid future dates; test guest passwords are random per run and not printed
+
+--- Security headers (production build, next start) ---
+/home status / X-Frame / nosniff / Referrer                      200 | DENY | nosniff | strict-origin-when-cross-origin
+/home CSP has nonce / frame-ancestors none / object-src none     true | true | true
+/booking status / X-Frame / nosniff / Referrer                   200 | DENY | nosniff | strict-origin-when-cross-origin
+/booking CSP has nonce / frame-ancestors none / object-src none  true | true | true
+/booking/upload-receipt status / X-Frame / nosniff / Referrer    200 | DENY | nosniff | strict-origin-when-cross-origin
+/booking/upload-receipt CSP has nonce / frame-ancestors none / object-src none true | true | true
+--- Booking validation ---
+booking with check-out before check-in                           400
+booking with dates in the past                                   400
+booking with guests -5                                           400
+booking with guests 0                                            400
+booking with guests 999                                          400
+booking with payment method "free"                               400
+booking with bad email                                           400
+--- R2 receipt flow still works ---
+valid guest bank booking                                         200, receipt token returned: yes
+guest receipt: no token / other booking token / own token        [ 403, 403, 200 ]
+registered booking (guest1)                                      200, receipt token returned: no
+registered receipt: not logged in / guest2 / owner guest1        [ 403, 403, 200 ]
+receipts saved (guest, registered)                               2

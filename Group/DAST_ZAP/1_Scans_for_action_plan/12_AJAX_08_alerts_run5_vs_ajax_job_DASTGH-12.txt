@@ -1,0 +1,29 @@
+ZAP alerts: full scan run 5 (spider + active scan) vs AJAX spider job (passive only)
+
+Risk    ID     Alert                                                        Run 5    AJAX job
+------  -----  -----------------------------------------------------------  -------  --------
+High    43     Source Code Disclosure - File Inclusion                      1 URLs   -
+Medium  10038  Content Security Policy (CSP) Header Not Set                 1 URLs   1 URLs
+Medium  10055  CSP: style-src unsafe-inline                                 5 URLs   5 URLs
+Medium  10055  CSP: Wildcard Directive                                      5 URLs   5 URLs
+Medium  90003  Sub Resource Integrity Attribute Missing                     3 URLs   5 URLs
+Low     10044  Big Redirect Detected (Potential Sensitive Information Leak  2 URLs   2 URLs
+Low     10010  Cookie No HttpOnly Flag                                      5 URLs   5 URLs
+Low     90004  Cross-Origin-Embedder-Policy Header Missing or Invalid       4 URLs   4 URLs
+Low     90004  Cross-Origin-Opener-Policy Header Missing or Invalid         4 URLs   4 URLs
+Low     90004  Cross-Origin-Resource-Policy Header Missing or Invalid       4 URLs   4 URLs
+Low     10063  Permissions Policy Header Not Set                            5 URLs   5 URLs
+Low     10037  Server Leaks Information via "X-Powered-By" HTTP Response H  5 URLs   5 URLs
+Info    90027  Cookie Slack Detector                                        5 URLs   -
+Info    10024  Information Disclosure - Sensitive Information in URL        1 URLs   1 URLs
+Info    10109  Modern Web Application                                       5 URLs   5 URLs
+Info    10049  Non-Storable Content                                         5 URLs   5 URLs
+Info    10050  Retrieved from Cache                                         -        5 URLs
+Info    10112  Session Management Response Identified                       -        1 URLs
+Info    10104  User Agent Fuzzer                                            5 URLs   -
+
+Run 5: 17 alert types. AJAX spider job: 16 alert types.
+Only in the AJAX job (both Informational, no new row needed):
+  10050 Retrieved from Cache - only on the third-party widget site elfsightcdn.com, not on the app
+  10112 Session Management Response Identified - NextAuth cookie on /api/auth/session (information only)
+Only in run 5: alerts from active scan rules (43, 10104, 90027), which a passive-only job cannot raise.

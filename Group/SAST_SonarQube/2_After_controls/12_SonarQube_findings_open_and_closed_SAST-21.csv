@@ -1,0 +1,10 @@
+file,line,rule,status,resolution,severity,created,closed,message
+"lib/rate-limit.ts","","typescript:S2068","FIXED","FIXED","MEDIUM","2026-12-16","2026-12-16","Review this potentially hard-coded password."
+"lib/payhere.ts","16","typescript:S4790","OPEN","","HIGH","2026-12-15","","Make sure this weak hash algorithm is not used in a sensitive context here."
+"lib/payhere.ts","17","typescript:S4790","OPEN","","HIGH","2026-12-15","","Make sure this weak hash algorithm is not used in a sensitive context here."
+"app/api/bookings/route.ts","","typescript:S2245","FIXED","FIXED","MEDIUM","2026-12-10","2026-12-16","Make sure that using this pseudorandom number generator is safe here."
+"app/api/payments/payhere/checkout/route.ts","","typescript:S4790","FIXED","FIXED","HIGH","2026-12-10","2026-12-16","Make sure this weak hash algorithm is not used in a sensitive context here."
+"app/api/payments/payhere/checkout/route.ts","","typescript:S4790","FIXED","FIXED","HIGH","2026-12-10","2026-12-16","Make sure this weak hash algorithm is not used in a sensitive context here."
+"app/api/payments/payhere/notify/route.ts","","typescript:S4790","FIXED","FIXED","HIGH","2026-12-10","2026-12-16","Make sure this weak hash algorithm is not used in a sensitive context here."
+"app/api/payments/payhere/notify/route.ts","","typescript:S4790","FIXED","FIXED","HIGH","2026-12-10","2026-12-16","Make sure this weak hash algorithm is not used in a sensitive context here."
+"lib/admin-mfa.ts","","typescript:S2245","FIXED","FIXED","MEDIUM","2026-12-10","2026-12-16","Make sure that using this pseudorandom number generator is safe here."

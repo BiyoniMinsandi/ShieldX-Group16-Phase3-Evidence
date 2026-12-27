@@ -1,0 +1,80 @@
+================================================================================================
+BEFORE – baseline code   (commit d83c26a)
+R1-TC1  Lockout after 5 wrong logins
+Time     : 2026-12-16 11:33:31
+Requests : admin login, 5 wrong passwords, then the correct one
+Status   : wrong #1-#5 = 401; correct = 200 (accepted, MFA code sent)
+Requests : guest1 login, 5 wrong passwords, then the correct one
+Status   : wrong #1-#5 = 401; correct = 200 (logged in)
+RESULT   : NOT PROTECTED. Correct password still accepted after 5 failures (admin: yes, guest: yes).
+================================================================================================
+
+================================================================================================
+BEFORE – baseline code   (commit d83c26a)
+R1-TC2  IP limit, 20 requests per 15 minutes
+Time     : 2026-12-16 11:33:44
+Requests : 21 admin logins in a row, each for a different unknown email
+Status   : #1-#21 = 401
+Requests : 21 more, each with a different fake x-forwarded-for (203.0.113.1 to .21)
+Status   : #1-#21 = 401
+Audit log: 21 of the 21 fake addresses were saved as the real IP
+RESULT   : NOT PROTECTED. No request was blocked. Fake addresses were accepted. The audit log trusts them.
+================================================================================================
+
+================================================================================================
+BEFORE – baseline code   (commit d83c26a)
+R1-TC3  Code expiry and cancelling
+Time     : 2026-12-16 11:34:10
+Requests : admin login (correct password), 4 wrong MFA codes, then the real code (****)
+Status   : login = 200; wrong #1-#4 = 400; real code = 200 (still works)
+Expiry   : MFA code is valid for 10 minutes
+Requests : guest2 phone code, 4 wrong codes, then the real code (****)
+Status   : send = 200; wrong #1-#4 = 401; real code = 200 (still works)
+Expiry   : phone code is valid for 10 minutes
+RESULT   : NOT PROTECTED. After 4 wrong tries the real code still works for both; codes last 10 minutes / 10 minutes (limit: 5).
+================================================================================================
+
+================================================================================================
+BEFORE – baseline code   (commit d83c26a)
+R1-TC4  Code sending limit, 3 per hour
+Time     : 2026-12-16 11:34:19
+Requests : 4 phone codes for guest3 in a row
+Status   : #1-#4 = 200; codes created: 4
+Requests : admin login, then 4 MFA resends within a minute
+Status   : login = 200; resend #1-#4 = 429; codes created by resend: 0
+Requests : extra check, 4 new admin logins in a row (each one sends a code)
+Status   : #1-#4 = 200; codes created: 4
+RESULT   : NOT PROTECTED. Phone codes have no limit. Resend has a 60 s wait, but logging in again gets around it.
+================================================================================================
+
+================================================================================================
+BEFORE – baseline code   (commit d83c26a)
+R1-TC5  Same responses and registration limit
+Time     : 2026-12-16 11:34:27
+Requests : wrong-password login, registered vs unregistered email (admin, then guest x3 each)
+Status   : admin registered = 401 "Invalid email or password"
+           admin unregistered = 401 "Invalid email or password"
+           guest registered = 401 in 599 ms, unregistered = 401 in 165 ms (middle of 3)
+Requests : 21 registrations in a row, using guest1's email
+Status   : #1-#21 = 409
+           first reply: "Email already registered"
+RESULT   : NOT PROTECTED. Login replies are the same; registration reveals existing emails and has no limit.
+================================================================================================
+
+================================================================================================
+BEFORE – baseline code   (commit d83c26a)
+R1-TC6  Audit log
+Time     : 2026-12-16 11:34:35
+Requests : none. Reading AuditLog rows since 11:24:35 (last 10 minutes)
+Recorded : 67 rows
+           LOGIN_FAILED             admin            x11
+           LOGIN_FAILED             unknown emails   x43
+           MFA_CODE_SENT            admin            x8
+           MFA_FAILED               admin            x4
+           MFA_SUCCESS              admin            x1
+Missing  : guest wrong passwords, guest wrong phone codes, phone codes sent, registration attempts, lockouts, blocked requests
+Secrets  : no password or code found in these rows
+RESULT   : NOT PROTECTED. 6 of 6 event types are not recorded.
+================================================================================================
+
+Run finished 2026-12-16 11:34:38, took 67 s.

@@ -1,0 +1,48 @@
+R5   /   PostgreSQL 16   /   isolated after database   /   2026-12-15T15:19:16+00:00
+
+Browser booking after the two provider fixtures
+      reference      |  status   | paymentStatus | settled | confirmation |  amount  | payment_row 
+---------------------+-----------+---------------+---------+--------------+----------+-------------
+ WVB-2026-B3E83B1748 | CONFIRMED | PAID          | t       | t            | 16500.00 | PAID
+(1 row)
+
+
+Audit events for the same reference
+        action        |      outcome      | events 
+----------------------+-------------------+--------
+ PAYHERE_NOTIFICATION | pending_or_failed |      1
+ PAYHERE_NOTIFICATION | settled           |      1
+(2 rows)
+
+
+Cumulative verification runs, including repeated tests. These counts cover several independent synthetic orders.
+         action         | events 
+------------------------+--------
+ BOOKING_ACCESS_ALLOWED |     22
+ BOOKING_ACCESS_DENIED  |     25
+ BOOKING_ADJUST_ALLOWED |     12
+ BOOKING_ADJUST_DENIED  |      3
+ BOOKING_CANCEL         |      3
+ BOOKING_EXPORT_ALLOWED |      3
+ BOOKING_EXPORT_DENIED  |     11
+ BOOKING_READ_ALLOWED   |      3
+ BOOKING_READ_DENIED    |      9
+ PAYHERE_NOTIFICATION   |     64
+(10 rows)
+
+       reason        | resolved | count 
+---------------------+----------+-------
+ chargeback_review   | f        |     3
+ conflicting_payment | f        |     3
+ ineligible_booking  | f        |     6
+ order_mismatch      | f        |     6
+ provider_unverified | t        |     3
+(5 rows)
+
+       indexname       
+-----------------------
+ Payment_pkey
+ Payment_bookingId_key
+ Payment_payhereId_key
+(3 rows)
+

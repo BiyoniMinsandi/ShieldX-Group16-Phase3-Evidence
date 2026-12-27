@@ -1,0 +1,29 @@
+ZAP after fixes (main 8bb86d7, 26 Dec) vs final scans before fixes (run 5 e41ce13 / AJAX job, 23 Dec)
+Full scan 51990741041 (active scan 100%, 23,321 requests) | AJAX 51990755603 (passive, 0 records left)
+
+ID       ZAP alert                                   Before (full/AJAX)  After (full/AJAX)  Result
+DAST-04  10063 Permissions-Policy not set            5 / 5               0 / 0 *            GONE  (* AJAX: 1 on elfsightcdn.com, 3rd party)
+DAST-05  90004 COOP missing                          4 / 4               0 / 0              GONE
+DAST-05  90004 CORP missing                          4 / 4               0 / 0              GONE
+DAST-05  90004 COEP missing                          4 / 4               5 / 5              REMAINS (planned: require-corp breaks Maps/Cloudinary)
+DAST-06  10037 X-Powered-By leak                     5 / 5               0 / 0              GONE
+DAST-14  10055 CSP wildcard (worker-src)             5 / 5               0 / 0              GONE
+DAST-16  10038 CSP not set (/api/auth)               1 / 1               0 / 0              GONE
+DAST-17  10024 Sensitive info in URL (contact GET)   1 / 1               0 / 0              GONE
+DAST-07  90003 SRI missing (elfsight preload)        3 / 5               3 / 5              REMAINS (Accepted)
+DAST-08  10010 Cookie no HttpOnly (nc_*)             5 / 5               5 / 5              REMAINS (Accepted)
+DAST-09  10044 Big redirect on /                     2 / 2               2 / 2              REMAINS (Accepted)
+DAST-15  10055 CSP style-src unsafe-inline           5 / 5               4 / 4              REMAINS (Accepted)
+DAST-13  43 Source code disclosure (/_next/image)    1 / -               1 / -              REMAINS (Closed, false positive)
+DAST-12  Info: 10049, 10109, 10104, 90027, 10112     same                same               REMAINS (Accepted, info only)
+
+NEW      10202 Absence of Anti-CSRF Tokens (/contact) 0 / 0              2 / 2              NEW (Medium) -> NEW-04
+NEW      20012 Anti-CSRF Tokens Check (/contact)      0 / -              2 / -              NEW (Medium) -> NEW-04
+NEW      10058 GET for POST (/contact)                0 / -              1 / -              NEW (Info)   -> NEW-04
+
+API active scan: re-run 52000065983 on 8bb86d7 (skip_rules=40026; 72 rules complete, 3 skipped as before; 100%, 7,601 requests)
+vs API scan pass 2 51419368299 on e41ce13 (23 Dec). Before 0/0/2/5 (H/M/L/I) -> after 0/0/1/5.
+DAST-05  90004 CORP missing on 5 /api responses      5                   0                  GONE
+DAST-08  10010 Cookie no HttpOnly (/?_rsc)           2                   2                  REMAINS (Accepted)
+DAST-12  Info: 10049 x2, 10104, 10112, 90027         same                same               REMAINS (Accepted, info only)
+No new alerts.

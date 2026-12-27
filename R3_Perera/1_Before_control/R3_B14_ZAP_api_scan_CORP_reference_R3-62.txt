@@ -1,0 +1,14 @@
+R3 reference - ZAP active scan of the API URLs (pass 2, run 51419368299, 24 Dec 2026, app commit e41ce13)
+
+Alert 90004 "Cross-Origin-Resource-Policy Header Missing or Invalid" (Low, CWE-693) on 5 API responses:
+  GET  /api/auth/session
+  GET  /api/exchange-rates
+  GET  /api/pricing-settings
+  GET  /api/rooms
+  POST /api/rooms/availability
+
+Row AP-46 now says: add COOP and CORP, including on /api responses.
+next.config.mjs headers() uses source '/:path*', which includes /api, so adding
+Cross-Origin-Resource-Policy: same-origin there (FIX3) covers these responses too.
+Check after the fix: node r3-headers-check.mjs  -> CORP same-origin on /api/rooms and /api/auth/session.
+No other R3 row changed. Medium or High alerts on the API URLs: none.

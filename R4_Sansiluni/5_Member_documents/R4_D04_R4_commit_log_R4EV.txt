@@ -1,0 +1,14 @@
+c80d121  2026-12-16  Suweka Sansiluni
+    R4: do not log login codes in production (CWE-532)
+11c1a8a  2026-12-15  Suweka Sansiluni
+    R4: remove hardcoded admin password hashes from seed (CWE-798, CWE-521)
+96b1264  2026-12-15  Suweka Sansiluni
+    R4: update next-auth to 4.24.15 and remove unused @auth/prisma-adapter (SCA)
+64769f5  2026-12-15  Suweka Sansiluni
+    R4: use safe email check in public newsletter route too (S8786)
+1b546be  2026-12-15  Suweka Sansiluni
+    R4: fix ReDoS-prone email regex (SonarQube S8786)
+38bee72  2026-12-14  Suweka Sansiluni
+    R4: update register password placeholder to match new policy
+8ccc24a  2026-12-14  Suweka Sansiluni
+    R4: secret and password management (A04, A07)

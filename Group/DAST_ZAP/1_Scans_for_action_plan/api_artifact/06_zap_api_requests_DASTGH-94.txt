@@ -1,0 +1,22 @@
+GET /api/auth/session -> 200
+GET /api/exchange-rates -> 200
+GET /api/pricing-settings -> 200
+GET /api/rooms -> 200
+POST /api/rooms/availability -> 200  body: {"roomSlugs": ["deluxe-room", "family-room"]}
+POST /api/chatbot -> 503  body: {"messages": [{"role": "user", "content": "What time is check-in?"}]}  ({"error":"Chatbot is not configured yet. Add GEMINI_API_KEY to .env to enable it."})
+GET /?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+GET /about?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+GET /booking?_rsc=7d3ea (header RSC: 1) -> 200 text/x-component
+GET /booking?room=deluxe-room&guests=2&_rsc=17khw (header RSC: 1) -> 200 text/x-component
+GET /contact?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+GET /gallery?_rsc=145jg (header RSC: 1) -> 200 text/x-component
+GET /home?_rsc=mfjw8 (header RSC: 1) -> 200 text/x-component
+GET /privacy?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+GET /refund-policy?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+GET /rooms/deluxe-room?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+GET /rooms/family-room?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+GET /rooms/junior-suite?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+GET /rooms/premium-suite?_rsc=mxmij (header RSC: 1) -> 200 text/x-component
+GET /rooms?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+GET /services?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+GET /terms?_rsc=swdbj (header RSC: 1) -> 200 text/x-component

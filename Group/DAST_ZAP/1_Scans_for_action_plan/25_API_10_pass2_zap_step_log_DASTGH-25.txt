@@ -1,0 +1,41 @@
+ZAP API active scan, PASS 2 - job log, ZAP step (run 51419368299, 24 Dec 2026, 01:00 Sri Lanka time). Secrets masked by GitHub (***).
+App commit scanned: e41ce13 (same as run 5); workflow commit 38b413a (PR #18). Same URLs and request bodies as pass 1.
+
+19:33:31 Rules turned off: '40026' | active scan cap: 120 min
+19:34:31 Active scan rules turned off for this pass: 40026
+19:34:31 Active scan rules enabled: 75 | cap 120 min
+19:34:32 Sent GET /api/auth/session -> 200
+19:34:32 Sent GET /api/exchange-rates -> 200
+19:34:32 Sent GET /api/pricing-settings -> 200
+19:34:32 Sent GET /api/rooms -> 200
+19:34:32 Sent POST /api/rooms/availability -> 200  body: {"roomSlugs": ["deluxe-room", "family-room"]}
+19:34:32 Sent POST /api/chatbot -> 503  body: {"messages": [{"role": "user", "content": "What time is check-in?"}]}  ({"error":"Chatbot is not configured yet. Add GEMINI_API_KEY to .env to enable it."})
+19:34:32 Sent GET /?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+19:34:32 Sent GET /about?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+19:34:32 Sent GET /booking?_rsc=7d3ea (header RSC: 1) -> 200 text/x-component
+19:34:32 Sent GET /booking?room=deluxe-room&guests=2&_rsc=17khw (header RSC: 1) -> 200 text/x-component
+19:34:32 Sent GET /contact?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+19:34:32 Sent GET /gallery?_rsc=145jg (header RSC: 1) -> 200 text/x-component
+19:34:32 Sent GET /home?_rsc=mfjw8 (header RSC: 1) -> 200 text/x-component
+19:34:32 Sent GET /privacy?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+19:34:32 Sent GET /refund-policy?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+19:34:33 Sent GET /rooms/deluxe-room?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+19:34:33 Sent GET /rooms/family-room?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+19:34:33 Sent GET /rooms/junior-suite?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+19:34:33 Sent GET /rooms/premium-suite?_rsc=mxmij (header RSC: 1) -> 200 text/x-component
+19:34:33 Sent GET /rooms?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+19:34:33 Sent GET /services?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+19:34:33 Sent GET /terms?_rsc=swdbj (header RSC: 1) -> 200 text/x-component
+19:34:38 URLs in ZAP's site tree before the active scan: 26
+19:34:38 Active scan 0 started (default policy, recurse over the site tree)
+19:37:38 Active scan finished: state FINISHED, progress 100%, 7604 requests, 180 s
+19:37:39 === ZAP alert summary (final): 7 alert types ===
+19:37:39   Low           10010  Cookie No HttpOnly Flag (2 URLs)
+19:37:39   Low           90004  Cross-Origin-Resource-Policy Header Missing or Invalid (5 URLs)
+19:37:39   Informational 90027  Cookie Slack Detector (5 URLs)
+19:37:39   Informational 10049  Non-Storable Content (5 URLs)
+19:37:39   Informational 10112  Session Management Response Identified (2 URLs)
+19:37:39   Informational 10049  Storable and Cacheable Content (4 URLs)
+19:37:39   Informational 10104  User Agent Fuzzer (5 URLs)
+Medium: 0. High: 0.
+Lowest available RAM during the scan: 5782 MB; disk free at the end: 25.2 GB; swap not used.

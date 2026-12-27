@@ -1,0 +1,54 @@
+{
+  "revision": "Source 09d416550a46",
+  "time": "2026-12-15T15:13:12+00:00",
+  "1": {
+    "result": "Pass",
+    "ms": 74.4142,
+    "note": "Missing, altered, expired, wrong-reservation and wrong-scope access returned HTTP 403. Matching checkout returned HTTP 200 with LKR 2,000.00 and Cache-Control private, no-store."
+  },
+  "2": {
+    "result": "Pass",
+    "ms": 54.2256,
+    "note": "Booking history and CSV export returned 401 for guests, 200 for an active manager and 401 after deactivation. Both permission checks denied a synthetic unprivileged role."
+  },
+  "3": {
+    "result": "Pass",
+    "ms": 35.9672,
+    "note": "Missing checksum, unexpected merchant, and invalid checksum each returned HTTP 400. Payment rows created: 0. The audit log recorded a rejected event."
+  },
+  "4": {
+    "result": "Pass",
+    "ms": 119.3468,
+    "note": "Unknown order, mismatched amount, currency, method, room or provider ID created no settlement. Reconciliation records were present."
+  },
+  "8": {
+    "result": "Pass",
+    "ms": 17.0668,
+    "note": "A bounded oversized request returned HTTP 400. A simulated provider timeout returned HTTP 503, kept settledAt empty and created a provider_unverified reconciliation record."
+  },
+  "9": {
+    "result": "Pass",
+    "ms": 21.7809,
+    "note": "The authorized endpoint read pending from the database, then failed after the provider failure fixture. A separate post-settlement assertion verifies confirmed. The browser comparison is attached."
+  },
+  "5": {
+    "result": "Pass",
+    "ms": 151.4008,
+    "note": "Two concurrent notifications and a repeated notification left one payment and two PAID room bookings. Reusing that payment ID for a second order did not create a payment."
+  },
+  "6": {
+    "result": "Pass",
+    "ms": 122.5027,
+    "note": "Delayed failed and pending events preserved confirmation. Cancelled and chargeback events were queued for review. One authorized refund updated both rooms. A subsequent retry preserved REFUNDED."
+  },
+  "7": {
+    "result": "Pass",
+    "ms": 82.9599,
+    "note": "Staff received a review alert. Settlement and access decisions were recorded. Guest audit access returned 401. Inspected logs excluded the secret, token, payment ID and guest email."
+  },
+  "10": {
+    "result": "Pass",
+    "ms": 6.4007,
+    "note": "The supplied untrusted delivery destination received no calls. The configured Resend fixture accepted one confirmation key, the intended synthetic recipient, and escaped guest display text."
+  }
+}

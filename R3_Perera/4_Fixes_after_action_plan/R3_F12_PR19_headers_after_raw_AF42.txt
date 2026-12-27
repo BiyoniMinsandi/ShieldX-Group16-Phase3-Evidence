@@ -1,0 +1,26 @@
+[AFTER] / -> HTTP/1.1 307 Temporary Redirect
+    Permissions-Policy:           camera=(), microphone=(), geolocation=(), payment=(), usb=()
+    Cross-Origin-Opener-Policy:   same-origin
+    Cross-Origin-Resource-Policy: same-origin
+    X-Powered-By:                 
+    CSP present, worker-src: (none), default-src: default-src 'self'
+[AFTER] /contact -> HTTP/1.1 200 OK
+    Permissions-Policy:           camera=(), microphone=(), geolocation=(), payment=(), usb=()
+    Cross-Origin-Opener-Policy:   same-origin
+    Cross-Origin-Resource-Policy: same-origin
+    X-Powered-By:                 
+    CSP present, worker-src: (none), default-src: default-src 'self'
+[AFTER] /api/contact (GET) -> HTTP/1.1 405 Method Not Allowed
+    Permissions-Policy:           camera=(), microphone=(), geolocation=(), payment=(), usb=()
+    Cross-Origin-Opener-Policy:   same-origin
+    Cross-Origin-Resource-Policy: same-origin
+    X-Powered-By:                 
+    CSP: (no Content-Security-Policy header)
+[AFTER] /api/contact (POST {}) -> HTTP/1.1 400 Bad Request
+    Permissions-Policy:           camera=(), microphone=(), geolocation=(), payment=(), usb=()
+    Cross-Origin-Opener-Policy:   same-origin
+    Cross-Origin-Resource-Policy: same-origin
+    X-Powered-By:                 
+    CSP: (no Content-Security-Policy header)
+[AFTER] /contact form tag: <form class="space-y-4">
+[AFTER] contact form method: '(no method attribute -> browser default GET without JavaScript)'

@@ -1,0 +1,18 @@
+ZAP workflow run 1 (51331169129, commit 1124e05) - failed in setup, before ZAP started
+Step 7 'Create tables and test data' (gh run view --log-failed, excerpt):
+
+Prisma schema loaded from prisma/schema.prisma
+Prisma schema loaded from prisma/schema.prisma
+No pending migrations to apply.
+Seeding rooms...
+PrismaClientInitializationError: 
+Invalid `prisma.room.findFirst()` invocation in
+/home/runner/work/white-vintage-bungalow-shieldx-group16/white-vintage-bungalow-shieldx-group16/prisma/seed-rooms.cjs:30:40
+  28   console.log('Seeding rooms...');
+error: Environment variable not found: DATABASE_URL.
+  -->  schema.prisma:3
+ 3 |   url      = env("DATABASE_URL")
+    at async main (/home/runner/work/white-vintage-bungalow-shieldx-group16/white-vintage-bungalow-shieldx-group16/prisma/seed-rooms.cjs:30:22) {
+
+Cause: seed scripts run with plain node, which does not read .env.
+Fix: PR #11 also writes the test-only DATABASE_URL to $GITHUB_ENV.

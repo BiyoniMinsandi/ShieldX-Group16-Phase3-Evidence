@@ -1,0 +1,22 @@
+PR #9 (R3) head e309401 - type check and unit tests
+
+== npx tsc --noEmit
+tsc: 0 errors
+== tests/r3-output-encoding.test.ts
+# tests 5
+# pass 5
+# fail 0
+== tests/r3-email-output-encoding.test.ts
+# tests 13
+# pass 13
+# fail 0
+== tests/r3-newsletter-sanitization.test.ts
+# tests 15
+# pass 15
+# fail 0
+== tests/r2-confirmation.test.mjs
+# tests 7
+# pass 7
+# fail 0
+
+R5 PayHere tests (tests/r5-payhere.test.ts): 10/10 on the same commit on 18 Dec (needs its own r5_ database; not repeated)

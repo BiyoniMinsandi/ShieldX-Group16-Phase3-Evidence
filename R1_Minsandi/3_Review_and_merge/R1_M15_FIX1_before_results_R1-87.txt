@@ -1,0 +1,63 @@
+================================================================================================
+BEFORE THE FIX – main after PR #4   (commit c2ae061)
+R1-FIX1  Password hash written in the code (SonarQube: potentially hard-coded password)
+Check    : search app, lib and prisma for a bcrypt hash
+Found    : lib/rate-limit.ts:39:export const DUMMY_PASSWORD_HASH = '$2b$12$****
+RESULT   : A hash is written in the code.
+================================================================================================
+
+================================================================================================
+BEFORE THE FIX – main after PR #4   (commit c2ae061)
+R1-TC1  Lockout after 5 wrong logins
+Time     : 2026-12-16 13:47:25
+Setup    : local attempt counters cleared, so this test starts from zero
+Requests : admin login, 5 wrong passwords, then the correct one
+Status   : wrong #1-#5 = 401; correct = 429 (refused)
+Requests : guest1 login, 5 wrong passwords, then the correct one
+Status   : wrong #1-#5 = 401; correct = 429 (refused)
+RESULT   : PROTECTED. Both accounts are locked after 5 failures.
+================================================================================================
+
+================================================================================================
+BEFORE THE FIX – main after PR #4   (commit c2ae061)
+R1-TIMING  Guest login time, registered vs unregistered email
+Time     : 2026-12-16 13:47:46
+Setup    : local attempt counters cleared, so this test starts from zero
+Requests : 9 wrong-password logins for registered guests and 9 for unknown emails, in turns
+Status   : all replies = 401
+Time     : registered   = 880 ms (middle of 9, range 785-1219 ms)
+           unregistered = 855 ms (middle of 9, range 763-1839 ms)
+Before   : registered = 599 ms, unregistered = 165 ms (R1-TC5, BEFORE run)
+RESULT   : PROTECTED. The difference is now 25 ms (before: 434 ms).
+================================================================================================
+
+================================================================================================
+BEFORE THE FIX – main after PR #4   (commit c2ae061)
+R1-ADMINTIME  Admin login time, registered vs unregistered email
+Time     : 2026-12-16 13:48:04
+Setup    : local attempt counters cleared, so this test starts from zero
+Requests : 12 wrong-password logins for the admin and 12 for an unknown email, in turns
+NOTE     : the local counters are cleared after every 4 pairs, so the lockout does not stop the timing
+Status   : all replies = 401
+Time     : registered = 746 ms, unregistered = 745 ms (middle of 12)
+RESULT   : PROTECTED. The difference is 1 ms.
+================================================================================================
+
+================================================================================================
+BEFORE THE FIX – main after PR #4   (commit c2ae061)
+R1-TC7  Genuine users can still log in, also after a lock ends
+Time     : 2026-12-16 13:48:23
+Setup    : local attempt counters cleared, so this test starts from zero
+Requests : normal logins. Guest1 makes one typing mistake first
+Status   : guest wrong = 401, correct = 200 (logged in); admin password = 200, real code = 200 (logged in)
+Requests : 5 wrong passwords for each account, then the correct one
+Status   : guest wrong #1-#5 = 401, correct = 429; admin wrong #1-#5 = 401, correct = 429
+Lock     : set by the app to end in 15 min (guest) and 15 min (admin)
+NOTE     : LOCK SHORTENED FOR THIS TEST. The end time of these two locks was changed in the
+           local database to 10 seconds from now. The app code and its 15 minutes are unchanged.
+Status   : before the end = 429; after the end: guest = 200 (logged in), admin = 200 then 200 (logged in)
+RESULT   : PASS. Normal logins work, and work again by themselves when the lock ends.
+================================================================================================
+
+Run finished 2026-12-16 13:48:56, took 91 s.
+Local attempt counters cleared at the end, so normal logins work.

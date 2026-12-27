@@ -1,0 +1,17 @@
+Final SonarQube scan of main 8bb86d7 - skipped (27 Dec 2026)
+Needs >= 2.5 GB free RAM. Only the sonarqube container (about 2.1 GB inside Docker) and the self-hosted runner were started.
+Free RAM checked every 10 minutes:
+03:36 check 0 free 0.6 GB
+03:46 check 1 free 0.49 GB
+03:56 check 2 free 0.94 GB
+04:06 check 3 free 0.62 GB
+04:16 check 4 free 0.7 GB
+04:26 check 5 free 0.78 GB
+04:36 check 6 free 0.69 GB
+04:46 check 7 free 0.56 GB
+04:56 check 8 free 1.03 GB
+05:06 check 9 free 0.77 GB
+05:16 check 10 free 0.67 GB
+05:26 check 11 free 0.5 GB
+05:36 check 12 free 0.71 GB
+Result: never reached 2.5 GB in 2 hours; scan not started; sonarqube container stopped.

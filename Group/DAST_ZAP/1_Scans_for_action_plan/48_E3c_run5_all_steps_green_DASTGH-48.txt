@@ -1,0 +1,20 @@
+ZAP run 5 (run 51363146326, commit e41ce13) - Success, total duration 49m 25s (job 49m 14s)
+
+  1   Set up job                           success  15:01:39-15:01:40 UTC  0m 01s
+  2   Initialize containers                success  15:01:40-15:01:58 UTC  0m 18s
+  3   Free disk space on the runner        success  15:01:58-15:03:50 UTC  1m 52s
+  4   Add swap and show memory             success  15:03:50-15:03:50 UTC  0m 00s
+  5   Check out code                       success  15:03:50-15:03:51 UTC  0m 01s
+  6   Set up Node.js                       success  15:03:51-15:03:55 UTC  0m 04s
+  7   Install dependencies                 success  15:03:55-15:04:34 UTC  0m 39s
+  8   Write test-only .env                 success  15:04:34-15:04:34 UTC  0m 00s
+  9   Create tables and test data          success  15:04:34-15:04:42 UTC  0m 08s
+  10  Build the app (production)           success  15:04:42-15:05:41 UTC  0m 59s
+  11  Start the app and wait for /home     success  15:05:41-15:05:47 UTC  0m 06s
+  12  Start disk usage log                 success  15:05:47-15:05:47 UTC  0m 00s
+  13  ZAP full scan                        success  15:05:47-15:50:44 UTC  44m 57s
+  14  Upload ZAP reports                   success  15:50:44-15:50:46 UTC  0m 02s
+  26  Post Set up Node.js                  success  15:50:46-15:50:50 UTC  0m 04s
+  27  Post Check out code                  success  15:50:50-15:50:50 UTC  0m 00s
+  28  Stop containers                      success  15:50:50-15:50:51 UTC  0m 01s
+  29  Complete job                         success  15:50:51-15:50:51 UTC  0m 00s

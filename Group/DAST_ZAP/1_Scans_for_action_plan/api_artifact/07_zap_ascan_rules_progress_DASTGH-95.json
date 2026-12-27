@@ -1,0 +1,853 @@
+{
+  "scan": {
+    "reqCount": "76926",
+    "alertCount": "0",
+    "progress": "25",
+    "newAlertCount": "0",
+    "id": "0",
+    "state": "FINISHED"
+  },
+  "progress": [
+    "http://localhost:3000",
+    {
+      "HostProcess": [
+        {
+          "Plugin": [
+            "Path Traversal",
+            "6",
+            "release",
+            "Complete",
+            "4169",
+            "387",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Remote File Inclusion",
+            "7",
+            "release",
+            "Complete",
+            "2443",
+            "220",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Source Code Disclosure - /WEB-INF Folder",
+            "10045",
+            "release",
+            "Complete",
+            "1677",
+            "135",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Remote Code Execution - Shell Shock",
+            "10048",
+            "release",
+            "Complete",
+            "3131",
+            "44",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Heartbleed OpenSSL Vulnerability",
+            "20015",
+            "release",
+            "Complete",
+            "7",
+            "1",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Source Code Disclosure - CVE-2012-1823",
+            "20017",
+            "release",
+            "Complete",
+            "2569",
+            "23",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Remote Code Execution - CVE-2012-1823",
+            "20018",
+            "release",
+            "Complete",
+            "2567",
+            "52",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "External Redirect",
+            "20019",
+            "release",
+            "Complete",
+            "2378",
+            "198",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Server Side Include",
+            "40009",
+            "release",
+            "Complete",
+            "1956",
+            "88",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Cross Site Scripting (Reflected)",
+            "40012",
+            "release",
+            "Complete",
+            "2122",
+            "104",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Cross Site Scripting (Persistent) - Prime",
+            "40016",
+            "release",
+            "Complete",
+            "1489",
+            "22",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Cross Site Scripting (Persistent) - Spider",
+            "40017",
+            "release",
+            "Complete",
+            "2086",
+            "26",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Cross Site Scripting (Persistent)",
+            "40014",
+            "release",
+            "Complete",
+            "1069",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "SQL Injection",
+            "40018",
+            "release",
+            "Complete",
+            "4768",
+            "486",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "SQL Injection - MySQL (Time Based)",
+            "40019",
+            "release",
+            "Complete",
+            "2347",
+            "220",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "SQL Injection - Hypersonic SQL (Time Based)",
+            "40020",
+            "release",
+            "Complete",
+            "2130",
+            "220",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "SQL Injection - Oracle (Time Based)",
+            "40021",
+            "release",
+            "Complete",
+            "2323",
+            "110",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "SQL Injection - PostgreSQL (Time Based)",
+            "40022",
+            "release",
+            "Complete",
+            "2305",
+            "110",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Cross Site Scripting (DOM Based)",
+            "40026",
+            "release",
+            "Complete",
+            "3560064",
+            "74407",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "SQL Injection - MsSQL (Time Based)",
+            "40027",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Log4Shell",
+            "40043",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Spring4Shell",
+            "40045",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Remote Code Execution (React2Shell)",
+            "40048",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Server Side Code Injection",
+            "90019",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Remote OS Command Injection",
+            "90020",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "XPath Injection",
+            "90021",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "XML External Entity Attack",
+            "90023",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Generic Padding Oracle",
+            "90024",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Cloud Metadata Potentially Exposed",
+            "90034",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Server Side Template Injection",
+            "90035",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Server Side Template Injection (Blind)",
+            "90036",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Remote OS Command Injection (Time Based)",
+            "90037",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Directory Browsing",
+            "0",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "HTTP Only Site",
+            "10106",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Buffer Overflow",
+            "30001",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Format String Error",
+            "30002",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "CRLF Injection",
+            "40003",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Parameter Tampering",
+            "40008",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "ELMAH Information Leak",
+            "40028",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Trace.axd Information Leak",
+            "40029",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            ".htaccess Information Leak",
+            "40032",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            ".env Information Leak",
+            "40034",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Hidden File Finder",
+            "40035",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Spring Actuator Information Leak",
+            "40042",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Exponential Entity Expansion (Billion Laughs Attack)",
+            "40044",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "XSLT Injection",
+            "90017",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "HTTPS Content Available via HTTP",
+            "10047",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "GET for POST",
+            "10058",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "User Agent Fuzzer",
+            "10104",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Script Active Scan Rules",
+            "50000",
+            "release",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Source Code Disclosure - Git",
+            "41",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Source Code Disclosure - File Inclusion",
+            "43",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Httpoxy - Proxy Header Misuse",
+            "10107",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Cross-Domain Misconfiguration",
+            "20016",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Session Fixation",
+            "40013",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Out of Band XSS",
+            "40031",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "NoSQL Injection - MongoDB",
+            "40033",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Server Side Request Forgery",
+            "40046",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Text4shell (CVE-2022-42889)",
+            "40047",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Expression Language Injection",
+            "90025",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "SOAP Action Spoofing",
+            "90026",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "SOAP XML Injection",
+            "90029",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "NoSQL Injection - MongoDB (Time Based)",
+            "90039",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Source Code Disclosure - SVN",
+            "42",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Relative Path Confusion",
+            "10051",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Backup File Disclosure",
+            "10095",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Anti-CSRF Tokens Check",
+            "20012",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Integer Overflow Error",
+            "30003",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Proxy Disclosure",
+            "40025",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Bypassing 403",
+            "40038",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "CORS Header",
+            "40040",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Insecure HTTP Method",
+            "90028",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "HTTP Parameter Pollution",
+            "20014",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Possible Username Enumeration",
+            "40023",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Cookie Slack Detector",
+            "90027",
+            "beta",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Plugin": [
+            "Swagger UI Secret & Vulnerability Detector",
+            "100043",
+            "alpha",
+            "Skipped",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    }
+  ]
+}

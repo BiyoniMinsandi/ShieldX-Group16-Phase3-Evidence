@@ -1,0 +1,40 @@
+R2 EVIDENCE CHECKLIST - Sandanima H.A.E. (225099U)
+Branch: r2-fixes    PR title: "R2: fixes from action plan"    DO NOT MERGE
+Take the screenshots in this order. Use these exact names. Put them all in one
+folder called R2_Fix_Evidence, zip it, and send the zip to the leader.
+Never show passwords, tokens, .env values or login codes in any screenshot.
+
+--- SETUP ---
+git checkout main ; git pull ; npm install ; npx prisma generate ;
+npx prisma migrate deploy ; git checkout -b r2-fixes ; npm run dev
+
+--- FIX1: Number.NaN (AP-07, SonarQube S7773) ---
+BEFORE (take before changing any code)
+ (SonarQube issue: see R2_S7773_SonarQube_issue.txt - the leader takes the SonarQube screenshots)
+ [ ] 1. R2_FIX1_before_code.png          route.ts line 35 showing new Date(NaN)
+AFTER
+ [ ] 2. R2_FIX1_after_code.png           line 35 showing new Date(Number.NaN)
+ [ ] 3. R2_FIX1_after_tests.png          npx tsc --noEmit (0 errors) and
+                                          node --test tests/r2-confirmation.test.mjs (7/7 pass)
+ Commit: git commit -m "R2: use Number.NaN in receipt upload route (SonarQube S7773)"
+
+--- FIX2: length limits (AP-18, CWE-20) ---
+BEFORE (take before changing any code)
+ [ ] 4. R2_FIX2_before_long_ref_accepted.png  101-character reference accepted (Network: 200)
+ [ ] 5. R2_FIX2_before_db_long_ref.png        Prisma Studio, BankTransferReceipt row with the long reference
+AFTER
+ [ ] 6. R2_FIX2_after_code.png                new MAX_REF_LENGTH / MAX_NOTES_LENGTH check (route.ts lines 39-48)
+ [ ] 7. R2_FIX2_after_long_ref_rejected.png   101-character reference refused (Network: 400)
+ [ ] 8. R2_FIX2_after_long_notes_rejected.png 1001-character notes refused (Network: 400)
+ [ ] 9. R2_FIX2_after_normal_accepted.png    normal reference (e.g. TX12345) accepted (200)
+ [ ] 10. R2_FIX2_after_tests.png              tsc 0 errors and r2-confirmation tests 7/7
+ Commit: git commit -m "R2: limit transaction reference and notes length on the server (CWE-20)"
+
+--- PULL REQUEST ---
+ [ ] 11. R2_FIX_PR_opened.png   PR "R2: fixes from action plan" from r2-fixes to main,
+                                listing FIX1 (AP-07) and FIX2 (AP-18), reviewer BiyoniMinsandi.
+                                DO NOT MERGE.
+
+--- TAKEN BY THE LEADER AFTER MERGE (not you) ---
+     R2_FIX1_before_sonar_issue.png   S7773 issue open (before)
+     R2_FIX1_after_sonar_closed.png   S7773 issue Closed after the SonarQube scan of main

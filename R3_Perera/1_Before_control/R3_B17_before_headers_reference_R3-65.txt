@@ -1,0 +1,35 @@
+R3 'before' reference - security headers on current main (leader's check, 23 Dec)
+Your own before screenshots must come from YOUR laptop, before you change code.
+
+/home  (HTTP 200)
+  x-powered-by                   Next.js
+  permissions-policy             (not set)
+  cross-origin-opener-policy     (not set)
+  cross-origin-resource-policy   (not set)
+  cross-origin-embedder-policy   (not set)
+  x-frame-options                DENY
+  x-content-type-options         nosniff
+  referrer-policy                strict-origin-when-cross-origin
+  content-security-policy        set (frame-ancestors none: true)
+
+/booking  (HTTP 200)
+  x-powered-by                   Next.js
+  permissions-policy             (not set)
+  cross-origin-opener-policy     (not set)
+  cross-origin-resource-policy   (not set)
+  cross-origin-embedder-policy   (not set)
+  x-frame-options                DENY
+  x-content-type-options         nosniff
+  referrer-policy                strict-origin-when-cross-origin
+  content-security-policy        set (frame-ancestors none: true)
+
+/contact  (HTTP 200)
+  x-powered-by                   Next.js
+  permissions-policy             (not set)
+  cross-origin-opener-policy     (not set)
+  cross-origin-resource-policy   (not set)
+  cross-origin-embedder-policy   (not set)
+  x-frame-options                DENY
+  x-content-type-options         nosniff
+  referrer-policy                strict-origin-when-cross-origin
+  content-security-policy        set (frame-ancestors none: true)

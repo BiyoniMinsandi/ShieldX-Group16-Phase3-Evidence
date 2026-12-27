@@ -1,0 +1,63 @@
+current_database |        current_timestamp         
+------------------+----------------------------------
+ r5_ui_after      | 2026-12-15 21:55:36.923975+05:30
+(1 row)
+
+     bookingNumber      |  status   | paymentStatus | totalAmount | payment_amount | payment_state 
+------------------------+-----------+---------------+-------------+----------------+---------------
+ WVB-2026-0AA29BAE90    | CANCELLED | REFUNDED      |     1000.00 |        2000.00 | REFUNDED
+ WVB-2026-0AA29BAE90-R2 | CANCELLED | REFUNDED      |     1000.00 |                | 
+ WVB-2026-C683EA1B51    | CANCELLED | PENDING       |     1000.00 |                | 
+ WVB-2026-C683EA1B51-R2 | CANCELLED | PENDING       |     1000.00 |                | 
+ WVB-2026-D35BAD922B    | CONFIRMED | PAID          |    16500.00 |       16500.00 | PAID
+(5 rows)
+
+         action         | count 
+------------------------+-------
+ BOOKING_EXPORT_ALLOWED |     1
+ BOOKING_EXPORT_DENIED  |     4
+ PAYHERE_NOTIFICATION   |    26
+(3 rows)
+
+       indexname       
+-----------------------
+ Payment_bookingId_key
+ Payment_payhereId_key
+ Payment_pkey
+(3 rows)
+
+         id          | rooms |  amount  | currency | settled | mock_confirmation 
+---------------------+-------+----------+----------+---------+-------------------
+ WVB-2026-0AA29BAE90 |     2 |  2000.00 | LKR      | t       | t
+ WVB-2026-C683EA1B51 |     2 |  2000.00 | LKR      | f       | f
+ WVB-2026-D35BAD922B |     1 | 16500.00 | LKR      | t       | t
+(3 rows)
+
+      reference      |       outcome       | rooms | count 
+---------------------+---------------------+-------+-------
+ WVB-2026-0AA29BAE90 | chargeback_review   |       |     1
+ WVB-2026-0AA29BAE90 | duplicate           |       |     3
+ WVB-2026-0AA29BAE90 | ineligible_booking  |       |     2
+ WVB-2026-0AA29BAE90 | order_mismatch      |       |     2
+ WVB-2026-0AA29BAE90 | pending_or_failed   |       |     1
+ WVB-2026-0AA29BAE90 | provider_unverified |       |     2
+ WVB-2026-0AA29BAE90 | settled             | 2     |     1
+ WVB-2026-0AA29BAE90 | stale               |       |     2
+ WVB-2026-C683EA1B51 | conflicting_payment |       |     1
+ WVB-2026-C683EA1B51 | ineligible_booking  |       |     1
+ WVB-2026-C683EA1B51 | order_mismatch      |       |     1
+ WVB-2026-D35BAD922B | pending_or_failed   |       |     1
+ WVB-2026-D35BAD922B | settled             | 1     |     1
+                     | rejected            |       |     7
+(14 rows)
+
+       orderId       |       reason        | resolved | count 
+---------------------+---------------------+----------+-------
+ WVB-2026-0AA29BAE90 | chargeback_review   | f        |     1
+ WVB-2026-0AA29BAE90 | ineligible_booking  | f        |     1
+ WVB-2026-0AA29BAE90 | order_mismatch      | f        |     1
+ WVB-2026-0AA29BAE90 | provider_unverified | t        |     1
+ WVB-2026-C683EA1B51 | conflicting_payment | f        |     1
+ WVB-2026-C683EA1B51 | ineligible_booking  | f        |     1
+ WVB-2026-C683EA1B51 | order_mismatch      | f        |     1
+(7 rows)

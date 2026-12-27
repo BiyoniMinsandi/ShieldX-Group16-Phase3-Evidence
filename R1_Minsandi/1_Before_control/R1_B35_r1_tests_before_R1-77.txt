@@ -1,0 +1,102 @@
+
+============ R1-TC1  BEFORE ============
+  Lockout after 5 failed attempts in 15 minutes (SR1.4)
+  2026-12-16 11:19:11   code: d83c26a
+
+  Guest guest1@shieldx.test, 6 wrong passwords: #1-6 HTTP 401
+  Guest, CORRECT password straight after: HTTP 200, logged in: yes
+  FAIL  Expected: Guest account is locked after 5 wrong passwords
+  Admin admin@shieldx.test, 6 wrong passwords: #1-6 HTTP 401
+  Admin, CORRECT password straight after: HTTP 200, code sent: yes
+  FAIL  Expected: Admin account is locked after 5 wrong passwords
+
+  RESULT R1-TC1: FAIL (2 checks not met)
+DONE
+
+============ R1-TC2  BEFORE ============
+  Max 20 auth requests per IP in 15 minutes, fake IP ignored (SR1.2, SR1.3)
+  2026-12-16 11:19:26   code: d83c26a
+
+  25 logins, 25 different unknown emails, same computer: #1-25 HTTP 401
+  FAIL  Expected: Requests 21-25 are blocked with 429
+  25 more, each with a different fake x-forwarded-for: #1-25 HTTP 401
+  FAIL  Expected: A fake x-forwarded-for does not get around the limit
+  Fake addresses saved in the audit log: 25
+  FAIL  Expected: The audit log does not trust the fake address
+
+  RESULT R1-TC2: FAIL (3 checks not met)
+DONE
+
+============ R1-TC3  BEFORE ============
+  Codes expire after 5 minutes and are cancelled after 3 wrong tries (SR1.5)
+  2026-12-16 11:20:01   code: d83c26a
+
+  Phone code (guest2)
+    Code lifetime: 10 minutes
+  FAIL  Expected: Phone code lifetime is 5 minutes or less
+    Correct code, 6 minutes old: logged in: yes
+  FAIL  Expected: A 6-minute-old phone code is refused
+    3 wrong codes: #1-3 HTTP 401
+    Correct code after that: logged in: yes
+  FAIL  Expected: Phone code is cancelled after 3 wrong tries
+  Admin MFA code
+    Code lifetime: 10 minutes
+  FAIL  Expected: Admin code lifetime is 5 minutes or less
+    Correct code, 6 minutes old: HTTP 200
+  FAIL  Expected: A 6-minute-old admin code is refused
+    3 wrong codes: #1-3 HTTP 400
+    Correct code after that: HTTP 200
+  FAIL  Expected: Admin code is cancelled after 3 wrong tries
+  (Age was simulated by moving the test code's own times back 6 minutes.)
+
+  RESULT R1-TC3: FAIL (6 checks not met)
+DONE
+
+============ R1-TC4  BEFORE ============
+  Max 3 codes per phone or email per hour (SR1.6)
+  2026-12-16 11:20:11   code: d83c26a
+
+  6 phone code requests for guest3: #1-6 HTTP 200
+  Phone codes created: 6
+  FAIL  Expected: No more than 3 phone codes are created
+  6 admin logins with the correct password: #1-6 HTTP 200
+  Admin codes created: 6
+  FAIL  Expected: No more than 3 admin codes are created
+
+  RESULT R1-TC4: FAIL (2 checks not met)
+DONE
+
+============ R1-TC5  BEFORE ============
+  Same replies for known and unknown accounts, registration limited (SR1.7)
+  2026-12-16 11:20:22   code: d83c26a
+
+  Admin login, known: HTTP 401 "Invalid email or password" / unknown: HTTP 401 "Invalid email or password"
+  PASS  Expected: Admin login replies are the same
+  Guest login, known: HTTP 401 / unknown: HTTP 401
+  PASS  Expected: Guest login replies are the same
+  INFO  Guest login time, known: 722 ms / unknown: 125 ms
+  Register, email in use: HTTP 409 "Email already registered"
+  Register, new email:    HTTP 200 "account details"
+  FAIL  Expected: Registration does not reveal which emails have an account
+  25 more registration requests: #1-25 HTTP 409
+  FAIL  Expected: Registration is rate limited
+
+  RESULT R1-TC5: FAIL (2 checks not met)
+DONE
+
+============ R1-TC6  BEFORE ============
+  Every failed, locked and blocked attempt is in the audit log (SR1.9)
+  2026-12-16 11:20:34   code: d83c26a
+
+  FAIL  Guest wrong password               audit rows: 0
+  FAIL  Phone wrong code                   audit rows: 0
+  FAIL  Registration, email in use         audit rows: 0
+  PASS  Admin wrong password               audit rows: 1 (LOGIN_FAILED, ip ::1)
+  PASS  Admin wrong code                   audit rows: 1 (MFA_FAILED, ip ::1)
+  25 wrong passwords in a row for guest3: 0 audit rows
+  FAIL  Expected: A lockout is recorded
+  FAIL  Expected: Blocked requests are recorded
+  PASS  Expected: No password or code is stored in these audit rows
+
+  RESULT R1-TC6: FAIL (5 checks not met)
+DONE

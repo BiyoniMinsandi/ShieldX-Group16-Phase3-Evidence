@@ -1,0 +1,17 @@
+ZAP run 4 (run 51354037782, commit baa091e, after PR #13) - failed 23 Dec 2026 14:53:55 UTC
+
+Disk (PR #13 fix worked):
+  before clean-up:   /dev/root        72G   60G   13G  83% /
+  after clean-up:    /dev/root        72G   33G   39G  47% /
+  when ZAP started:  /dev/root        72G   35G   37G  49% /
+
+ZAP step timeline (from the job log):
+  14:22:12  docker pull ghcr.io/zaproxy/zaproxy:stable -q
+  14:23:05  Seeding http://localhost:3000/home
+  14:23:06  Seeding http://localhost:3000/admin/login
+  14:37:06  Partial report saved (after spiders, before active scan)
+  14:47:13  Partial report saved (during active scan)
+  14:53:55  ##[error]The runner has received a shutdown signal.
+
+Upload ZAP reports: skipped (the whole job was stopped, so if: always() could not run).
+The 2 partial reports were saved on the runner but were lost with it.

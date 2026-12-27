@@ -1,0 +1,24 @@
+PR #9 (R3) head e309401 - production build on a test copy (database r3_pr9test, copy of hotel)
+> npx next build
+ ✓ Compiled successfully
+   Collecting page data ...
+   Generating static pages (0/80) ...
+   Generating static pages (20/80) 
+   Generating static pages (40/80) 
+   Generating static pages (60/80) 
+ ✓ Generating static pages (80/80)
+   Finalizing page optimization ...
+   Collecting build traces ...
+├ ƒ /admin/login                            4.78 kB         131 kB
+├ ƒ /api/bookings                           0 B                0 B
+├ ƒ /api/bookings/cancel                    0 B                0 B
+├ ƒ /api/bookings/status                    0 B                0 B
+├ ƒ /api/bookings/upload-receipt            0 B                0 B
+├ ƒ /booking                                15.5 kB         142 kB
+├ ƒ /booking/cancel                         2.48 kB          90 kB
+├ ƒ /booking/success                        3.32 kB        90.8 kB
+├ ƒ /booking/upload-receipt                 6.26 kB        99.2 kB
+├ ƒ /home                                   10.8 kB         153 kB
++ First Load JS shared by all               87.5 kB
+ƒ Middleware                                27.1 kB
+exit code: 0 (build succeeded)

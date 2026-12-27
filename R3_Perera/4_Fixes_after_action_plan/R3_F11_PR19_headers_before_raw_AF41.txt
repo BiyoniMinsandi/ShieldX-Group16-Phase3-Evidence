@@ -1,0 +1,26 @@
+[BEFORE] / -> HTTP/1.1 307 Temporary Redirect
+    Permissions-Policy:           
+    Cross-Origin-Opener-Policy:   
+    Cross-Origin-Resource-Policy: 
+    X-Powered-By:                 Next.js
+    CSP present, worker-src: (none), default-src: default-src 'self'
+[BEFORE] /contact -> HTTP/1.1 200 OK
+    Permissions-Policy:           
+    Cross-Origin-Opener-Policy:   
+    Cross-Origin-Resource-Policy: 
+    X-Powered-By:                 Next.js
+    CSP present, worker-src: (none), default-src: default-src 'self'
+[BEFORE] /api/contact (GET) -> HTTP/1.1 405 Method Not Allowed
+    Permissions-Policy:           
+    Cross-Origin-Opener-Policy:   
+    Cross-Origin-Resource-Policy: 
+    X-Powered-By:                 
+    CSP: (no Content-Security-Policy header)
+[BEFORE] /api/contact (POST {}) -> HTTP/1.1 400 Bad Request
+    Permissions-Policy:           
+    Cross-Origin-Opener-Policy:   
+    Cross-Origin-Resource-Policy: 
+    X-Powered-By:                 
+    CSP: (no Content-Security-Policy header)
+[BEFORE] /contact form tag: <form class="space-y-4">
+[BEFORE] contact form method: '(no method attribute -> browser default GET without JavaScript)'

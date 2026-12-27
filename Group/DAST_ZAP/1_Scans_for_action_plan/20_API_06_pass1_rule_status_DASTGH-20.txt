@@ -1,0 +1,84 @@
+ZAP API active scan PASS 1 (run 51404519631) - status of every active scan rule (zap_ascan_rules_progress.json)
+
+Scan: state FINISHED, progress 25%, 76926 requests, 0 alerts
+Totals: 76 rules - 19 Complete, 57 Skipped
+Why 57 Skipped: Cross Site Scripting (DOM Based) [40026] used 3,560 s of the 60-minute cap (74,407 browser requests,
+finished with 0 alerts), so ZAP stopped before the other rules started. They run in pass 2 (run 51419368299).
+
+Rule                                                ID      Status                                               Time(s)  Requests
+Path Traversal                                      6       Complete                                                   4  387
+Remote File Inclusion                               7       Complete                                                   2  220
+Source Code Disclosure - /WEB-INF Folder            10045   Complete                                                   2  135
+Remote Code Execution - Shell Shock                 10048   Complete                                                   3  44
+Heartbleed OpenSSL Vulnerability                    20015   Complete                                                   0  1
+Source Code Disclosure - CVE-2012-1823              20017   Complete                                                   3  23
+Remote Code Execution - CVE-2012-1823               20018   Complete                                                   3  52
+External Redirect                                   20019   Complete                                                   2  198
+Server Side Include                                 40009   Complete                                                   2  88
+Cross Site Scripting (Reflected)                    40012   Complete                                                   2  104
+Cross Site Scripting (Persistent) - Prime           40016   Complete                                                   1  22
+Cross Site Scripting (Persistent) - Spider          40017   Complete                                                   2  26
+Cross Site Scripting (Persistent)                   40014   Complete                                                   1  0
+SQL Injection                                       40018   Complete                                                   5  486
+SQL Injection - MySQL (Time Based)                  40019   Complete                                                   2  220
+SQL Injection - Hypersonic SQL (Time Based)         40020   Complete                                                   2  220
+SQL Injection - Oracle (Time Based)                 40021   Complete                                                   2  110
+SQL Injection - PostgreSQL (Time Based)             40022   Complete                                                   2  110
+Cross Site Scripting (DOM Based)                    40026   Complete                                                3560  74407
+SQL Injection - MsSQL (Time Based)                  40027   Skipped                                                    0  0
+Log4Shell                                           40043   Skipped                                                    0  0
+Spring4Shell                                        40045   Skipped                                                    0  0
+Remote Code Execution (React2Shell)                 40048   Skipped                                                    0  0
+Server Side Code Injection                          90019   Skipped                                                    0  0
+Remote OS Command Injection                         90020   Skipped                                                    0  0
+XPath Injection                                     90021   Skipped                                                    0  0
+XML External Entity Attack                          90023   Skipped                                                    0  0
+Generic Padding Oracle                              90024   Skipped                                                    0  0
+Cloud Metadata Potentially Exposed                  90034   Skipped                                                    0  0
+Server Side Template Injection                      90035   Skipped                                                    0  0
+Server Side Template Injection (Blind)              90036   Skipped                                                    0  0
+Remote OS Command Injection (Time Based)            90037   Skipped                                                    0  0
+Directory Browsing                                  0       Skipped                                                    0  0
+HTTP Only Site                                      10106   Skipped                                                    0  0
+Buffer Overflow                                     30001   Skipped                                                    0  0
+Format String Error                                 30002   Skipped                                                    0  0
+CRLF Injection                                      40003   Skipped                                                    0  0
+Parameter Tampering                                 40008   Skipped                                                    0  0
+ELMAH Information Leak                              40028   Skipped                                                    0  0
+Trace.axd Information Leak                          40029   Skipped                                                    0  0
+.htaccess Information Leak                          40032   Skipped                                                    0  0
+.env Information Leak                               40034   Skipped                                                    0  0
+Hidden File Finder                                  40035   Skipped                                                    0  0
+Spring Actuator Information Leak                    40042   Skipped                                                    0  0
+Exponential Entity Expansion (Billion Laughs Attac  40044   Skipped                                                    0  0
+XSLT Injection                                      90017   Skipped                                                    0  0
+HTTPS Content Available via HTTP                    10047   Skipped                                                    0  0
+GET for POST                                        10058   Skipped                                                    0  0
+User Agent Fuzzer                                   10104   Skipped                                                    0  0
+Script Active Scan Rules                            50000   Skipped                                                    0  0
+Source Code Disclosure - Git                        41      Skipped                                                    0  0
+Source Code Disclosure - File Inclusion             43      Skipped                                                    0  0
+Httpoxy - Proxy Header Misuse                       10107   Skipped                                                    0  0
+Cross-Domain Misconfiguration                       20016   Skipped                                                    0  0
+Session Fixation                                    40013   Skipped                                                    0  0
+Out of Band XSS                                     40031   Skipped                                                    0  0
+NoSQL Injection - MongoDB                           40033   Skipped                                                    0  0
+Server Side Request Forgery                         40046   Skipped                                                    0  0
+Text4shell (CVE-2022-42889)                         40047   Skipped                                                    0  0
+Expression Language Injection                       90025   Skipped                                                    0  0
+SOAP Action Spoofing                                90026   Skipped                                                    0  0
+SOAP XML Injection                                  90029   Skipped                                                    0  0
+NoSQL Injection - MongoDB (Time Based)              90039   Skipped                                                    0  0
+Source Code Disclosure - SVN                        42      Skipped                                                    0  0
+Relative Path Confusion                             10051   Skipped                                                    0  0
+Backup File Disclosure                              10095   Skipped                                                    0  0
+Anti-CSRF Tokens Check                              20012   Skipped                                                    0  0
+Integer Overflow Error                              30003   Skipped                                                    0  0
+Proxy Disclosure                                    40025   Skipped                                                    0  0
+Bypassing 403                                       40038   Skipped                                                    0  0
+CORS Header                                         40040   Skipped                                                    0  0
+Insecure HTTP Method                                90028   Skipped                                                    0  0
+HTTP Parameter Pollution                            20014   Skipped                                                    0  0
+Possible Username Enumeration                       40023   Skipped                                                    0  0
+Cookie Slack Detector                               90027   Skipped                                                    0  0
+Swagger UI Secret & Vulnerability Detector          100043  Skipped                                                    0  0

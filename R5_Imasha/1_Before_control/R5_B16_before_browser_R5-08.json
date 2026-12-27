@@ -1,0 +1,48 @@
+{
+  "time UTC": "2026-12-15T14:58:37+00:00",
+  "app": "http://127.0.0.1:3135",
+  "database": "r5_dec15b_before",
+  "/api/admin/financials/export": {
+    "code": 401,
+    "response": "{\"error\":\"Unauthorized\"}"
+  },
+  "/api/admin/audit-log": {
+    "code": 401,
+    "response": "{\"error\":\"Unauthorized\"}"
+  },
+  "own reservation": {
+    "http": 200,
+    "reference": "WVB-2026-PLVPYK"
+  },
+  "booking cookie present": false,
+  "checkout preparation": {
+    "http": 200,
+    "cache": null,
+    "destination": "https://sandbox.payhere.lk/pay/checkout",
+    "fields": [
+      "merchant_id",
+      "return_url",
+      "cancel_url",
+      "notify_url",
+      "order_id",
+      "items",
+      "currency",
+      "amount",
+      "first_name",
+      "last_name",
+      "email",
+      "phone",
+      "address",
+      "city",
+      "country",
+      "hash"
+    ],
+    "amount": "16500.00",
+    "currency": "LKR"
+  },
+  "return page": {
+    "url": "http://127.0.0.1:3135/booking/success?ref=WVB-2026-PLVPYK",
+    "heading": "Payment Successful!",
+    "database": "WVB-2026-PLVPYK|PENDING|PENDING"
+  }
+}

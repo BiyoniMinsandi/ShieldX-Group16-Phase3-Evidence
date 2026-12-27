@@ -1,0 +1,82 @@
+2026-12-16 00:20:18  --- guest
+2026-12-16 00:23:08  guest1 wrong password 1: HTTP 401
+2026-12-16 00:23:15  guest1 wrong password 2: HTTP 401
+2026-12-16 00:23:16  guest1 wrong password 3: HTTP 401
+2026-12-16 00:23:17  guest1 wrong password 4: HTTP 401
+2026-12-16 00:23:18  guest1 wrong password 5: HTTP 401
+2026-12-16 00:23:19  guest1 wrong password 6: HTTP 401
+2026-12-16 00:23:20  guest1 wrong password 7: HTTP 401
+2026-12-16 00:23:21  guest1 wrong password 8: HTTP 401
+2026-12-16 00:23:22  guest1 wrong password 9: HTTP 401
+2026-12-16 00:23:23  guest1 wrong password 10: HTTP 401
+2026-12-16 00:23:25  saved 10_guest_login_10_wrong_no_lockout.png
+2026-12-16 00:23:26  guest1 CORRECT password straight after 10 wrong: HTTP 200
+2026-12-16 00:23:34  session is for: guest1@shieldx.test
+2026-12-16 00:23:46  saved 11_guest_logged_in_after_10_wrong.png
+2026-12-16 00:28:24  --- admin
+2026-12-16 00:29:22  admin wrong password 1: HTTP 401
+2026-12-16 00:29:31  admin wrong password 2: HTTP 401
+2026-12-16 00:29:34  admin wrong password 3: HTTP 401
+2026-12-16 00:29:35  admin wrong password 4: HTTP 401
+2026-12-16 00:29:36  admin wrong password 5: HTTP 401
+2026-12-16 00:29:37  admin wrong password 6: HTTP 401
+2026-12-16 00:29:37  admin wrong password 7: HTTP 401
+2026-12-16 00:29:38  admin wrong password 8: HTTP 401
+2026-12-16 00:29:39  admin wrong password 9: HTTP 401
+2026-12-16 00:29:39  admin wrong password 10: HTTP 401
+2026-12-16 00:29:41  saved 12_admin_login_10_wrong_no_lockout.png
+2026-12-16 00:29:42  admin CORRECT password straight after 10 wrong: HTTP 200
+2026-12-16 00:29:45  saved 13_admin_password_accepted_after_10_wrong.png
+2026-12-16 00:29:45  MFA wrong code 1: HTTP 400
+2026-12-16 00:29:46  MFA wrong code 2: HTTP 400
+2026-12-16 00:29:47  MFA wrong code 3: HTTP 400
+2026-12-16 00:29:47  MFA wrong code 4: HTTP 400
+2026-12-16 00:29:48  MFA wrong code 5: HTTP 400
+2026-12-16 00:29:49  saved 14_mfa_code_cancelled_only_after_5_wrong.png
+2026-12-16 00:29:50  login again for a new code: HTTP 200
+2026-12-16 00:29:51  MFA wrong code 6, on the new code: HTTP 400
+2026-12-16 00:29:52  saved 15_mfa_new_login_gives_fresh_guesses.png
+2026-12-16 00:32:55  --- audit
+2026-12-16 00:32:57  admin wrong password with fake x-forwarded-for 203.0.113.99: HTTP 401
+2026-12-16 00:32:58  admin correct password: HTTP 200
+2026-12-16 00:32:58  real MFA code: HTTP 200
+2026-12-16 00:34:21  saved 16_audit_log_trusts_fake_ip.png
+2026-12-16 00:34:21  audit rows for guest1 in the database: 0
+2026-12-16 00:34:23  saved 17_audit_log_no_guest_failures.png
+2026-12-16 00:41:12  --- register
+2026-12-16 00:41:27  register with an email that already exists: HTTP 409
+2026-12-16 00:41:28  saved 18_register_reveals_existing_email.png
+2026-12-16 00:41:40  --- otp
+2026-12-16 00:41:53  phone code request 1 for guest2: HTTP 200
+2026-12-16 00:41:53  phone code request 2 for guest2: HTTP 200
+2026-12-16 00:41:53  phone code request 3 for guest2: HTTP 200
+2026-12-16 00:41:53  phone code request 4 for guest2: HTTP 200
+2026-12-16 00:41:53  phone code request 5 for guest2: HTTP 200
+2026-12-16 00:41:53  phone code request 6 for guest2: HTTP 200
+2026-12-16 00:41:55  saved 19_phone_6th_code_sent_no_limit.png
+2026-12-16 00:41:55  phone codes created in this run: 6
+2026-12-16 00:41:56  phone wrong code 1: HTTP 401
+2026-12-16 00:41:56  phone wrong code 2: HTTP 401
+2026-12-16 00:41:57  phone wrong code 3: HTTP 401
+2026-12-16 00:41:57  phone wrong code 4: HTTP 401
+2026-12-16 00:41:57  phone wrong code 5: HTTP 401
+2026-12-16 00:41:58  phone wrong code 6: HTTP 401
+2026-12-16 00:41:58  phone wrong code 7: HTTP 401
+2026-12-16 00:41:58  phone wrong code 8: HTTP 401
+2026-12-16 00:41:59  phone wrong code 9: HTTP 401
+2026-12-16 00:42:00  phone wrong code 10: HTTP 401
+2026-12-16 00:42:00  phone codes still valid after 10 wrong guesses: 1
+2026-12-16 00:42:01  saved 20_phone_10_wrong_codes_not_cancelled.png
+
+Files renamed on 2026-12-16 11:32:
+10_guest_login_10_wrong_no_lockout.png -> R1_B20_guest_10_wrong_passwords_not_blocked.png
+11_guest_logged_in_after_10_wrong.png -> R1_B21_guest_logged_in_after_10_wrong.png
+12_admin_login_10_wrong_no_lockout.png -> R1_B22_admin_10_wrong_passwords_not_blocked.png
+13_admin_password_accepted_after_10_wrong.png -> R1_B23_admin_password_accepted_after_10_wrong.png
+14_mfa_code_cancelled_only_after_5_wrong.png -> R1_B24_mfa_code_cancelled_only_after_5_wrong.png
+15_mfa_new_login_gives_fresh_guesses.png -> R1_B25_mfa_new_login_gives_fresh_guesses.png
+16_audit_log_trusts_fake_ip.png -> R1_B26_audit_log_trusts_fake_ip.png
+17_audit_log_no_guest_failures.png -> R1_B27_audit_log_no_guest_failures.png
+18_register_reveals_existing_email.png -> R1_B28_register_reveals_existing_email.png
+19_phone_6th_code_sent_no_limit.png -> R1_B29_phone_6th_code_sent_no_limit.png
+20_phone_10_wrong_codes_not_cancelled.png -> R1_B30_phone_10_wrong_codes_not_cancelled.png

@@ -1,0 +1,48 @@
+R3 EVIDENCE CHECKLIST - Perera W.A.D.R.U. (Rooma, 225082L)
+Branch: r3-fixes    PR title: "R3: fixes from action plan"    DO NOT MERGE    Send by: 26 Dec 2026, 12 noon
+Take the screenshots in this order with these exact names. Put them in one folder
+called R3_Fix_Evidence, zip it and send the zip to the leader.
+Take ALL "before" screenshots (1-5) before you change any code.
+Never show passwords, tokens, .env values or login codes.
+
+--- SETUP ---
+git checkout main ; git pull ; npm install ; npx prisma generate ;
+npx prisma migrate deploy ; git checkout -b r3-fixes ; npm run dev
+Keep r3-phone-test.mjs and r3-headers-check.mjs OUTSIDE the project folder.
+
+--- BEFORE (no code changed yet) ---
+ [ ] 1. R3_FIX1_before_code.png              lib/security-audit.ts lines 143-161 (two "return requestId")
+                                             SonarQube picture: R3_S3516_before_sonar_issue_reference.png (leader's)
+ [ ] 2. R3_FIX2_before_second_user_500.png   node r3-phone-test.mjs -> user 1: 200, user 2: 500
+ [ ] 3. R3_FIX2_before_code.png              app/api/auth/register/route.ts lines 62-63
+ [ ] 4. R3_FIX3_before_headers_script.png    node r3-headers-check.mjs -> x-powered-by Next.js; Permissions-Policy, COOP, CORP (not set)
+ [ ] 5. R3_FIX3_before_devtools_headers.png  Chrome F12 > Network > home > Response Headers
+
+--- FIX1 (AP-41, SonarQube S3516) ---
+ [ ] 6. R3_FIX1_after_code.png               one "return requestId" at the end
+ [ ] 7. R3_FIX1_after_tests.png              npx tsc --noEmit (0 errors) and npx tsx --test tests/r3-*.test.ts (33/33)
+ Commit: git commit -m "R3: single return in logValidationFailure (SonarQube S3516)"
+
+--- FIX2 (AP-26 / AP-R4-06, CWE-755) ---
+ [ ] 8. R3_FIX2_after_code.png               phoneValue line and phone: phoneValue
+ [ ] 9. R3_FIX2_after_both_users_200.png     node r3-phone-test.mjs -> 200 and 200
+ [ ] 10. R3_FIX2_after_db_phone_null.png     Prisma Studio, User table: new r3phone users with phone = null
+ Commit: git commit -m "R3: store empty phone as null on registration (CWE-755)"
+
+--- FIX3 (AP-47, AP-45, AP-46: headers) --- restart npm run dev first
+ [ ] 11. R3_FIX3_after_code.png              next.config.mjs: poweredByHeader false + 3 new headers
+ [ ] 12. R3_FIX3_after_headers_script.png    x-powered-by (not set); Permissions-Policy, COOP, CORP set; CORP also on /api/rooms
+                                            and /api/auth/session; old headers still set
+ [ ] 13. R3_FIX3_after_devtools_headers.png  Chrome F12 > Network > home > Response Headers
+ [ ] 14. R3_FIX3_after_contact_map_ok.png    /contact with the Google map showing (site still works)
+ [ ] 15. R3_FIX3_after_tests.png             tsc 0 errors and R3 tests 33/33
+ Commit: git commit -m "R3: Permissions-Policy, COOP and CORP headers; hide X-Powered-By (ZAP)"
+
+--- PULL REQUEST ---
+ [ ] 16. R3_FIX_PR_opened.png   PR "R3: fixes from action plan" from r3-fixes to main, listing
+                                FIX1 (AP-41), FIX2 (AP-26), FIX3 (AP-47, AP-45, AP-46); reviewer BiyoniMinsandi.
+                                DO NOT MERGE.
+
+--- TAKEN BY THE LEADER (not you) ---
+     R3_FIX1_before_sonar_issue.png / R3_FIX1_after_sonar_closed.png   (SonarQube)
+     ZAP re-scan after the merge

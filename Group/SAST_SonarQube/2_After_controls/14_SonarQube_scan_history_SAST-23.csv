@@ -1,0 +1,12 @@
+date,commit,gate,security_issues,reliability_issues,maintainability_issues,lines_of_code,events
+"2026-12-10 22:58","fe6422a","Passed","6","156","27","20117","SQ_UPGRADE:26.12.0.136340"
+"2026-12-15 11:56","b904e31","Failed","6","157","27","20211","QUALITY_GATE:Failed"
+"2026-12-15 17:54","d83c26a","Passed","6","152","27","20237","QUALITY_GATE:Passed"
+"2026-12-16 07:58","c2ae061","Failed","6","152","27","20560","QUALITY_GATE:Failed"
+"2026-12-16 08:58","6cda846","Passed","5","152","27","20561","QUALITY_GATE:Passed"
+"2026-12-16 09:54","230ef8c","Failed","2","152","27","21198","QUALITY_GATE:Failed"
+"2026-12-18 12:25","d965788","Failed","2","153","28","22002",""
+"2026-12-23 11:50","59e9227","Failed","2","153","29","23634",""
+"2026-12-23 12:23","1124e05","Failed","2","153","29","23649","QUALITY_PROFILE:Use "Sonar way core" (py)"
+"2026-12-23 12:29","e6373b0","Failed","2","153","29","23649",""
+"2026-12-23 12:43","49a045b","Failed","2","153","29","23649","VERSION:not provided"

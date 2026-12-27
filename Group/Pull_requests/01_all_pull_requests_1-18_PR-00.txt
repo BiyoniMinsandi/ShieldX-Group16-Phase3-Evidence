@@ -1,0 +1,44 @@
+ShieldX Group 16 - all pull requests #1 to #18 (from GitHub, 24 Dec 2026)
+
+#    State   Author          Merged by       Review           Title
+1    MERGED  Suweka          BiyoniMinsandi  APPROVED         R4 secret password mgmt
+     created 2026-12-14  merged 2026-12-15  branch r4-secret-password-mgmt
+2    MERGED  Suweka          BiyoniMinsandi  APPROVED         R4: fix ReDoS-prone regexes (SonarQube S8786)
+     created 2026-12-15  merged 2026-12-15  branch r4-email-regex-fix
+3    MERGED  piyumiimasha    BiyoniMinsandi  APPROVED         R5: authorize booking access and verify PayHere settlement and refunds
+     created 2026-12-16  merged 2026-12-16  branch r5-booking-payment-integrity
+4    MERGED  BiyoniMinsandi  BiyoniMinsandi  APPROVED         R1: Authentication attempt control (rate limiting and account lockout)
+     created 2026-12-16  merged 2026-12-16  branch r1-auth-lockout
+5    MERGED  BiyoniMinsandi  BiyoniMinsandi  APPROVED         R1: Remove hard-coded dummy password hash (SonarQube)
+     created 2026-12-16  merged 2026-12-16  branch r1-fixes
+6    OPEN    Suweka          -               REVIEW_REQUIRED  R4: do not log login codes in production (CWE-532)
+     created 2026-12-16  merged -  branch r4-remove-code-logs
+7    MERGED  sandanima21     BiyoniMinsandi  APPROVED         R2: Secure File Upload and Bank Transfer Receipt Integrity
+     created 2026-12-17  merged 2026-12-18  branch r2-secure-file-upload
+8    OPEN    piyumiimasha    -               REVIEW_REQUIRED  Implement booking enhancements and validation tests
+     created 2026-12-17  merged -  branch r5-fixes
+9    MERGED  RoomaPerera     BiyoniMinsandi  APPROVED         R3: Implement input validation, output encoding and security headers
+     created 2026-12-17  merged 2026-12-23  branch r3-input-validation-security-headers
+10   MERGED  BiyoniMinsandi  BiyoniMinsandi  REVIEW_REQUIRED  CI: ZAP full DAST scan in GitHub Actions
+     created 2026-12-23  merged 2026-12-23  branch ci-zap-full-dast
+11   MERGED  BiyoniMinsandi  BiyoniMinsandi  REVIEW_REQUIRED  CI: fix ZAP workflow database URL for seed scripts
+     created 2026-12-23  merged 2026-12-23  branch ci-zap-fix-db-url
+12   MERGED  BiyoniMinsandi  BiyoniMinsandi  REVIEW_REQUIRED  CI: set NEXTAUTH_URL_INTERNAL in ZAP workflow .env
+     created 2026-12-23  merged 2026-12-23  branch ci-zap-fix-nextauth-url
+13   MERGED  BiyoniMinsandi  BiyoniMinsandi  REVIEW_REQUIRED  CI: free disk space, time limits and partial reports for ZAP scan
+     created 2026-12-23  merged 2026-12-23  branch ci-zap-disk-fix
+14   OPEN    sandanima21     -               REVIEW_REQUIRED  R2: fixes from action plan
+     created 2026-12-23  merged -  branch r2-fixes
+15   MERGED  BiyoniMinsandi  BiyoniMinsandi  REVIEW_REQUIRED  CI: low-memory ZAP scan (swap, heap limit, no browser spider, live log)
+     created 2026-12-23  merged 2026-12-23  branch ci-zap-low-memory
+16   MERGED  BiyoniMinsandi  BiyoniMinsandi  REVIEW_REQUIRED  CI: separate ZAP job for the AJAX spider + passive scan
+     created 2026-12-23  merged 2026-12-23  branch ci-zap-ajax-spider
+17   MERGED  BiyoniMinsandi  BiyoniMinsandi  REVIEW_REQUIRED  CI: short ZAP active scan of the API and page-data URLs
+     created 2026-12-23  merged 2026-12-23  branch ci-zap-api-active
+18   MERGED  BiyoniMinsandi  BiyoniMinsandi  REVIEW_REQUIRED  CI: ZAP API scan pass 2 options (rules to turn off, scan cap)
+     created 2026-12-23  merged 2026-12-23  branch ci-zap-api-pass2
+
+Notes:
+- PRs #1-#5, #7, #9: member security fixes, reviewed and merged by the leader (approved reviews).
+- PRs #10-#13 and #15-#18: CI workflow only, no app code; merged by the leader with an admin override because no reviewer was available.
+- PRs #6 (R4), #8 (R5), #14 (R2): open, waiting for Step 7 (review and merge one at a time).

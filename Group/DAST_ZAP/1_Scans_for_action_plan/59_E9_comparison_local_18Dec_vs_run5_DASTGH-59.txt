@@ -1,0 +1,37 @@
+ZAP alerts: earlier local full scan (18 Dec, before PR #9 was merged; partial: active scan stopped at 32%,
+spider reached only /, /home, /contact) vs GitHub Actions full scan run 5 (23 Dec, after PR #9; completed).
+
+Alert (plugin id)                                          Risk           18 Dec local           Run 5 (Actions)       
+----------------------------------------------------------------------------------------------------------------------
+Source Code Disclosure - File Inclusion (43)               High           not reported           1 page(s)             
+CSP: Wildcard Directive (10055)                            Medium         not reported           5 page(s)             
+CSP: style-src unsafe-inline (10055)                       Medium         not reported           5 page(s)             
+Content Security Policy (CSP) Header Not Set (10038)       Medium         4 page(s)              1 page(s)              <== PR #9
+Missing Anti-clickjacking Header (10020)                   Medium         2 page(s)              not reported           <== PR #9
+Sub Resource Integrity Attribute Missing (90003)           Medium         1 page(s)              1 page(s)             
+Big Redirect Detected (Potential Sensitive Informa (10044) Low            1 page(s)              1 page(s)             
+Cookie No HttpOnly Flag (10010)                            Low            3 page(s)              3 page(s)             
+Cross-Origin-Embedder-Policy Header Missing or Inv (90004) Low            2 page(s)              4 page(s)             
+Cross-Origin-Opener-Policy Header Missing or Inval (90004) Low            2 page(s)              4 page(s)             
+Cross-Origin-Resource-Policy Header Missing or Inv (90004) Low            5 page(s)              4 page(s)             
+Dangerous JS Functions (10110)                             Low            4 page(s)              not reported          
+Permissions Policy Header Not Set (10063)                  Low            5 page(s)              5 page(s)             
+Server Leaks Information via "X-Powered-By" HTTP R (10037) Low            4 page(s)              5 page(s)             
+X-Content-Type-Options Header Missing (10021)              Low            5 page(s)              not reported           <== PR #9
+Cookie Slack Detector (90027)                              Informational  not reported           4 page(s)             
+Information Disclosure - Sensitive Information in  (10024) Informational  not reported           1 page(s)             
+Information Disclosure - Suspicious Comments (10027)       Informational  4 page(s)              not reported          
+Modern Web Application (10109)                             Informational  3 page(s)              5 page(s)             
+Non-Storable Content (10049)                               Informational  5 page(s)              5 page(s)             
+Storable but Non-Cacheable Content (10049)                 Informational  2 page(s)              not reported          
+User Agent Fuzzer (10104)                                  Informational  not reported           1 page(s)             
+
+Alert types: 18 Dec local 16, run 5 17.
+
+PR #9 (R3) headers - before vs after:
+  CSP header not set (10038):    18 Dec on /home, /contact, robots.txt, sitemap.xml  ->  run 5 only on /api/auth (a 404 API response; /api is outside the middleware)
+  Anti-clickjacking (10020):     18 Dec on /home, /contact                           ->  run 5 not reported (X-Frame-Options DENY, frame-ancestors 'none')
+  X-Content-Type-Options (10021): 18 Dec on 5 URLs                                   ->  run 5 not reported (nosniff)
+New in run 5 because a CSP now exists: 'CSP: Wildcard Directive' (worker-src not defined) and 'CSP: style-src unsafe-inline'.
+Run 5 also reached far more pages (127 URLs incl. /booking, /booking/upload-receipt, /rooms, /admin/login), so new alerts such as
+Source Code Disclosure (false positive, see E10) and Sensitive Information in URL (/contact) appear only there.

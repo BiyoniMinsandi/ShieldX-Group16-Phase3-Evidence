@@ -1,0 +1,61 @@
+{
+  "time": "2026-12-15T16:14:48.687Z",
+  "reference": "WVB-2026-05AE2525",
+  "manager": 200,
+  "inactive": 401,
+  "missing": 400,
+  "countBefore": 0,
+  "valid": 200,
+  "prior": [
+    {
+      "bookingNumber": "WVB-2026-05AE2525",
+      "status": "PENDING",
+      "paymentStatus": "PENDING"
+    },
+    {
+      "bookingNumber": "WVB-2026-05AE2525-R2",
+      "status": "PENDING",
+      "paymentStatus": "PENDING"
+    }
+  ],
+  "saved": [
+    {
+      "bookingNumber": "WVB-2026-05AE2525",
+      "status": "CONFIRMED",
+      "paymentStatus": "PAID"
+    },
+    {
+      "bookingNumber": "WVB-2026-05AE2525-R2",
+      "status": "CONFIRMED",
+      "paymentStatus": "PAID"
+    }
+  ],
+  "payment": [
+    {
+      "amount": "2000",
+      "status": "PAID"
+    }
+  ],
+  "audits": 0,
+  "schema": [
+    {
+      "table_name": "Payment"
+    }
+  ],
+  "ids": [
+    {
+      "indexname": "Payment_pkey"
+    },
+    {
+      "indexname": "Payment_bookingId_key"
+    }
+  ],
+  "elapsed": "73.9",
+  "calls": [
+    "api.resend.com"
+  ],
+  "mailKeys": [
+    false
+  ],
+  "target": true
+}

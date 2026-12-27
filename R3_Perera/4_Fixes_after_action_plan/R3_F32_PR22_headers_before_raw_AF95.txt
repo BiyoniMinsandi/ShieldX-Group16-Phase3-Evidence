@@ -1,0 +1,26 @@
+### BEFORE: app a10e6d2 Merge pull request #8 from BiyoniMinsandi/r5-fixes, production mode, test DB 5433
+[BEFORE] GET /
+    HTTP/1.1 307 Temporary Redirect | default-src: 'self' | worker-src: -
+[BEFORE] GET /home
+    HTTP/1.1 200 OK | default-src: 'self' | worker-src: -
+[BEFORE] GET /contact
+    HTTP/1.1 200 OK | default-src: 'self' | worker-src: -
+[BEFORE] GET /booking
+    HTTP/1.1 200 OK | default-src: 'self' | worker-src: -
+[BEFORE] GET /api/contact
+    HTTP/1.1 405 Method Not Allowed | default-src: - | worker-src: -
+[BEFORE] GET /api/auth/signin
+    HTTP/1.1 302 Found | default-src: - | worker-src: -
+[BEFORE] GET /api/auth/signout
+    HTTP/1.1 200 OK | default-src: - | worker-src: -
+[BEFORE] GET /api/auth/error?error=Configuration
+    HTTP/1.1 500 Internal Server Error | default-src: - | worker-src: -
+[BEFORE] GET /api/auth/csrf
+    HTTP/1.1 200 OK | default-src: - | worker-src: -
+[BEFORE] GET /api/rooms
+    HTTP/1.1 200 OK | default-src: - | worker-src: -
+[BEFORE] POST /api/payments/payhere/notify (empty form)
+    HTTP/1.1 400 Bad Request | default-src: - | worker-src: -
+[BEFORE] POST /api/bookings/upload-receipt {}
+    HTTP/1.1 400 Bad Request | default-src: - | worker-src: -
+[BEFORE] /contact form tag: <form class="space-y-4">

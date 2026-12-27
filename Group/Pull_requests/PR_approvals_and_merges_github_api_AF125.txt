@@ -1,0 +1,48 @@
+Approval and merge record of the Step 7 PRs (from the GitHub API, 26 Dec 2026 22:11 UTC)
+
+PR #6  R4: do not log login codes in production (CWE-532)
+  author Suweka, branch r4-remove-code-logs
+  merged 2026-12-24T15:44:26Z by BiyoniMinsandi, merge commit 5805893
+  review: BiyoniMinsandi APPROVED 2026-12-24T15:37:25Z
+
+PR #8  Implement booking enhancements and validation tests
+  author piyumiimasha, branch r5-fixes
+  merged 2026-12-26T08:37:50Z by BiyoniMinsandi, merge commit a10e6d2
+  review: BiyoniMinsandi APPROVED 2026-12-26T08:37:06Z
+
+PR #14  R2: fixes from action plan
+  author sandanima21, branch r2-fixes
+  merged 2026-12-24T16:44:37Z by BiyoniMinsandi, merge commit 8a784e4
+  review: BiyoniMinsandi APPROVED 2026-12-24T16:43:59Z
+
+PR #19  R3: fixes from action plan
+  author RoomaPerera, branch r3-fixes
+  merged 2026-12-24T18:16:35Z by BiyoniMinsandi, merge commit 46ff820
+  review: BiyoniMinsandi APPROVED 2026-12-24T18:15:36Z
+
+PR #20  Fix SAST-11: ZAP log written to the job work folder
+  author BiyoniMinsandi, branch fix/sast-11-zap-log-path
+  merged 2026-12-24T18:47:30Z by BiyoniMinsandi, merge commit b0562ad
+  review: sandanima21 APPROVED 2026-12-24T17:33:04Z
+
+PR #21  Fix SCA-07 and SCA-09: npm audit fix (no --force)
+  author BiyoniMinsandi, branch fix/sca-npm-audit-fix
+  merged 2026-12-26T07:36:20Z by BiyoniMinsandi, merge commit d67ca9b
+  review: RoomaPerera APPROVED 2026-12-25T12:37:19Z
+
+PR #22  R3: CSP hardening, contact form privacy and security regression tests
+  author RoomaPerera, branch r3-fixes-2
+  merged 2026-12-26T16:39:23Z by BiyoniMinsandi, merge commit 0f0f779
+  review: BiyoniMinsandi CHANGES_REQUESTED 2026-12-26T09:15:43Z
+  review: BiyoniMinsandi APPROVED 2026-12-26T16:33:14Z
+
+PR #23  Fix SCA-05 and SCA-06: remove unused firebase package
+  author BiyoniMinsandi, branch fix/sca-remove-firebase
+  merged 2026-12-26T10:54:11Z by BiyoniMinsandi, merge commit 687b49a
+  review: sandanima21 APPROVED 2026-12-26T08:31:18Z
+
+PR #24  Fix part of SCA-01: Next.js 14.2.33 → 14.2.35 (patch release)
+  author BiyoniMinsandi, branch fix/sca-next-prisma-patch
+  merged 2026-12-26T16:39:56Z by BiyoniMinsandi, merge commit 8bb86d7
+  review: sandanima21 APPROVED 2026-12-26T12:34:19Z
+
