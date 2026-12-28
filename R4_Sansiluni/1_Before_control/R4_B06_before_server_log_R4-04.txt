@@ -203,7 +203,7 @@ prisma:query BEGIN
 prisma:query UPDATE "public"."AdminLoginCode" SET "used" = $1 WHERE ("public"."AdminLoginCode"."adminId" = $2 AND "public"."AdminLoginCode"."used" = $3)
 prisma:query COMMIT
 prisma:query INSERT INTO "public"."AdminLoginCode" ("id","adminId","code","expiresAt","used","attempts","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."AdminLoginCode"."id", "public"."AdminLoginCode"."adminId", "public"."AdminLoginCode"."code", "public"."AdminLoginCode"."expiresAt", "public"."AdminLoginCode"."used", "public"."AdminLoginCode"."attempts", "public"."AdminLoginCode"."createdAt"
-[MFA] Login code for admin@shieldx.test: 317427
+[MFA] Login code for admin@shieldx.test: [masked]
 [EMAIL] Resend error: {
   message: 'API key is invalid',
   name: 'validation_error',

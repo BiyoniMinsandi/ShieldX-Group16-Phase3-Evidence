@@ -435,7 +435,7 @@ old path (ShieldX_Group16_All_Evidence),new path (this repository),what it shows
 06_Members/R3_Perera/pack/R3_63_R3_ZAP_header_alerts_before_reference.png,R3_Perera/1_Before_control/R3_B15_ZAP_header_alerts_before_reference_R3-63.png,R3 ZAP header alerts before reference
 06_Members/R3_Perera/pack/R3_64_R3_ZAP_header_alerts_before_reference.txt,R3_Perera/1_Before_control/R3_B16_ZAP_header_alerts_before_reference_R3-64.txt,R3 ZAP header alerts before reference
 06_Members/R3_Perera/pack/R3_65_R3_before_headers_reference.txt,R3_Perera/1_Before_control/R3_B17_before_headers_reference_R3-65.txt,R3 before headers reference
-06_Members/R4_Sansiluni/1_Action_Plan/R4_02_R4_Sansiluni_Action_Plan.docx,R4_Sansiluni/5_Member_documents/R4_D02_Sansiluni_Action_Plan_R4-02.docx,R4 Sansiluni Action Plan
+06_Members/R4_Sansiluni/1_Action_Plan/R4_02_R4_Sansiluni_Action_Plan.docx,(replaced),"replaced by R4_Sansiluni/5_Member_documents/R4_D02_Sansiluni_Action_Plan_updated.docx (28 Dec)"
 06_Members/R4_Sansiluni/2_Evidence/R4_03_R4_after_server_log.txt,R4_Sansiluni/2_After_control/R4_A04_after_server_log_R4-03.txt,R4 after server log
 06_Members/R4_Sansiluni/2_Evidence/R4_04_R4_before_server_log.txt,R4_Sansiluni/1_Before_control/R4_B06_before_server_log_R4-04.txt,R4 before server log
 06_Members/R4_Sansiluni/2_Evidence/R4_05_R4_results.json,R4_Sansiluni/2_After_control/R4_A05_results_R4-05.json,R4 results
@@ -697,7 +697,7 @@ old path (ShieldX_Group16_All_Evidence),new path (this repository),what it shows
 225099U_R2_Additional_Evidence.zip/R2_TC08_Unauthorized_Receipt_403.png,R2_Sandanima/4_Fixes_after_action_plan/R2_F16_TC08_after_fix_unauthorized_receipt_403_AF135.png,"TC8 retest: a receipt upload without access to the booking (incognito, signed out) is refused with 403 Forbidden (""Receipt access denied"")"
 IS4660_MiniProject_Group16_Submission.zip/MiniProject-ActionPlanRegister-Group 16.xlsx,Group/Documents/MiniProject-ActionPlanRegister-Group 16.xlsx,"FINAL action plan register (77 items: 48 Fixed, 11 Open, 14 Accepted, 4 Closed)"
 IS4660_MiniProject_Group16_Submission.zip/MiniProject-SecureCoding-Group 16.pdf,Group/Documents/MiniProject-SecureCoding-Group 16.pdf,"FINAL group report (Secure Coding report, 31 pages)"
-R4_Evidence.zip/R4_Evidence/00_R4_Evidence_Index.pdf,R4_Sansiluni/5_Member_documents/R4_D03_R4_Evidence_Index_R4EV.pdf,"R4 evidence index: every R4 control, where it is in the code, and its test evidence (one old weak seed value masked)"
+R4_Evidence.zip/R4_Evidence/00_R4_Evidence_Index.pdf,(replaced),"replaced by R4_Sansiluni/5_Member_documents/R4_D03_R4_Evidence_Index_updated.pdf (28 Dec)"
 R4_Evidence.zip/R4_Evidence/01_Pull_Requests/PR1_01_open_pull_request_files.png,R4_Sansiluni/3_Review_and_merge/R4_M02_PR1_01_open_pull_request_files_R4EV.png,PR #1 being opened: files changed (.env.example shows variable names only)
 R4_Evidence.zip/R4_Evidence/01_Pull_Requests/PR1_02_description_and_test_cases.png,R4_Sansiluni/3_Review_and_merge/R4_M03_PR1_02_description_and_test_cases_R4EV.png,PR #1 description and the 6 test cases with results (test passwords masked)
 R4_Evidence.zip/R4_Evidence/01_Pull_Requests/PR1_03_test_cases_review_merged.png,R4_Sansiluni/3_Review_and_merge/R4_M04_PR1_03_test_cases_review_merged_R4EV.png,"PR #1 extra test cases, merge by the leader (b904e31) (old seed passwords masked)"
@@ -740,3 +740,8 @@ R4_Evidence.zip/R4_Evidence/04_Code_Changes/PR1_R4_secret_and_password_managemen
 R4_Evidence.zip/R4_Evidence/04_Code_Changes/PR2_R4_redos_regex_and_seed_passwords.diff,(not included),"code diff, left out because the code repository is private"
 R4_Evidence.zip/R4_Evidence/04_Code_Changes/PR6_R4_no_login_codes_in_production_logs.diff,(not included),"code diff, left out because the code repository is private"
 R4_Evidence.zip/R4_Evidence/00_R4_Evidence_Index.html,(not included),HTML copy of the evidence index; the PDF is included
+R4_Sansiluni_Update.zip/R4_Sansiluni_Update/R4_B14_ReDoS_before_28.8s_masked.png,R4_Sansiluni/1_Before_control/R4_B14_ReDoS_before_28.8s_masked.png,"ReDoS test before PR #2: 100,003-character email takes 28.8 s (test password masked)"
+R4_Sansiluni_Update.zip/R4_Sansiluni_Update/R4_A18_ReDoS_after_0.11s_masked.png,R4_Sansiluni/2_After_control/R4_A18_ReDoS_after_0.11s_masked.png,"ReDoS test after PR #2: same email rejected in 0.11 s (test password masked)"
+R4_Sansiluni_Update.zip/R4_Sansiluni_Update/R4_A19_ShieldX_npm_audit_after_PR2.json,R4_Sansiluni/2_After_control/R4_A19_ShieldX_npm_audit_after_PR2.json,"npm audit after PR #2 (27 vulnerable packages, Critical 4)"
+R4_Sansiluni_Update.zip/R4_Sansiluni_Update/R4_D02_Sansiluni_Action_Plan_updated.docx,R4_Sansiluni/5_Member_documents/R4_D02_Sansiluni_Action_Plan_updated.docx,R4 Sansiluni action plan (updated 28 Dec)
+R4_Sansiluni_Update.zip/R4_Sansiluni_Update/R4_D03_R4_Evidence_Index_updated.pdf,R4_Sansiluni/5_Member_documents/R4_D03_R4_Evidence_Index_updated.pdf,"R4 evidence index (updated 28 Dec, final code main 8bb86d7)"

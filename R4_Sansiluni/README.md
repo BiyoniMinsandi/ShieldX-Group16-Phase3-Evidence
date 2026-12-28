@@ -12,7 +12,7 @@
 
 File names: `<member>_<folder letter><number>_<what it shows>_<original evidence number>`. B = before control, A = after control, M = review and merge, F = fix after the action plan, D = document. The original evidence number at the end (for example `AF18` or `R2-05`) is the number used in the report and in the earlier evidence zip; `FILE_MAP.csv` in the top folder lists the old and new path of every file.
 
-Note: phone numbers typed into the registration form (and the hotel phone in the site header) are masked in the R4 TC3/TC6 screenshots; the test password was already masked in the earlier evidence zip. In the updated R4 evidence (files ending `_R4EV`), test passwords and the old weak seed passwords are masked.
+Note: phone numbers typed into the registration form (and the hotel phone in the site header) are masked in the R4 TC3/TC6 screenshots; the test password was already masked in the earlier evidence zip. In the updated R4 evidence (files ending `_R4EV`), test passwords and the old weak seed passwords are masked. The admin login codes printed in the server logs R4_B06 and R4_A04 are masked as `[masked]`.
 
 Code diffs are left out because the code repository is private.
 
@@ -33,6 +33,7 @@ Code diffs are left out because the code repository is private.
 | [R4_B11_before_04_password_policy_api_R4-18.png](1_Before_control/R4_B11_before_04_password_policy_api_R4-18.png) | R4 before 04 password policy api | before control | control rows above |
 | [R4_B12_before_05_guest_session_cookie_R4-19.png](1_Before_control/R4_B12_before_05_guest_session_cookie_R4-19.png) | R4 before 05 guest session cookie (member e-mail or phone masked) | before control | control rows above |
 | [R4_B13_before_06_admin_session_cookie_R4-20.png](1_Before_control/R4_B13_before_06_admin_session_cookie_R4-20.png) | R4 before 06 admin session cookie | before control | control rows above |
+| [R4_B14_ReDoS_before_28.8s_masked.png](1_Before_control/R4_B14_ReDoS_before_28.8s_masked.png) | ReDoS test before PR #2: a 100,003-character email to /api/auth/register takes 28.8 s (test password masked) | before control | SAST-06 |
 
 ## 2. After the control
 
@@ -55,6 +56,8 @@ Code diffs are left out because the code repository is private.
 | [R4_A15_ZAP_Report_BEFORE_fe6422a_R4EV.json](2_After_control/R4_A15_ZAP_Report_BEFORE_fe6422a_R4EV.json) | R4 ZAP report BEFORE the control (commit fe6422a), JSON | before control (ZAP baseline for comparison) | control rows above |
 | [R4_A16_ZAP_Report_AFTER_d83c26a_R4EV.html](2_After_control/R4_A16_ZAP_Report_AFTER_d83c26a_R4EV.html) | R4 ZAP report AFTER the control (commit d83c26a) | after control | control rows above |
 | [R4_A17_ZAP_Report_AFTER_d83c26a_R4EV.json](2_After_control/R4_A17_ZAP_Report_AFTER_d83c26a_R4EV.json) | R4 ZAP report AFTER the control (commit d83c26a), JSON | after control | control rows above |
+| [R4_A18_ReDoS_after_0.11s_masked.png](2_After_control/R4_A18_ReDoS_after_0.11s_masked.png) | ReDoS test after PR #2 (branch r4-email-regex-fix): the same email is rejected in 0.11 s (test password masked) | after control | SAST-06 |
+| [R4_A19_ShieldX_npm_audit_after_PR2.json](2_After_control/R4_A19_ShieldX_npm_audit_after_PR2.json) | npm audit after PR #2 (27 vulnerable packages, Critical 4) | after control | SCA-03, SCA-04 |
 
 ## 3. Review and merge of the control pull request
 
@@ -93,7 +96,7 @@ Code diffs are left out because the code repository is private.
 | File | What it shows | Before / after control / after fix | Action plan IDs |
 |---|---|---|---|
 | [R4_D01_README_R4-01.txt](5_Member_documents/R4_D01_README_R4-01.txt) | README | member document | control rows above |
-| [R4_D02_Sansiluni_Action_Plan_R4-02.docx](5_Member_documents/R4_D02_Sansiluni_Action_Plan_R4-02.docx) | R4 Sansiluni Action Plan | member document | control rows above |
-| [R4_D03_R4_Evidence_Index_R4EV.pdf](5_Member_documents/R4_D03_R4_Evidence_Index_R4EV.pdf) | R4 evidence index: every R4 control, where it is in the code, and its test evidence (one old weak seed value masked) | member document | control rows above |
+| [R4_D02_Sansiluni_Action_Plan_updated.docx](5_Member_documents/R4_D02_Sansiluni_Action_Plan_updated.docx) | R4 Sansiluni action plan (updated 28 Dec) | member document | control rows above |
+| [R4_D03_R4_Evidence_Index_updated.pdf](5_Member_documents/R4_D03_R4_Evidence_Index_updated.pdf) | R4 evidence index (updated 28 Dec, final code main 8bb86d7): every R4 control, where it is in the code, and its test evidence | member document | control rows above |
 | [R4_D04_R4_commit_log_R4EV.txt](5_Member_documents/R4_D04_R4_commit_log_R4EV.txt) | R4 commit log (commits of PR #1, #2 and #6) | member document | control rows above |
 
